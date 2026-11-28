@@ -169,3 +169,62 @@ export function rankOf(ladderKey: string, id: string): number | null {
 export function entryOf(ladderKey: string, termKey: string, id: string): TermEntry | undefined {
   return ladder.ladders[ladderKey]?.terms[termKey]?.entries.find((e) => e.id === id)
 }
+
+/**
+ * What the latest tournament on a ladder changed, for the ranking list: each player's
+ * rating change over it (current rating minus their rating after the previous tournament
+ * they played), and their place (within sex, active players, primary term) before and
+ * after. A player who was not active before it (too few matches, or none since
+ * ACTIVE_SINCE) is new on the list.
+ */
+export interface LatestChange {
+  tournament: Tournament
+  /** Rating change over the tournament, for players who played in it. */
+  delta: Map<string, number>
+  /** Place before the tournament; missing = not ranked before (new on the list). */
+  prevRank: Map<string, number>
+}
+const latestCache = new Map<string, LatestChange | null>()
+export function latestChange(ladderKey: string): LatestChange | null {
+  if (latestCache.has(ladderKey)) return latestCache.get(ladderKey)!
+  const rated = matches.filter((m) => m.l === ladderKey && m.da !== null)
+  const lastDate = rated.reduce((d, m) => (m.d > d ? m.d : d), '')
+  const toCd = rated.find((m) => m.d === lastDate)?.t
+  const tournament = toCd ? tournamentsById.get(toCd) : undefined
+  if (!toCd || !tournament) {
+    latestCache.set(ladderKey, null)
+    return null
+  }
+  const inIt = rated.filter((m) => m.t === toCd)
+  const start = inIt.reduce((d, m) => (m.d < d ? m.d : d), lastDate)
+  const played = new Map<string, number>() // matches in the tournament
+  for (const m of inIt) for (const id of [m.a, m.b]) played.set(id, (played.get(id) ?? 0) + 1)
+  const lastBefore = new Map<string, string>() // last match on this ladder before it
+  for (const m of rated) if (m.d < start) for (const id of [m.a, m.b]) if (m.d > (lastBefore.get(id) ?? '')) lastBefore.set(id, m.d)
+
+  const min = ladder.minMatches?.[PRIMARY] ?? 0
+  const term = ladder.ladders[ladderKey]?.terms[PRIMARY]
+  const delta = new Map<string, number>()
+  const prevRank = new Map<string, number>()
+  for (const sex of SEXES) {
+    const before: { id: string; rating: number }[] = []
+    for (const e of term?.entries ?? []) {
+      if (playersById.get(e.id)?.sex !== sex) continue
+      let rating = e.rating
+      if (played.has(e.id)) {
+        const prev = [...e.history].reverse().find((h) => h.date < start)
+        if (prev) {
+          rating = prev.rating
+          delta.set(e.id, e.rating - prev.rating)
+        }
+      }
+      const wasActive =
+        isActive(e) && e.matches - (played.get(e.id) ?? 0) >= min && (lastBefore.get(e.id) ?? '') >= ACTIVE_SINCE
+      if (wasActive) before.push({ id: e.id, rating })
+    }
+    before.sort((a, b) => b.rating - a.rating).forEach((e, i) => prevRank.set(e.id, i + 1))
+  }
+  const out = { tournament: { ...tournament, date: start }, delta, prevRank }
+  latestCache.set(ladderKey, out)
+  return out
+}

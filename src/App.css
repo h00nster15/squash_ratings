@@ -667,3 +667,40 @@ td .points {
   white-space: normal;
   max-width: 11rem;
 }
+
+/* Latest-tournament movement on the ranking list. */
+.latest-note {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  color: var(--text-muted);
+}
+td.rank {
+  white-space: nowrap;
+}
+.move {
+  margin-left: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.move.new {
+  color: var(--accent);
+}
+td.latest {
+  font-size: 0.85rem;
+}
+@media (max-width: 640px) {
+  .sm-only.latest-sub {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+}
+@media (max-width: 640px) {
+  /* The place change goes under the number, so the # column stays narrow. */
+  .move {
+    display: block;
+    margin-left: 0;
+    font-size: 0.68rem;
+  }
+}

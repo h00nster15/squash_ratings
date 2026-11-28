@@ -6,12 +6,14 @@ import {
   isActive,
   isProvisional,
   ladder,
+  latestChange,
   LADDER_KEYS,
   OPEN,
   playersById,
   PRIMARY,
   PROVISIONAL_MATCHES,
   PROVISIONAL_RD,
+  rankOf,
   SEXES,
   TERM_KEYS,
   type AgeGroup,
@@ -49,6 +51,24 @@ function DeltaCell({ value }: { value: number | null }) {
       {r}
     </td>
   )
+}
+
+/** Place change over the latest tournament: ▲2 / ▼1 / NEW, nothing when unchanged. */
+function RankMove({ now, before }: { now: number | null; before: number | undefined }) {
+  if (now === null) return null
+  if (before === undefined) return <span className="move new">NEW</span>
+  const d = before - now
+  if (d === 0) return null
+  return <span className={`move ${d > 0 ? 'up' : 'down'}`}>{d > 0 ? `▲${d}` : `▼${-d}`}</span>
+}
+
+const tone = (v: number) => (Math.round(v) > 0 ? 'up' : Math.round(v) < 0 ? 'down' : 'muted')
+const signed = (v: number) => `${Math.round(v) > 0 ? '+' : ''}${Math.round(v)}`
+
+/** Rating change over the latest tournament, shown only for players who played in it. */
+function LatestDelta({ value }: { value: number | undefined }) {
+  if (value === undefined) return <td className="num muted latest sm-hide">·</td>
+  return <td className={`num latest sm-hide ${tone(value)}`}>{signed(value)}</td>
 }
 
 export function NationalLadder() {
@@ -90,6 +110,7 @@ export function NationalLadder() {
   }, [rows])
   const shown = rows.slice(0, limit)
   const lastTournament = ladder.tournaments[ladder.tournaments.length - 1]
+  const latest = latestChange(ladderKey)
   const reset = () => setLimit(PAGE)
 
   return (
@@ -104,6 +125,11 @@ export function NationalLadder() {
             {pool.matches.toLocaleString()} rated matches since {ladder.ratingSince} · through {lastTournament?.date}
             {!isPrimary && ` · Δ and W–L since ${term.since}`}
           </span>
+          {latest && (
+            <span className="small latest-note">
+              최근 대회 변동: <strong>{latest.tournament.name}</strong> ({latest.tournament.date}) · 레이팅 +/− 와 순위 ▲▼
+            </span>
+          )}
         </div>
         <div className="filters">
           <div className="segmented" role="group" aria-label="Ladder">
@@ -220,6 +246,11 @@ export function NationalLadder() {
                   <th>Player</th>
                   <th className="sm-hide">Team</th>
                   <th className="num">Rating</th>
+                  {latest && (
+                    <th className="num sm-hide" title={`${latest.tournament.name} 레이팅 변동`}>
+                      최근
+                    </th>
+                  )}
                   <th className="num sm-hide">±</th>
                   {!isPrimary && <th className="num">Δ</th>}
                   <th className="sm-hide">Trend</th>
@@ -234,7 +265,10 @@ export function NationalLadder() {
                     className={!isActive(e) || isProvisional(ladderKey, e) ? 'unrated' : ''}
                     title={!isActive(e) ? 'Inactive' : isProvisional(ladderKey, e) ? 'Provisional' : ''}
                   >
-                    <td className="muted">{ranks[i] ?? '—'}</td>
+                    <td className="muted rank">
+                      {ranks[i] ?? '—'}
+                      {latest && <RankMove now={rankOf(ladderKey, e.id)} before={latest.prevRank.get(e.id)} />}
+                    </td>
                     <td>
                       <a className="player-link" href={`#player/${p.id}`}>
                         {p.name}
@@ -248,7 +282,14 @@ export function NationalLadder() {
                       </span>
                     </td>
                     <td className="muted small sm-hide">{p.team ?? '—'}</td>
-                    <td className="num strong">{e.rating}</td>
+                    <td className="num strong">
+                      {e.rating}
+                      {/* On a phone the 최근 column is hidden, so the change sits under the rating. */}
+                      {latest?.delta.has(e.id) && (
+                        <span className={`sm-only latest-sub ${tone(latest.delta.get(e.id)!)}`}>{signed(latest.delta.get(e.id)!)}</span>
+                      )}
+                    </td>
+                    {latest && <LatestDelta value={latest.delta.get(e.id)} />}
                     <td className="num muted sm-hide">{e.rd}</td>
                     {!isPrimary && <DeltaCell value={e.termMatches ? e.delta : null} />}
                     <td className="sm-hide">
@@ -292,7 +333,9 @@ export function NationalLadder() {
         {minFor('y1')}, 6 months {minFor('m6')}, 3 months {Math.max(minFor('m3'), 1)} — and a match since {ACTIVE_SINCE} (a
         player back after a year away returns with a −100 penalty). Only active players are numbered; pick
         Inactive or All to see the rest. Inactive players' matches still count towards everyone else's rating,
-        and their own page still shows them. ± is the uncertainty. Dimmed rows are inactive or provisional (±
+        and their own page still shows them. ± is the uncertainty. 최근 is each player's rating change at the
+        latest tournament on this ladder, and ▲▼ beside the place is how far they moved in the national ranking
+        (this sex, active players) at that tournament; NEW means not ranked before it. Dimmed rows are inactive or provisional (±
         above {PROVISIONAL_RD}, or too few open matches).
       </p>
     </>
