@@ -394,8 +394,15 @@ const isStudentNow = (id: string) => {
   if (!isStudentDivision(div) || b == null) return false
   return now.getFullYear() - b <= (/대학부/.test(div) ? MAX_AGE.university : MAX_AGE.junior)
 }
+// A 일반부 match with a current student in it (on either side) is kept on record — it
+// shows on both players' pages — but rates no one: a student's senior results are
+// recorded only (owner, 2026-11-28). "Current student" = listed on the student ladder
+// now (isStudentNow), so a player who has since moved up keeps their old senior results.
+const recordOnly = (m: Singles) => ladderOf(m.division) === OPEN.key && (isStudentNow(m.playerAId) || isStudentNow(m.playerBId))
+const recordOnlyCount = singles.filter(recordOnly).length
+if (recordOnlyCount) console.log(`${recordOnlyCount} 일반부 matches with a current student kept on record, not rated`)
 for (const L of [OPEN, STUDENT]) {
-  const subset = singles.filter((m) => ladderOf(m.division) === L.key)
+  const subset = singles.filter((m) => ladderOf(m.division) === L.key && !recordOnly(m))
   const { entries: rated, tournamentDelta } = rate(subset)
   // Players who left student draws still shaped everyone's ratings, but leave the student list.
   const entries = L.key === STUDENT.key ? rated.filter((e) => isStudentNow(e.id)) : rated

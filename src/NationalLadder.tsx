@@ -314,9 +314,9 @@ export function NationalLadder() {
       <p className="muted small">
         Source: 대한체육회 경기결과 (result.sports.or.kr), singles only. Beside each name: the
         player's birth year and the division they last played in (e.g. 2002 · 남자 일반부). The two ladders are rated on
-        their own results and never mix: the national ladder counts 일반부 matches only — a student
-        enters it only by playing there, and is provisional until they have {PROVISIONAL_MATCHES} such
-        matches — while the student ladder counts 12세이하 · 15세이하 · 18세이하 · 대학부 matches as one
+        their own results and never mix: the national ladder counts 일반부 matches only — a 일반부 match
+        with a current student-ladder player in it is kept on record but rates no one, and a player is provisional
+        until they have {PROVISIONAL_MATCHES} rated 일반부 matches — while the student ladder counts 12세이하 · 15세이하 · 18세이하 · 대학부 matches as one
         pool (players link the age groups as they move up). There a player starts at the level of the first draw they played
         — 12세이하 1200, 15세이하 1350, 18세이하 1450, 대학부 1500 — so dominating a younger draw lands
         a step below the next age group rather than reading as senior strength; beating older players
