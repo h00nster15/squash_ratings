@@ -72,7 +72,7 @@ export function computeElo(players: Player[], matches: Match[]): EloHistory {
     }
     const a = ratings.get(m.playerAId)!
     const b = ratings.get(m.playerBId)!
-    const sA = matchScore(m.gamesA, m.gamesB)
+    const sA = matchScore(m.gamesA, m.gamesB, m.pointsA, m.pointsB)
     const eA = expectedScore(a, b)
     const w = m.weight ?? 1
     const kA = (played.get(m.playerAId)! < ELO_SETTLE_MATCHES ? K_NEW : K_SETTLED) * w

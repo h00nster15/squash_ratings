@@ -43,13 +43,23 @@ export const ADULT_WIN_MARGIN = 100
 
 const daysBetween = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000)
 
-/** Glicko-2 score for player A in [0, 1], blending win/loss with the games share. */
-export function matchScore(gamesA: number, gamesB: number): number {
+/**
+ * With the rally points of the whole match known, the score also counts the share of
+ * points won: POINTS_MIX of the score is win/loss, games share and points share. On
+ * the KSF results this picked the winner of 2,340 later matches 78.5% of the time
+ * against 77.3% without points (owner's choice, 2026-11-28). A match without points
+ * keeps the plain win/games blend above.
+ */
+export const POINTS_MIX = { win: 0.3, games: 0.2, points: 0.5 }
+
+/** Glicko-2 score for player A in [0, 1], blending win/loss with the games (and, when known, points) share. */
+export function matchScore(gamesA: number, gamesB: number, pointsA?: number, pointsB?: number): number {
   const total = gamesA + gamesB
   if (total === 0) return 0.5
   const won = gamesA > gamesB ? 1 : gamesA < gamesB ? 0 : 0.5
   const share = gamesA / total
-  return (1 - MARGIN_WEIGHT) * won + MARGIN_WEIGHT * share
+  if (pointsA == null || pointsB == null || pointsA + pointsB === 0) return (1 - MARGIN_WEIGHT) * won + MARGIN_WEIGHT * share
+  return POINTS_MIX.win * won + POINTS_MIX.games * share + POINTS_MIX.points * (pointsA / (pointsA + pointsB))
 }
 
 export interface RatedPlayer extends Player {
@@ -119,7 +129,7 @@ export function computeRatings(players: Player[], matches: Match[]): RatingHisto
     }
     const resultsFor = new Map<string, GameResult[]>()
     for (const m of period) {
-      const sA = matchScore(m.gamesA, m.gamesB)
+      const sA = matchScore(m.gamesA, m.gamesB, m.pointsA, m.pointsB)
       resultsFor.set(m.playerAId, [
         ...(resultsFor.get(m.playerAId) ?? []),
         { opponent: prior.get(m.playerBId)!, score: sA, weight: m.weight },
