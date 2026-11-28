@@ -2,7 +2,7 @@
 //
 //   node tools/build-ladder.mts
 //
-// Reads data/ksf/{matches,players}.json, runs the hybrid rating (src/rating/
+// Reads data/ksf/{matches,players}.json (plus festival.json and ohmyplay.json), runs the hybrid rating (src/rating/
 // hybrid.ts) and writes
 //   data/ksf/ladder.json           players + one rating table per ladder × term
 //   data/ksf/matches-compact.json  per-match rows for the player pages
@@ -164,6 +164,41 @@ if (fs.existsSync(FESTIVAL_FILE)) {
   }
   console.log(`${added} 전국체전 singles added (${festival.events.map((e) => `${e.year} ${e.matches.length}`).join(', ')})`)
   if (missing.size) console.log(`  names not matched to a KSF player: ${[...missing.keys()].join(', ')}`)
+}
+
+// --- Oh My Play ---------------------------------------------------------------------
+// data/ksf/ohmyplay.json (tools/scrape-ohmyplay.mjs) holds the KSF tournaments run on
+// squash.ohmyplay.com rather than the results portal (국가대표 / 청소년대표 선발전).
+// The scraper has already matched each name to a 등록번호; unmatched entrants have no
+// id and are left out like any unidentified row. Walkovers are stored 0:0, so not rated.
+const OHMYPLAY_FILE = path.join(DIR, 'ohmyplay.json')
+if (fs.existsSync(OHMYPLAY_FILE)) {
+  const omp = JSON.parse(fs.readFileSync(OHMYPLAY_FILE, 'utf8')) as {
+    events: {
+      tnmtId: number
+      name: string
+      matches: {
+        date: string; division: string; round: string | null
+        playerAId: string | null; playerBId: string | null
+        gamesA: number; gamesB: number
+      }[]
+    }[]
+  }
+  const counts: string[] = []
+  for (const e of omp.events) {
+    let added = 0
+    for (const f of e.matches) {
+      const row: RawMatch = {
+        toCd: `OMP-${e.tnmtId}`, tournament: e.name, date: f.date, division: f.division, round: f.round,
+        playerAId: realId(f.playerAId), playerBId: realId(f.playerBId), gamesA: f.gamesA, gamesB: f.gamesB,
+      }
+      const at = rawMatches.findIndex((m) => m.date > f.date)
+      rawMatches.splice(at < 0 ? rawMatches.length : at, 0, row)
+      if (row.playerAId && row.playerBId && f.gamesA + f.gamesB > 0) added++
+    }
+    counts.push(`${e.name} ${added}/${e.matches.length}`)
+  }
+  console.log(`Oh My Play singles added (rated/all): ${counts.join(', ')}`)
 }
 
 const now = new Date()
@@ -347,7 +382,11 @@ const laddersOfPlayer = new Map<string, string[]>() // where a player is listed
 const playedOn = new Map<string, string[]>() // where a player has rated matches at all
 const birthYear = new Map(rawPlayers.map((p) => [p.idNo, p.birthYear]))
 const lastRatedDivision = new Map<string, string>()
-for (const m of singles) for (const id of [m.playerAId, m.playerBId]) lastRatedDivision.set(id, m.division) // date-ordered
+// A 선발전 (national team trial) puts the best students into the senior draw for a few
+// days; that is not leaving student squash, so it does not move anyone off the student
+// list. Its matches still count on the open ladder like any 일반부 result.
+const isTrial = (m: Singles) => /선발전/.test(m.tournament) && !isStudentDivision(m.division)
+for (const m of singles) if (!isTrial(m)) for (const id of [m.playerAId, m.playerBId]) lastRatedDivision.set(id, m.division) // date-ordered
 /** Still a student: last rated draw was a student draw, and not past that draw's age limit. */
 const isStudentNow = (id: string) => {
   const div = lastRatedDivision.get(id) ?? ''

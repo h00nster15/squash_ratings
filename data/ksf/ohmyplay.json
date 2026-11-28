@@ -1,0 +1,4875 @@
+{
+ "fetched": "2026-11-28T00:58:13.697Z",
+ "events": [
+  {
+   "tnmtId": 2270,
+   "name": "2027 국가대표 선발전",
+   "start": "2026-11-20",
+   "end": "2026-11-24",
+   "matches": [
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선A조",
+     "playerA": "오승희",
+     "teamA": "경남체육회",
+     "playerAId": "201209002253",
+     "playerB": "이재인",
+     "teamB": "언양고",
+     "playerBId": "202305008081",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075749
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선A조",
+     "playerA": "송동주",
+     "teamA": "광주체육회",
+     "playerAId": "201205000983",
+     "playerB": "송채원",
+     "teamB": "인천체육회",
+     "playerBId": "200903026922",
+     "gamesA": 3,
+     "gamesB": 2,
+     "winner": "A",
+     "points": [
+      [
+       4,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075750
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선A조",
+     "playerA": "송채원",
+     "teamA": "인천체육회",
+     "playerAId": "200903026922",
+     "playerB": "이재인",
+     "teamB": "언양고",
+     "playerBId": "202305008081",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075751
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선A조",
+     "playerA": "오승희",
+     "teamA": "경남체육회",
+     "playerAId": "201209002253",
+     "playerB": "송동주",
+     "teamB": "광주체육회",
+     "playerBId": "201205000983",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075752
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선B조",
+     "playerA": "조예림",
+     "teamA": "김천대",
+     "playerAId": "202006001243",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075755
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선B조",
+     "playerA": "남지윤",
+     "teamA": "김천대",
+     "playerAId": "202203011255",
+     "playerB": "전아인",
+     "teamB": "충남체육회",
+     "playerBId": "201203004577",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       1,
+       11
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075756
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선B조",
+     "playerA": "전아인",
+     "teamA": "충남체육회",
+     "playerAId": "201203004577",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075757
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선B조",
+     "playerA": "조예림",
+     "teamA": "김천대",
+     "playerAId": "202006001243",
+     "playerB": "남지윤",
+     "teamB": "김천대",
+     "playerBId": "202203011255",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075758
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선C조",
+     "playerA": "장예원",
+     "teamA": "인천체육회",
+     "playerAId": "201601000670",
+     "playerB": "박솔민",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002002489",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       12,
+       10
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075761
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선C조",
+     "playerA": "서예은",
+     "teamA": "신안산대",
+     "playerAId": "202206004756",
+     "playerB": "서효주",
+     "teamB": "전라남도청",
+     "playerBId": "201402001683",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075762
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선C조",
+     "playerA": "서효주",
+     "teamA": "전라남도청",
+     "playerAId": "201402001683",
+     "playerB": "박솔민",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002002489",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075763
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선C조",
+     "playerA": "장예원",
+     "teamA": "인천체육회",
+     "playerAId": "201601000670",
+     "playerB": "서예은",
+     "teamB": "신안산대",
+     "playerBId": "202206004756",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075764
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선D조",
+     "playerA": "이지현",
+     "teamA": "대전체육회",
+     "playerAId": "200504008455",
+     "playerB": "엄준",
+     "teamB": "동원과학기술대",
+     "playerBId": "201804000231",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075767
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선D조",
+     "playerA": "양연수",
+     "teamA": "전라남도청",
+     "playerAId": "200409006651",
+     "playerB": "김다미",
+     "teamB": "광주체육회",
+     "playerBId": "201107004502",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075768
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선D조",
+     "playerA": "김다미",
+     "teamA": "광주체육회",
+     "playerAId": "201107004502",
+     "playerB": "엄준",
+     "teamB": "동원과학기술대",
+     "playerBId": "201804000231",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075769
+    },
+    {
+     "date": "2026-11-20",
+     "division": "여자 일반부",
+     "round": "예선D조",
+     "playerA": "이지현",
+     "teamA": "대전체육회",
+     "playerAId": "200504008455",
+     "playerB": "양연수",
+     "teamB": "전라남도청",
+     "playerBId": "200409006651",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075770
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선A조",
+     "playerA": "박정식",
+     "teamA": "충남체육회",
+     "playerAId": "201103008064",
+     "playerB": "김지완",
+     "teamB": "언양고",
+     "playerBId": "202407009605",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       0
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075773
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선A조",
+     "playerA": "고영조",
+     "teamA": "광주체육회",
+     "playerAId": "200506001863",
+     "playerB": "류정민",
+     "teamB": "경북체육회",
+     "playerBId": "201505003438",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075774
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선A조",
+     "playerA": "류정민",
+     "teamA": "경북체육회",
+     "playerAId": "201505003438",
+     "playerB": "김지완",
+     "teamB": "언양고",
+     "playerBId": "202407009605",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075775
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선A조",
+     "playerA": "박정식",
+     "teamA": "충남체육회",
+     "playerAId": "201103008064",
+     "playerB": "고영조",
+     "teamB": "광주체육회",
+     "playerBId": "200506001863",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075776
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선B조",
+     "playerA": "강우석",
+     "teamA": "울산체육회",
+     "playerAId": "201302005902",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075779
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선B조",
+     "playerA": "임재현",
+     "teamA": "인천체육회",
+     "playerAId": "201402001427",
+     "playerB": "오서진",
+     "teamB": "인천체육회",
+     "playerBId": "201605004663",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075780
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선B조",
+     "playerA": "오서진",
+     "teamA": "인천체육회",
+     "playerAId": "201605004663",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075781
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선B조",
+     "playerA": "강우석",
+     "teamA": "울산체육회",
+     "playerAId": "201302005902",
+     "playerB": "임재현",
+     "teamB": "인천체육회",
+     "playerBId": "201402001427",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075782
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선C조",
+     "playerA": "이라온",
+     "teamA": "중앙대",
+     "playerAId": "201602011151",
+     "playerB": "김찬영",
+     "teamB": "대구스쿼시유스",
+     "playerBId": "202203001906",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075785
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선C조",
+     "playerA": "최호진",
+     "teamA": "경북체육회",
+     "playerAId": "201306001130",
+     "playerB": "박승민",
+     "teamB": "충북체육회",
+     "playerBId": "201702006829",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       8,
+       11
+      ],
+      [
+       9,
+       2
+      ]
+     ],
+     "reason": "기권",
+     "matchId": 100075786
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선C조",
+     "playerA": "박승민",
+     "teamA": "충북체육회",
+     "playerAId": "201702006829",
+     "playerB": "김찬영",
+     "teamB": "대구스쿼시유스",
+     "playerBId": "202203001906",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075787
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선C조",
+     "playerA": "이라온",
+     "teamA": "중앙대",
+     "playerAId": "201602011151",
+     "playerB": "최호진",
+     "teamB": "경북체육회",
+     "playerBId": "201306001130",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075788
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선D조",
+     "playerA": "지동현",
+     "teamA": "경남체육회",
+     "playerAId": "201507002321",
+     "playerB": "김준호",
+     "teamB": "중앙대",
+     "playerBId": "202004000367",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075791
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선D조",
+     "playerA": "유덕재",
+     "teamA": "울산체육회",
+     "playerAId": "201104000837",
+     "playerB": "박민기",
+     "teamB": "한국체대",
+     "playerBId": "202006000140",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075792
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선D조",
+     "playerA": "박민기",
+     "teamA": "한국체대",
+     "playerAId": "202006000140",
+     "playerB": "김준호",
+     "teamB": "중앙대",
+     "playerBId": "202004000367",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       8,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075793
+    },
+    {
+     "date": "2026-11-20",
+     "division": "남자 일반부",
+     "round": "예선D조",
+     "playerA": "지동현",
+     "teamA": "경남체육회",
+     "playerAId": "201507002321",
+     "playerB": "유덕재",
+     "teamB": "울산체육회",
+     "playerBId": "201104000837",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075794
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선A조",
+     "playerA": "송동주",
+     "teamA": "광주체육회",
+     "playerAId": "201205000983",
+     "playerB": "이재인",
+     "teamB": "언양고",
+     "playerBId": "202305008081",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075747
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선A조",
+     "playerA": "송채원",
+     "teamA": "인천체육회",
+     "playerAId": "200903026922",
+     "playerB": "오승희",
+     "teamB": "경남체육회",
+     "playerBId": "201209002253",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075748
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선B조",
+     "playerA": "남지윤",
+     "teamA": "김천대",
+     "playerAId": "202203011255",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075753
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선B조",
+     "playerA": "전아인",
+     "teamA": "충남체육회",
+     "playerAId": "201203004577",
+     "playerB": "조예림",
+     "teamB": "김천대",
+     "playerBId": "202006001243",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075754
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선C조",
+     "playerA": "서예은",
+     "teamA": "신안산대",
+     "playerAId": "202206004756",
+     "playerB": "박솔민",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002002489",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075759
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선C조",
+     "playerA": "서효주",
+     "teamA": "전라남도청",
+     "playerAId": "201402001683",
+     "playerB": "장예원",
+     "teamB": "인천체육회",
+     "playerBId": "201601000670",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075760
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선D조",
+     "playerA": "양연수",
+     "teamA": "전라남도청",
+     "playerAId": "200409006651",
+     "playerB": "엄준",
+     "teamB": "동원과학기술대",
+     "playerBId": "201804000231",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075765
+    },
+    {
+     "date": "2026-11-21",
+     "division": "여자 일반부",
+     "round": "예선D조",
+     "playerA": "김다미",
+     "teamA": "광주체육회",
+     "playerAId": "201107004502",
+     "playerB": "이지현",
+     "teamB": "대전체육회",
+     "playerBId": "200504008455",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075766
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선A조",
+     "playerA": "고영조",
+     "teamA": "광주체육회",
+     "playerAId": "200506001863",
+     "playerB": "김지완",
+     "teamB": "언양고",
+     "playerBId": "202407009605",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075771
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선A조",
+     "playerA": "류정민",
+     "teamA": "경북체육회",
+     "playerAId": "201505003438",
+     "playerB": "박정식",
+     "teamB": "충남체육회",
+     "playerBId": "201103008064",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075772
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선B조",
+     "playerA": "임재현",
+     "teamA": "인천체육회",
+     "playerAId": "201402001427",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075777
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선B조",
+     "playerA": "오서진",
+     "teamA": "인천체육회",
+     "playerAId": "201605004663",
+     "playerB": "강우석",
+     "teamB": "울산체육회",
+     "playerBId": "201302005902",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075778
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선C조",
+     "playerA": "최호진",
+     "teamA": "경북체육회",
+     "playerAId": "201306001130",
+     "playerB": "김찬영",
+     "teamB": "대구스쿼시유스",
+     "playerBId": "202203001906",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       13,
+       11
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075783
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선C조",
+     "playerA": "박승민",
+     "teamA": "충북체육회",
+     "playerAId": "201702006829",
+     "playerB": "이라온",
+     "teamB": "중앙대",
+     "playerBId": "201602011151",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075784
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선D조",
+     "playerA": "유덕재",
+     "teamA": "울산체육회",
+     "playerAId": "201104000837",
+     "playerB": "김준호",
+     "teamB": "중앙대",
+     "playerBId": "202004000367",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075789
+    },
+    {
+     "date": "2026-11-21",
+     "division": "남자 일반부",
+     "round": "예선D조",
+     "playerA": "박민기",
+     "teamA": "한국체대",
+     "playerAId": "202006000140",
+     "playerB": "지동현",
+     "teamB": "경남체육회",
+     "playerBId": "201507002321",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075790
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "1-2위토너먼트 1경기",
+     "playerA": "송동주",
+     "teamA": "광주체육회",
+     "playerAId": "201205000983",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075795
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "1-2위토너먼트 2경기",
+     "playerA": "송채원",
+     "teamA": "인천체육회",
+     "playerAId": "200903026922",
+     "playerB": "전아인",
+     "teamB": "충남체육회",
+     "playerBId": "201203004577",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075796
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "1-2위토너먼트 3경기",
+     "playerA": "서효주",
+     "teamA": "전라남도청",
+     "playerAId": "201402001683",
+     "playerB": "이지현",
+     "teamB": "대전체육회",
+     "playerBId": "200504008455",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": "기권",
+     "matchId": 100075797
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "1-2위토너먼트 4경기",
+     "playerA": "장예원",
+     "teamA": "인천체육회",
+     "playerAId": "201601000670",
+     "playerB": "김다미",
+     "teamB": "광주체육회",
+     "playerBId": "201107004502",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075798
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "3-4위토너먼트 1경기",
+     "playerA": "오승희",
+     "teamA": "경남체육회",
+     "playerAId": "201209002253",
+     "playerB": "남지윤",
+     "teamB": "김천대",
+     "playerBId": "202203011255",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075799
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "3-4위토너먼트 2경기",
+     "playerA": "이재인",
+     "teamA": "언양고",
+     "playerAId": "202305008081",
+     "playerB": "조예림",
+     "teamB": "김천대",
+     "playerBId": "202006001243",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075800
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "3-4위토너먼트 3경기",
+     "playerA": "박솔민",
+     "teamA": "동일미래과학고",
+     "playerAId": "202002002489",
+     "playerB": "엄준",
+     "teamB": "동원과학기술대",
+     "playerBId": "201804000231",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075801
+    },
+    {
+     "date": "2026-11-22",
+     "division": "여자 일반부",
+     "round": "3-4위토너먼트 4경기",
+     "playerA": "서예은",
+     "teamA": "신안산대",
+     "playerAId": "202206004756",
+     "playerB": "양연수",
+     "teamB": "전라남도청",
+     "playerBId": "200409006651",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       8,
+       11
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075802
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "1-2위토너먼트 1경기",
+     "playerA": "류정민",
+     "teamA": "경북체육회",
+     "playerAId": "201505003438",
+     "playerB": "강우석",
+     "teamB": "울산체육회",
+     "playerBId": "201302005902",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075803
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "1-2위토너먼트 2경기",
+     "playerA": "박정식",
+     "teamA": "충남체육회",
+     "playerAId": "201103008064",
+     "playerB": "오서진",
+     "teamB": "인천체육회",
+     "playerBId": "201605004663",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       6,
+       11
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075804
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "1-2위토너먼트 3경기",
+     "playerA": "최호진",
+     "teamA": "경북체육회",
+     "playerAId": "201306001130",
+     "playerB": "유덕재",
+     "teamB": "울산체육회",
+     "playerBId": "201104000837",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075805
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "1-2위토너먼트 4경기",
+     "playerA": "이라온",
+     "teamA": "중앙대",
+     "playerAId": "201602011151",
+     "playerB": "지동현",
+     "teamB": "경남체육회",
+     "playerBId": "201507002321",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075806
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "3-4위토너먼트 1경기",
+     "playerA": "김지완",
+     "teamA": "언양고",
+     "playerAId": "202407009605",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       4,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075807
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "3-4위토너먼트 2경기",
+     "playerA": "고영조",
+     "teamA": "광주체육회",
+     "playerAId": "200506001863",
+     "playerB": "임재현",
+     "teamB": "인천체육회",
+     "playerBId": "201402001427",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       11
+      ]
+     ],
+     "reason": "기권",
+     "matchId": 100075808
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "3-4위토너먼트 3경기",
+     "playerA": "박승민",
+     "teamA": "충북체육회",
+     "playerAId": "201702006829",
+     "playerB": "박민기",
+     "teamB": "한국체대",
+     "playerBId": "202006000140",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       11
+      ],
+      [
+       0,
+       11
+      ]
+     ],
+     "reason": "기권",
+     "matchId": 100075809
+    },
+    {
+     "date": "2026-11-22",
+     "division": "남자 일반부",
+     "round": "3-4위토너먼트 4경기",
+     "playerA": "김찬영",
+     "teamA": "대구스쿼시유스",
+     "playerAId": "202203001906",
+     "playerB": "김준호",
+     "teamB": "중앙대",
+     "playerBId": "202004000367",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075810
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "송동주",
+     "teamA": "광주체육회",
+     "playerAId": "201205000983",
+     "playerB": "김다미",
+     "teamB": "광주체육회",
+     "playerBId": "201107004502",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075813
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "전아인",
+     "teamA": "충남체육회",
+     "playerAId": "201203004577",
+     "playerB": "서효주",
+     "teamB": "전라남도청",
+     "playerBId": "201402001683",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075814
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "서효주",
+     "teamA": "전라남도청",
+     "playerAId": "201402001683",
+     "playerB": "김다미",
+     "teamB": "광주체육회",
+     "playerBId": "201107004502",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075815
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "송동주",
+     "teamA": "광주체육회",
+     "playerAId": "201205000983",
+     "playerB": "전아인",
+     "teamB": "충남체육회",
+     "playerBId": "201203004577",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075816
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "장예원",
+     "teamA": "인천체육회",
+     "playerAId": "201601000670",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075819
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "이지현",
+     "teamA": "대전체육회",
+     "playerAId": "200504008455",
+     "playerB": "송채원",
+     "teamB": "인천체육회",
+     "playerBId": "200903026922",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075820
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "송채원",
+     "teamA": "인천체육회",
+     "playerAId": "200903026922",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075821
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "장예원",
+     "teamA": "인천체육회",
+     "playerAId": "201601000670",
+     "playerB": "이지현",
+     "teamB": "대전체육회",
+     "playerBId": "200504008455",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075822
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "이재인",
+     "teamA": "언양고",
+     "playerAId": "202305008081",
+     "playerB": "박솔민",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002002489",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075825
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "오승희",
+     "teamA": "경남체육회",
+     "playerAId": "201209002253",
+     "playerB": "양연수",
+     "teamB": "전라남도청",
+     "playerBId": "200409006651",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075826
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "양연수",
+     "teamA": "전라남도청",
+     "playerAId": "200409006651",
+     "playerB": "박솔민",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002002489",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075827
+    },
+    {
+     "date": "2026-11-23",
+     "division": "여자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "이재인",
+     "teamA": "언양고",
+     "playerAId": "202305008081",
+     "playerB": "오승희",
+     "teamB": "경남체육회",
+     "playerBId": "201209002253",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075828
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "유덕재",
+     "teamA": "울산체육회",
+     "playerAId": "201104000837",
+     "playerB": "오서진",
+     "teamB": "인천체육회",
+     "playerBId": "201605004663",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075831
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "강우석",
+     "teamA": "울산체육회",
+     "playerAId": "201302005902",
+     "playerB": "지동현",
+     "teamB": "경남체육회",
+     "playerBId": "201507002321",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075832
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "지동현",
+     "teamA": "경남체육회",
+     "playerAId": "201507002321",
+     "playerB": "오서진",
+     "teamB": "인천체육회",
+     "playerBId": "201605004663",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075833
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "유덕재",
+     "teamA": "울산체육회",
+     "playerAId": "201104000837",
+     "playerB": "강우석",
+     "teamB": "울산체육회",
+     "playerBId": "201302005902",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       9
+      ],
+      [
+       0,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075834
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "박정식",
+     "teamA": "충남체육회",
+     "playerAId": "201103008064",
+     "playerB": "최호진",
+     "teamB": "경북체육회",
+     "playerBId": "201306001130",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075837
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "류정민",
+     "teamA": "경북체육회",
+     "playerAId": "201505003438",
+     "playerB": "이라온",
+     "teamB": "중앙대",
+     "playerBId": "201602011151",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075838
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "이라온",
+     "teamA": "중앙대",
+     "playerAId": "201602011151",
+     "playerB": "최호진",
+     "teamB": "경북체육회",
+     "playerBId": "201306001130",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075839
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "박정식",
+     "teamA": "충남체육회",
+     "playerAId": "201103008064",
+     "playerB": "류정민",
+     "teamB": "경북체육회",
+     "playerBId": "201505003438",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075840
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "박민기",
+     "teamA": "한국체대",
+     "playerAId": "202006000140",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 3,
+     "gamesB": 2,
+     "winner": "A",
+     "points": [
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075843
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "임재현",
+     "teamA": "인천체육회",
+     "playerAId": "201402001427",
+     "playerB": "김찬영",
+     "teamB": "대구스쿼시유스",
+     "playerBId": "202203001906",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075844
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "김찬영",
+     "teamA": "대구스쿼시유스",
+     "playerAId": "202203001906",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075845
+    },
+    {
+     "date": "2026-11-23",
+     "division": "남자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "박민기",
+     "teamA": "한국체대",
+     "playerAId": "202006000140",
+     "playerB": "임재현",
+     "teamB": "인천체육회",
+     "playerBId": "201402001427",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075846
+    },
+    {
+     "date": "2026-11-24",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "전아인",
+     "teamA": "충남체육회",
+     "playerAId": "201203004577",
+     "playerB": "김다미",
+     "teamB": "광주체육회",
+     "playerBId": "201107004502",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075811
+    },
+    {
+     "date": "2026-11-24",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "서효주",
+     "teamA": "전라남도청",
+     "playerAId": "201402001683",
+     "playerB": "송동주",
+     "teamB": "광주체육회",
+     "playerBId": "201205000983",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075812
+    },
+    {
+     "date": "2026-11-24",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "이지현",
+     "teamA": "대전체육회",
+     "playerAId": "200504008455",
+     "playerB": "이해인",
+     "teamB": "나주SC",
+     "playerBId": "202002004113",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075817
+    },
+    {
+     "date": "2026-11-24",
+     "division": "여자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "송채원",
+     "teamA": "인천체육회",
+     "playerAId": "200903026922",
+     "playerB": "장예원",
+     "teamB": "인천체육회",
+     "playerBId": "201601000670",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075818
+    },
+    {
+     "date": "2026-11-24",
+     "division": "여자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "오승희",
+     "teamA": "경남체육회",
+     "playerAId": "201209002253",
+     "playerB": "박솔민",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002002489",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075823
+    },
+    {
+     "date": "2026-11-24",
+     "division": "여자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "양연수",
+     "teamA": "전라남도청",
+     "playerAId": "200409006651",
+     "playerB": "이재인",
+     "teamB": "언양고",
+     "playerBId": "202305008081",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075824
+    },
+    {
+     "date": "2026-11-24",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "강우석",
+     "teamA": "울산체육회",
+     "playerAId": "201302005902",
+     "playerB": "오서진",
+     "teamB": "인천체육회",
+     "playerBId": "201605004663",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075829
+    },
+    {
+     "date": "2026-11-24",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 승자 순위전",
+     "playerA": "지동현",
+     "teamA": "경남체육회",
+     "playerAId": "201507002321",
+     "playerB": "유덕재",
+     "teamB": "울산체육회",
+     "playerBId": "201104000837",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075830
+    },
+    {
+     "date": "2026-11-24",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "류정민",
+     "teamA": "경북체육회",
+     "playerAId": "201505003438",
+     "playerB": "최호진",
+     "teamB": "경북체육회",
+     "playerBId": "201306001130",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075835
+    },
+    {
+     "date": "2026-11-24",
+     "division": "남자 일반부",
+     "round": "1-2위 토너먼트 패자 순위전",
+     "playerA": "이라온",
+     "teamA": "중앙대",
+     "playerAId": "201602011151",
+     "playerB": "박정식",
+     "teamB": "충남체육회",
+     "playerBId": "201103008064",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075836
+    },
+    {
+     "date": "2026-11-24",
+     "division": "남자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "임재현",
+     "teamA": "인천체육회",
+     "playerAId": "201402001427",
+     "playerB": "김현",
+     "teamB": "오남고",
+     "playerBId": "202303001958",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075841
+    },
+    {
+     "date": "2026-11-24",
+     "division": "남자 일반부",
+     "round": "3-4위 토너먼트 승자 순위전",
+     "playerA": "김찬영",
+     "teamA": "대구스쿼시유스",
+     "playerAId": "202203001906",
+     "playerB": "박민기",
+     "teamB": "한국체대",
+     "playerBId": "202006000140",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075842
+    }
+   ]
+  },
+  {
+   "tnmtId": 2271,
+   "name": "2027 청소년대표·꿈나무선수 선발전",
+   "start": "2026-11-25",
+   "end": "2026-11-27",
+   "matches": [
+    {
+     "date": "2026-11-25",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김민기",
+     "teamA": "연서중",
+     "playerAId": "202006003212",
+     "playerB": "강연우",
+     "teamB": "진접스쿼시",
+     "playerBId": "202302018875",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       6,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075912
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "이석현",
+     "teamA": "울산스쿼시",
+     "playerAId": "202302017098",
+     "playerB": "최현욱",
+     "teamB": "인천도림초",
+     "playerBId": "202103005535",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075913
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김민",
+     "teamA": "부산스쿼시",
+     "playerAId": "202403018707",
+     "playerB": "강예준",
+     "teamB": "Team HiT",
+     "playerBId": "202304049424",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075918
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김민기",
+     "teamA": "연서중",
+     "playerAId": "202006003212",
+     "playerB": "최현욱",
+     "teamB": "인천도림초",
+     "playerBId": "202103005535",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075919
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "강연우",
+     "teamA": "진접스쿼시",
+     "playerAId": "202302018875",
+     "playerB": "강예준",
+     "teamB": "Team HiT",
+     "playerBId": "202304049424",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075920
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "이석현",
+     "teamA": "울산스쿼시",
+     "playerAId": "202302017098",
+     "playerB": "김민",
+     "teamB": "부산스쿼시",
+     "playerBId": "202403018707",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075921
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "장승보",
+     "teamA": "남부안노을SC",
+     "playerAId": "202303008035",
+     "playerB": "김지완",
+     "teamB": "언양고",
+     "playerBId": "202407009605",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       18,
+       16
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075933
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김성주",
+     "teamA": "천안월봉고",
+     "playerAId": "202203007369",
+     "playerB": "류지안",
+     "teamB": "남부안노을SC",
+     "playerBId": "202202002116",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       4,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075934
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "윤태훈",
+     "teamA": "서울스쿼시",
+     "playerAId": "202209003037",
+     "playerB": "김서준",
+     "teamB": "장호원중",
+     "playerBId": "201904001822",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075939
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "장승보",
+     "teamA": "남부안노을SC",
+     "playerAId": "202303008035",
+     "playerB": "류지안",
+     "teamB": "남부안노을SC",
+     "playerBId": "202202002116",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075940
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김지완",
+     "teamA": "언양고",
+     "playerAId": "202407009605",
+     "playerB": "김서준",
+     "teamB": "장호원중",
+     "playerBId": "201904001822",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075941
+    },
+    {
+     "date": "2026-11-25",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김성주",
+     "teamA": "천안월봉고",
+     "playerAId": "202203007369",
+     "playerB": "윤태훈",
+     "teamB": "서울스쿼시",
+     "playerBId": "202209003037",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       12,
+       14
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075942
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "전예은",
+     "teamA": "Team HiT",
+     "playerAId": "202503003861",
+     "playerB": "이하임",
+     "teamB": "군포시스쿼시",
+     "playerBId": "202509004547",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       0
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075878
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "최은",
+     "teamA": "경기도스쿼시",
+     "playerAId": "202304014708",
+     "playerB": "이유나",
+     "teamB": "서울탑산초",
+     "playerBId": "202507026685",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075879
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "황예준",
+     "teamA": "부산스쿼시",
+     "playerAId": "202505009465",
+     "playerB": "송예준",
+     "teamB": "진안초",
+     "playerBId": "202501003369",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       0
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075884
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "김시우",
+     "teamA": "청주스쿼시SC",
+     "playerAId": "202307007967",
+     "playerB": "김동건",
+     "teamB": "진량초",
+     "playerBId": "202411001568",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075885
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 12세이하부",
+     "round": "풀리그",
+     "playerA": "박천",
+     "teamA": "청주스쿼시SC",
+     "playerAId": "202406007468",
+     "playerB": "이준서",
+     "teamB": "Team HiT",
+     "playerBId": "202305012079",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075891
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 12세이하부",
+     "round": "풀리그",
+     "playerA": "김현석",
+     "teamA": "장호원초",
+     "playerAId": "202204086936",
+     "playerB": "강그루",
+     "teamB": "이천스쿼시",
+     "playerBId": "202411001084",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       6,
+       11
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075892
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "구보민",
+     "teamA": "대정중",
+     "playerAId": "202206006488",
+     "playerB": "홍지우",
+     "teamB": "경기도스쿼시",
+     "playerBId": "202307007070",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       8
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075898
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "홍지우",
+     "teamA": "경기도스쿼시",
+     "playerAId": "202307007070",
+     "playerB": "안서율",
+     "teamB": "팔봉중",
+     "playerBId": "202403016789",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075900
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "안서율",
+     "teamA": "팔봉중",
+     "playerAId": "202403016789",
+     "playerB": "김아린",
+     "teamB": "충북체중",
+     "playerBId": "202303035971",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       2,
+       11
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075902
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김아린",
+     "teamA": "충북체중",
+     "playerAId": "202303035971",
+     "playerB": "정서윤",
+     "teamB": "인천동방초",
+     "playerBId": "202307004948",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075904
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "정서윤",
+     "teamA": "인천동방초",
+     "playerAId": "202307004948",
+     "playerB": "구보민",
+     "teamB": "대정중",
+     "playerBId": "202206006488",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075906
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "강예준",
+     "teamA": "Team HiT",
+     "playerAId": "202304049424",
+     "playerB": "최현욱",
+     "teamB": "인천도림초",
+     "playerBId": "202103005535",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       12,
+       10
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       6
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075907
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김민기",
+     "teamA": "연서중",
+     "playerAId": "202006003212",
+     "playerB": "김민",
+     "teamB": "부산스쿼시",
+     "playerBId": "202403018707",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075908
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "강예준",
+     "teamA": "Team HiT",
+     "playerAId": "202304049424",
+     "playerB": "이석현",
+     "teamB": "울산스쿼시",
+     "playerBId": "202302017098",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       6,
+       11
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075911
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김민",
+     "teamA": "부산스쿼시",
+     "playerAId": "202403018707",
+     "playerB": "강연우",
+     "teamB": "진접스쿼시",
+     "playerBId": "202302018875",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075914
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "강연우",
+     "teamA": "진접스쿼시",
+     "playerAId": "202302018875",
+     "playerB": "최현욱",
+     "teamB": "인천도림초",
+     "playerBId": "202103005535",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075916
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "이석현",
+     "teamA": "울산스쿼시",
+     "playerAId": "202302017098",
+     "playerB": "김민기",
+     "teamB": "연서중",
+     "playerBId": "202006003212",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       2,
+       11
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075917
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김도은",
+     "teamA": "세종여고",
+     "playerAId": "202006003279",
+     "playerB": "정단아",
+     "teamB": "경남스쿼시",
+     "playerBId": "202207001150",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075922
+    },
+    {
+     "date": "2026-11-26",
+     "division": "여자 18세이하부",
+     "round": "풀리그",
+     "playerA": "이재인",
+     "teamA": "언양고",
+     "playerAId": "202305008081",
+     "playerB": "문하람",
+     "teamB": "동일미래과학고",
+     "playerBId": "202002004153",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       18,
+       20
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075923
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김서준",
+     "teamA": "장호원중",
+     "playerAId": "201904001822",
+     "playerB": "류지안",
+     "teamB": "남부안노을SC",
+     "playerBId": "202202002116",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075928
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "장승보",
+     "teamA": "남부안노을SC",
+     "playerAId": "202303008035",
+     "playerB": "윤태훈",
+     "teamB": "서울스쿼시",
+     "playerBId": "202209003037",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075929
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김서준",
+     "teamA": "장호원중",
+     "playerAId": "201904001822",
+     "playerB": "김성주",
+     "teamB": "천안월봉고",
+     "playerBId": "202203007369",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       2
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075932
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "윤태훈",
+     "teamA": "서울스쿼시",
+     "playerAId": "202209003037",
+     "playerB": "김지완",
+     "teamB": "언양고",
+     "playerBId": "202407009605",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075935
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김지완",
+     "teamA": "언양고",
+     "playerAId": "202407009605",
+     "playerB": "류지안",
+     "teamB": "남부안노을SC",
+     "playerBId": "202202002116",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075937
+    },
+    {
+     "date": "2026-11-26",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김성주",
+     "teamA": "천안월봉고",
+     "playerAId": "202203007369",
+     "playerB": "장승보",
+     "teamB": "남부안노을SC",
+     "playerBId": "202303008035",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       4,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075938
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "이유나",
+     "teamA": "서울탑산초",
+     "playerAId": "202507026685",
+     "playerB": "이하임",
+     "teamB": "군포시스쿼시",
+     "playerBId": "202509004547",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075880
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "전예은",
+     "teamA": "Team HiT",
+     "playerAId": "202503003861",
+     "playerB": "최은",
+     "teamB": "경기도스쿼시",
+     "playerBId": "202304014708",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       2,
+       11
+      ],
+      [
+       0,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075881
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "최은",
+     "teamA": "경기도스쿼시",
+     "playerAId": "202304014708",
+     "playerB": "이하임",
+     "teamB": "군포시스쿼시",
+     "playerBId": "202509004547",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       0
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       0
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075882
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "이유나",
+     "teamA": "서울탑산초",
+     "playerAId": "202507026685",
+     "playerB": "전예은",
+     "teamB": "Team HiT",
+     "playerBId": "202503003861",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       12,
+       10
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       8,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075883
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "김동건",
+     "teamA": "진량초",
+     "playerAId": "202411001568",
+     "playerB": "송예준",
+     "teamB": "진안초",
+     "playerBId": "202501003369",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075886
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "황예준",
+     "teamA": "부산스쿼시",
+     "playerAId": "202505009465",
+     "playerB": "김시우",
+     "teamB": "청주스쿼시SC",
+     "playerBId": "202307007967",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075887
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "김시우",
+     "teamA": "청주스쿼시SC",
+     "playerAId": "202307007967",
+     "playerB": "송예준",
+     "teamB": "진안초",
+     "playerBId": "202501003369",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075888
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "꿈나무 풀리그",
+     "playerA": "김동건",
+     "teamA": "진량초",
+     "playerAId": "202411001568",
+     "playerB": "황예준",
+     "teamB": "부산스쿼시",
+     "playerBId": "202505009465",
+     "gamesA": 2,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       16,
+       18
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075889
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 12세이하부",
+     "round": "결승",
+     "playerA": "이라엘",
+     "teamA": "경기도스쿼시",
+     "playerAId": "202510000870",
+     "playerB": "신지원",
+     "teamB": "부산스쿼시",
+     "playerBId": "202308012659",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075890
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "풀리그",
+     "playerA": "강그루",
+     "teamA": "이천스쿼시",
+     "playerAId": "202411001084",
+     "playerB": "이준서",
+     "teamB": "Team HiT",
+     "playerBId": "202305012079",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       1
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075893
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "풀리그",
+     "playerA": "박천",
+     "teamA": "청주스쿼시SC",
+     "playerAId": "202406007468",
+     "playerB": "김현석",
+     "teamB": "장호원초",
+     "playerBId": "202204086936",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       9,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075894
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "풀리그",
+     "playerA": "김현석",
+     "teamA": "장호원초",
+     "playerAId": "202204086936",
+     "playerB": "이준서",
+     "teamB": "Team HiT",
+     "playerBId": "202305012079",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075895
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 12세이하부",
+     "round": "풀리그",
+     "playerA": "강그루",
+     "teamA": "이천스쿼시",
+     "playerAId": "202411001084",
+     "playerB": "박천",
+     "teamB": "청주스쿼시SC",
+     "playerBId": "202406007468",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       8
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075896
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "정서윤",
+     "teamA": "인천동방초",
+     "playerAId": "202307004948",
+     "playerB": "안서율",
+     "teamB": "팔봉중",
+     "playerBId": "202403016789",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075897
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "구보민",
+     "teamA": "대정중",
+     "playerAId": "202206006488",
+     "playerB": "김아린",
+     "teamB": "충북체중",
+     "playerBId": "202303035971",
+     "gamesA": 1,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       12,
+       14
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       6,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075899
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "홍지우",
+     "teamA": "경기도스쿼시",
+     "playerAId": "202307007070",
+     "playerB": "정서윤",
+     "teamB": "인천동방초",
+     "playerBId": "202307004948",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       14,
+       12
+      ],
+      [
+       7,
+       11
+      ],
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075901
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "안서율",
+     "teamA": "팔봉중",
+     "playerAId": "202403016789",
+     "playerB": "구보민",
+     "teamB": "대정중",
+     "playerBId": "202206006488",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       10,
+       12
+      ],
+      [
+       10,
+       12
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075903
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김아린",
+     "teamA": "충북체중",
+     "playerAId": "202303035971",
+     "playerB": "홍지우",
+     "teamB": "경기도스쿼시",
+     "playerBId": "202307007070",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       1,
+       11
+      ],
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075905
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "강연우",
+     "teamA": "진접스쿼시",
+     "playerAId": "202302018875",
+     "playerB": "이석현",
+     "teamB": "울산스쿼시",
+     "playerBId": "202302017098",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075909
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "김민",
+     "teamA": "부산스쿼시",
+     "playerAId": "202403018707",
+     "playerB": "최현욱",
+     "teamB": "인천도림초",
+     "playerBId": "202103005535",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       12,
+       14
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075910
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 15세이하부",
+     "round": "풀리그",
+     "playerA": "강예준",
+     "teamA": "Team HiT",
+     "playerAId": "202304049424",
+     "playerB": "김민기",
+     "teamB": "연서중",
+     "playerBId": "202006003212",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       3,
+       11
+      ],
+      [
+       5,
+       11
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075915
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 18세이하부",
+     "round": "풀리그",
+     "playerA": "문하람",
+     "teamA": "동일미래과학고",
+     "playerAId": "202002004153",
+     "playerB": "정단아",
+     "teamB": "경남스쿼시",
+     "playerBId": "202207001150",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       7
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       7
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075924
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김도은",
+     "teamA": "세종여고",
+     "playerAId": "202006003279",
+     "playerB": "이재인",
+     "teamB": "언양고",
+     "playerBId": "202305008081",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075925
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 18세이하부",
+     "round": "풀리그",
+     "playerA": "이재인",
+     "teamA": "언양고",
+     "playerAId": "202305008081",
+     "playerB": "정단아",
+     "teamB": "경남스쿼시",
+     "playerBId": "202207001150",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       3
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075926
+    },
+    {
+     "date": "2026-11-27",
+     "division": "여자 18세이하부",
+     "round": "풀리그",
+     "playerA": "문하람",
+     "teamA": "동일미래과학고",
+     "playerAId": "202002004153",
+     "playerB": "김도은",
+     "teamB": "세종여고",
+     "playerBId": "202006003279",
+     "gamesA": 3,
+     "gamesB": 1,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       9
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       11,
+       9
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075927
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김지완",
+     "teamA": "언양고",
+     "playerAId": "202407009605",
+     "playerB": "김성주",
+     "teamB": "천안월봉고",
+     "playerBId": "202203007369",
+     "gamesA": 0,
+     "gamesB": 0,
+     "winner": "B",
+     "points": [],
+     "reason": "기권",
+     "matchId": 100075930
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "윤태훈",
+     "teamA": "서울스쿼시",
+     "playerAId": "202209003037",
+     "playerB": "류지안",
+     "teamB": "남부안노을SC",
+     "playerBId": "202202002116",
+     "gamesA": 0,
+     "gamesB": 3,
+     "winner": "B",
+     "points": [
+      [
+       9,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075931
+    },
+    {
+     "date": "2026-11-27",
+     "division": "남자 18세이하부",
+     "round": "풀리그",
+     "playerA": "김서준",
+     "teamA": "장호원중",
+     "playerAId": "201904001822",
+     "playerB": "장승보",
+     "teamB": "남부안노을SC",
+     "playerBId": "202303008035",
+     "gamesA": 3,
+     "gamesB": 0,
+     "winner": "A",
+     "points": [
+      [
+       11,
+       5
+      ],
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       4
+      ]
+     ],
+     "reason": null,
+     "matchId": 100075936
+    }
+   ]
+  }
+ ]
+}
