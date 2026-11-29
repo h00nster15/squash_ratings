@@ -14,6 +14,9 @@ export interface Match {
   /** Games won by each side, e.g. 3 and 1 for a 3-1 result. */
   gamesA: number
   gamesB: number
+  /** Rally points each side won over the whole match, when the source gives game scores. */
+  pointsA?: number
+  pointsB?: number
   /** Set when the match was played as part of a tournament. */
   tournamentId?: string
   round?: string

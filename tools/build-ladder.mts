@@ -64,6 +64,9 @@ interface RawMatch {
   playerBId: string | null
   gamesA: number | null
   gamesB: number | null
+  /** Rally points over the whole match, when the source gives game scores. */
+  pointsA?: number
+  pointsB?: number
 }
 
 interface RawPlayer {
@@ -107,6 +110,34 @@ const merged = rawPlayers.length
 rawPlayers = rawPlayers.filter((p) => !alias.has(p.idNo))
 if (alias.size) console.log(alias.size + ' 등록번호 merged into ' + MERGES.length + ' people (' + merged + ' → ' + rawPlayers.length + ' players)')
 
+// --- Game scores ------------------------------------------------------------------
+// data/ksf/scores.json (tools/scrape-ksf-scores.mjs) holds the points of each game of
+// portal singles; the festival and Oh My Play files carry theirs. A row's points are
+// used only when the games they add up to agree with the stored result.
+const sumPoints = (m: RawMatch, games: number[][] | undefined) => {
+  if (!games?.length || m.gamesA == null || m.gamesB == null) return
+  const a = games.filter(([x, y]) => x > y).length
+  const b = games.filter(([x, y]) => y > x).length
+  if (a !== m.gamesA || b !== m.gamesB) return
+  m.pointsA = games.reduce((t, [x]) => t + x, 0)
+  m.pointsB = games.reduce((t, [, y]) => t + y, 0)
+}
+const SCORES_FILE = path.join(DIR, 'scores.json')
+if (fs.existsSync(SCORES_FILE)) {
+  const { tournaments } = JSON.parse(fs.readFileSync(SCORES_FILE, 'utf8')) as {
+    tournaments: Record<string, { round: string; playerA: string; playerB: string; points: number[][] }[]>
+  }
+  const key = (toCd: string, round: string | null, a: string, b: string) => `${toCd}|${round}|${a}|${b}`
+  const byKey = new Map<string, number[][]>()
+  for (const [toCd, rows] of Object.entries(tournaments)) for (const r of rows) byKey.set(key(toCd, r.round, r.playerA, r.playerB), r.points)
+  let n = 0
+  for (const m of rawMatches as (RawMatch & { playerA: string; playerB: string })[]) {
+    sumPoints(m, byKey.get(key(m.toCd, m.round, m.playerA, m.playerB)))
+    if (m.pointsA != null) n++
+  }
+  console.log(`${n} portal singles with game scores`)
+}
+
 // --- 전국체육대회 ---------------------------------------------------------------
 // data/ksf/festival.json (tools/scrape-festival.mjs) holds the festival's singles; it is
 // not on the KSF portal. Its rows carry a name, 시도 and 소속 but no 등록번호, so each
@@ -126,6 +157,7 @@ if (fs.existsSync(FESTIVAL_FILE)) {
         playerA: string; sidoA: string; teamA: string | null
         playerB: string; sidoB: string; teamB: string | null
         gamesA: number | null; gamesB: number | null
+        points?: number[][]
       }[]
     }[]
   }
@@ -157,6 +189,7 @@ if (fs.existsSync(FESTIVAL_FILE)) {
         toCd: `NF-${e.gameno}`, tournament: e.name, date: f.date, division: f.division, round: f.round,
         playerAId: a, playerBId: b, gamesA: f.gamesA, gamesB: f.gamesB,
       }
+      sumPoints(row, f.points)
       const at = rawMatches.findIndex((m) => m.date > f.date)
       rawMatches.splice(at < 0 ? rawMatches.length : at, 0, row)
       if (a && b) added++
@@ -181,6 +214,7 @@ if (fs.existsSync(OHMYPLAY_FILE)) {
         date: string; division: string; round: string | null
         playerAId: string | null; playerBId: string | null
         gamesA: number; gamesB: number
+        points?: number[][]
       }[]
     }[]
   }
@@ -192,6 +226,7 @@ if (fs.existsSync(OHMYPLAY_FILE)) {
         toCd: `OMP-${e.tnmtId}`, tournament: e.name, date: f.date, division: f.division, round: f.round,
         playerAId: realId(f.playerAId), playerBId: realId(f.playerBId), gamesA: f.gamesA, gamesB: f.gamesB,
       }
+      sumPoints(row, f.points)
       const at = rawMatches.findIndex((m) => m.date > f.date)
       rawMatches.splice(at < 0 ? rawMatches.length : at, 0, row)
       if (row.playerAId && row.playerBId && f.gamesA + f.gamesB > 0) added++
@@ -285,6 +320,7 @@ function rate(subset: Singles[]) {
     playerBId: m.playerBId,
     gamesA: m.gamesA,
     gamesB: m.gamesB,
+    ...(m.pointsA != null ? { pointsA: m.pointsA, pointsB: m.pointsB } : {}),
     weight: formatWeight(m.gamesA, m.gamesB),
   }))
   const { players: rated, glicko, elo } = computeHybrid(players, matches)
@@ -394,8 +430,15 @@ const isStudentNow = (id: string) => {
   if (!isStudentDivision(div) || b == null) return false
   return now.getFullYear() - b <= (/대학부/.test(div) ? MAX_AGE.university : MAX_AGE.junior)
 }
+// A 일반부 match with a current student in it (on either side) is kept on record — it
+// shows on both players' pages — but rates no one: a student's senior results are
+// recorded only (owner, 2026-11-28). "Current student" = listed on the student ladder
+// now (isStudentNow), so a player who has since moved up keeps their old senior results.
+const recordOnly = (m: Singles) => ladderOf(m.division) === OPEN.key && (isStudentNow(m.playerAId) || isStudentNow(m.playerBId))
+const recordOnlyCount = singles.filter(recordOnly).length
+if (recordOnlyCount) console.log(`${recordOnlyCount} 일반부 matches with a current student kept on record, not rated`)
 for (const L of [OPEN, STUDENT]) {
-  const subset = singles.filter((m) => ladderOf(m.division) === L.key)
+  const subset = singles.filter((m) => ladderOf(m.division) === L.key && !recordOnly(m))
   const { entries: rated, tournamentDelta } = rate(subset)
   // Players who left student draws still shaped everyone's ratings, but leave the student list.
   const entries = L.key === STUDENT.key ? rated.filter((e) => isStudentNow(e.id)) : rated
