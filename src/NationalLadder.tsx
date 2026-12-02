@@ -13,7 +13,6 @@ import {
   PRIMARY,
   PROVISIONAL_MATCHES,
   PROVISIONAL_RD,
-  rankOf,
   SEXES,
   TERM_KEYS,
   type AgeGroup,
@@ -111,6 +110,15 @@ export function NationalLadder() {
   const shown = rows.slice(0, limit)
   const lastTournament = ladder.tournaments[ladder.tournaments.length - 1]
   const latest = latestChange(ladderKey)
+  // The place before the latest tournament, counted in the same list the number beside it
+  // comes from (this age group, 시도 and search), so ▲▼ is the move within what is shown
+  // rather than within the whole pool. Only the 3-year list has a before-ranking.
+  const prevPlace = useMemo(() => {
+    if (!latest || !isPrimary) return null
+    const before = rows.filter(({ e }) => latest.prevRank.has(e.id))
+    before.sort((a, b) => latest.prevRank.get(a.e.id)! - latest.prevRank.get(b.e.id)!)
+    return new Map(before.map(({ e }, i) => [e.id, i + 1]))
+  }, [latest, isPrimary, rows])
   const reset = () => setLimit(PAGE)
 
   return (
@@ -267,7 +275,7 @@ export function NationalLadder() {
                   >
                     <td className="muted rank">
                       {ranks[i] ?? '—'}
-                      {latest && <RankMove now={rankOf(ladderKey, e.id)} before={latest.prevRank.get(e.id)} />}
+                      {prevPlace && <RankMove now={ranks[i]} before={prevPlace.get(e.id)} />}
                     </td>
                     <td>
                       <a className="player-link" href={`#player/${p.id}`}>
@@ -334,8 +342,8 @@ export function NationalLadder() {
         player back after a year away returns with a −100 penalty). Only active players are numbered; pick
         Inactive or All to see the rest. Inactive players' matches still count towards everyone else's rating,
         and their own page still shows them. ± is the uncertainty. 최근 is each player's rating change at the
-        latest tournament on this ladder, and ▲▼ beside the place is how far they moved in the national ranking
-        (this sex, active players) at that tournament; NEW means not ranked before it. Dimmed rows are inactive or provisional (±
+        latest tournament on this ladder, and ▲▼ beside the place is how far they moved at that tournament
+        in the list as shown (this sex, active players, and the age group or 시도 picked; 3-year list only); NEW means not ranked before it. Dimmed rows are inactive or provisional (±
         above {PROVISIONAL_RD}, or too few open matches).
       </p>
     </>
