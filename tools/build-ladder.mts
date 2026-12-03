@@ -11,13 +11,16 @@
 // about adult strength: a 46-6 record in a girls' U18 draw proves dominance of
 // that pool and nothing else. So
 //   open    – the national (senior) ladder: 일반부 draws only. A student
-//             appears here only through such results, and is provisional
-//             until they have a few.
+//             appears here only through such results, starting from their
+//             student rating less a drop (see GRAD_DROP), provisional until
+//             they have a few.
 //   student – 12세이하 / 15세이하 / 18세이하 / 대학부 draws, one pool: players
 //             link the age groups as they move up (U18 → 대학부 especially),
 //             whereas 대학부 is barely linked to 일반부 (1-18 in open draws).
-//             Only players whose last rated draw was a student draw, and who
-//             have not aged out, are LISTED; everyone's matches still count.
+//             Only players who are still students (see isStudentNow: 소속 and
+//             results, ignoring 전국체전 / 코리아오픈 / 실업선수권 / 선발전 in
+//             일반부) and have not aged out are LISTED; everyone's matches
+//             still count.
 // Every match belongs to exactly one ladder. Each tournament is one rating
 // period. Team events, doubles and walkovers (0-0) are skipped.
 
@@ -273,11 +276,11 @@ function roundLabel(m: Singles): string | null {
 }
 
 // --- Rate one pool ---------------------------------------------------------
-function rate(subset: Singles[]) {
+function rate(subset: Singles[], seed: Map<string, number> = new Map()) {
   // Each player starts at the level of their first draw in this pool.
   const firstDivision = new Map<string, string>()
   for (const m of subset) for (const id of [m.playerAId, m.playerBId]) if (!firstDivision.has(id)) firstDivision.set(id, m.division) // date-ordered
-  const players: Player[] = rawPlayers.map((p) => ({ id: p.idNo, name: p.name, startRating: startRatingOf(firstDivision.get(p.idNo) ?? '') }))
+  const players: Player[] = rawPlayers.map((p) => ({ id: p.idNo, name: p.name, startRating: seed.get(p.idNo) ?? startRatingOf(firstDivision.get(p.idNo) ?? '') }))
   const matches: Match[] = subset.map((m, i) => ({
     id: String(i),
     date: m.date,
@@ -381,22 +384,65 @@ const deltaOf = new Map<Singles, { [id: string]: number }>()
 const laddersOfPlayer = new Map<string, string[]>() // where a player is listed
 const playedOn = new Map<string, string[]>() // where a player has rated matches at all
 const birthYear = new Map(rawPlayers.map((p) => [p.idNo, p.birthYear]))
-const lastRatedDivision = new Map<string, string>()
-// A 선발전 (national team trial) puts the best students into the senior draw for a few
-// days; that is not leaving student squash, so it does not move anyone off the student
-// list. Its matches still count on the open ladder like any 일반부 result.
-const isTrial = (m: Singles) => /선발전/.test(m.tournament) && !isStudentDivision(m.division)
-for (const m of singles) if (!isTrial(m)) for (const id of [m.playerAId, m.playerBId]) lastRatedDivision.set(id, m.division) // date-ordered
-/** Still a student: last rated draw was a student draw, and not past that draw's age limit. */
+// Students may also enter 일반부 at a few events without leaving student squash:
+// 대학생 at 전국체전, 코리아오픈 and 전국실업선수권, 고등·중학생 at 코리아오픈, and the best
+// of them at a 선발전. Those 일반부 draws say nothing about status. A player moves to
+// 일반부 only by graduating, which shows as a 일반부 result at any OTHER event. Status
+// follows the latest year with such evidence: a 일반부 result at another event that
+// year → 일반부, otherwise (student draws only) → still a student. A gap (군 복무)
+// changes nothing: a 대학생 who comes back to 대학부 draws is still a student.
+const isCrossover = (m: Singles) => !isStudentDivision(m.division) && /전국체육대회|코리아\s*오픈|실업|선발전/.test(m.tournament)
+const lastStudent = new Map<string, Singles>()
+const lastSeniorYear = new Map<string, string>() // 일반부 at a non-crossover event
+for (const m of singles) for (const id of [m.playerAId, m.playerBId]) {
+  if (isStudentDivision(m.division)) lastStudent.set(id, m) // date-ordered
+  else if (!isCrossover(m)) lastSeniorYear.set(id, m.date.slice(0, 4))
+}
+// For 대학부 players the 소속 usually settles it: a 대학생 is listed under their 대학교,
+// a graduate under a 연맹, 체육회 or 시청·도청 (실업팀). A club says nothing — some 대학생
+// are registered through one — so then, as for younger players (often registered via a
+// club or 연맹), only the results above decide.
+const latestTeam = new Map(rawPlayers.map((p) => [p.idNo, p.teams[0] ?? ''])) // scraper walks tournaments newest-first
+const isUniversityTeam = (team: string) => /대학/.test(team)
+const isSeniorTeam = (team: string) => /연맹|체육회|시청|도청|군청|구청|공사|공단/.test(team)
+/** Still a student: by 소속 for 대학부 players, otherwise no 일반부 result at a non-crossover event in that year or later; and not past the draw's age limit. */
 const isStudentNow = (id: string) => {
-  const div = lastRatedDivision.get(id) ?? ''
+  const last = lastStudent.get(id)
   const b = birthYear.get(id)
-  if (!isStudentDivision(div) || b == null) return false
-  return now.getFullYear() - b <= (/대학부/.test(div) ? MAX_AGE.university : MAX_AGE.junior)
+  if (!last || b == null) return false
+  const team = latestTeam.get(id) ?? ''
+  if (/대학부/.test(last.division) && isUniversityTeam(team)) { /* still a student */ }
+  else if (/대학부/.test(last.division) && isSeniorTeam(team)) return false
+  else if ((lastSeniorYear.get(id) ?? '') >= last.date.slice(0, 4)) return false
+  return now.getFullYear() - b <= (/대학부/.test(last.division) ? MAX_AGE.university : MAX_AGE.junior)
+}
+// --- Where a student enters the open ladder ---------------------------------
+// A student entering 일반부 (≥ GRAD_MIN student matches first) starts there at their
+// student rating at that moment minus a drop set by the student draw they last played,
+// not at 1500. Fitted on past entrants (owner's simulation, 2026-12-03): student
+// ratings overstate adult strength most for 대학부 (a small closed pool), less for
+// 고등부; 중등부 entrants matched their student rating. It beat a flat 1500 and a
+// single drop for all, in and out of sample.
+const GRAD_MIN = 5
+const GRAD_DROP: [RegExp, number][] = [[/대학부/, 300], [/18세이하/, 200], [/(12|15)세이하/, 0]]
+const studentSubset = singles.filter((m) => ladderOf(m.division) === STUDENT.key)
+const studentRun = rate(studentSubset)
+const seed = new Map<string, number>()
+{
+  const hist = new Map(studentRun.entries.map((e) => [e.id, e.history]))
+  const firstOpen = new Map<string, string>()
+  for (const m of singles) if (ladderOf(m.division) === OPEN.key) for (const id of [m.playerAId, m.playerBId]) if (!firstOpen.has(id)) firstOpen.set(id, m.date)
+  for (const [id, d] of firstOpen) {
+    const n = studentSubset.filter((m) => m.date < d && (m.playerAId === id || m.playerBId === id)).length
+    const h = (hist.get(id) ?? []).filter((x) => x.date < d)
+    const lastDiv = studentSubset.filter((m) => m.date < d && (m.playerAId === id || m.playerBId === id)).at(-1)?.division ?? ''
+    if (n >= GRAD_MIN && h.length) seed.set(id, h[h.length - 1].rating - (GRAD_DROP.find(([re]) => re.test(lastDiv))?.[1] ?? 0))
+  }
+  console.log(seed.size + ' students seeded on the open ladder (대학부 −300, 고등부 −200, 중등부 0)')
 }
 for (const L of [OPEN, STUDENT]) {
   const subset = singles.filter((m) => ladderOf(m.division) === L.key)
-  const { entries: rated, tournamentDelta } = rate(subset)
+  const { entries: rated, tournamentDelta } = L.key === STUDENT.key ? studentRun : rate(subset, seed)
   // Players who left student draws still shaped everyone's ratings, but leave the student list.
   const entries = L.key === STUDENT.key ? rated.filter((e) => isStudentNow(e.id)) : rated
   for (const [m, d] of tournamentDelta) deltaOf.set(m, d)
@@ -422,7 +468,8 @@ const info = rawPlayers
     sex: p.sex,
     team: p.teams[0] ?? null, // scraper walks tournaments newest-first
     sido: p.sido,
-    lastDivision: lastDivision.get(p.idNo) ?? null,
+    // A student's label is their student draw, even after a 전국체전 / 코리아오픈 / 실업선수권 / 선발전 in 일반부.
+    lastDivision: (isStudentNow(p.idNo) ? lastStudent.get(p.idNo)?.division : lastDivision.get(p.idNo)) ?? null,
     ladders: laddersOfPlayer.get(p.idNo) ?? [],
   }))
 
