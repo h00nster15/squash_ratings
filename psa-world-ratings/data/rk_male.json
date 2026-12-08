@@ -1,0 +1,6230 @@
+[
+{
+"Id": "88",
+"Name": "Mostafa Asal",
+"Country": "EGY",
+"World Ranking": 1
+},
+{
+"Id": "233",
+"Name": "Paul Coll",
+"Country": "NZL",
+"World Ranking": 2
+},
+{
+"Id": "312",
+"Name": "Diego Elias",
+"Country": "PER",
+"World Ranking": 3
+},
+{
+"Id": "1337",
+"Name": "Mohamad Zakaria",
+"Country": "EGY",
+"World Ranking": 4
+},
+{
+"Id": "7",
+"Name": "Karim Gawad",
+"Country": "EGY",
+"World Ranking": 5
+},
+{
+"Id": "251",
+"Name": "Victor Crouin",
+"Country": "FRA",
+"World Ranking": 6
+},
+{
+"Id": "726",
+"Name": "Joel Makin",
+"Country": "WAL",
+"World Ranking": 7
+},
+{
+"Id": "326",
+"Name": "Marwan ElShorbagy",
+"Country": "ENG",
+"World Ranking": 8
+},
+{
+"Id": "516",
+"Name": "Youssef Ibrahim",
+"Country": "EGY",
+"World Ranking": 9
+},
+{
+"Id": "17",
+"Name": "Aly Abou Eleinen",
+"Country": "EGY",
+"World Ranking": 10
+},
+{
+"Id": "191",
+"Name": "Leonel Cardenas",
+"Country": "MEX",
+"World Ranking": 11
+},
+{
+"Id": "327",
+"Name": "Mohamed ElShorbagy",
+"Country": "ENG",
+"World Ranking": 12
+},
+{
+"Id": "316",
+"Name": "Yahya Elnawasany",
+"Country": "EGY",
+"World Ranking": 13
+},
+{
+"Id": "1154",
+"Name": "Youssef Soliman",
+"Country": "EGY",
+"World Ranking": 14
+},
+{
+"Id": "862",
+"Name": "Eain Yow Ng",
+"Country": "MAS",
+"World Ranking": 15
+},
+{
+"Id": "749",
+"Name": "Gregoire Marche",
+"Country": "FRA",
+"World Ranking": 16
+},
+{
+"Id": "764",
+"Name": "Baptiste Masotti",
+"Country": "FRA",
+"World Ranking": 17
+},
+{
+"Id": "1165",
+"Name": "Dimitri Steinmann",
+"Country": "SUI",
+"World Ranking": 18
+},
+{
+"Id": "542",
+"Name": "Declan James",
+"Country": "JAM",
+"World Ranking": 19
+},
+{
+"Id": "1231",
+"Name": "Kareem El Torkey",
+"Country": "EGY",
+"World Ranking": 20
+},
+{
+"Id": "19",
+"Name": "Mohamed Abouelghar",
+"Country": "EGY",
+"World Ranking": 21
+},
+{
+"Id": "1073",
+"Name": "Melvil Scianimanico",
+"Country": "FRA",
+"World Ranking": 22
+},
+{
+"Id": "169",
+"Name": "Jonah Bryant",
+"Country": "ENG",
+"World Ranking": 23
+},
+{
+"Id": "168",
+"Name": "Timothy Brownell",
+"Country": "USA",
+"World Ranking": 24
+},
+{
+"Id": "705",
+"Name": "Greg Lobban",
+"Country": "AUS",
+"World Ranking": 25
+},
+{
+"Id": "1134",
+"Name": "Abhay Singh",
+"Country": "IND",
+"World Ranking": 26
+},
+{
+"Id": "1014",
+"Name": "Miguel Rodriguez",
+"Country": "COL",
+"World Ranking": 27
+},
+{
+"Id": "1342",
+"Name": "Noor Zaman",
+"Country": "PAK",
+"World Ranking": 28
+},
+{
+"Id": "267",
+"Name": "Fares Dessouky",
+"Country": "EGY",
+"World Ranking": 29
+},
+{
+"Id": "1264",
+"Name": "Juan Vargas",
+"Country": "COL",
+"World Ranking": 30
+},
+{
+"Id": "289",
+"Name": "Auguste Dussourd",
+"Country": "FRA",
+"World Ranking": 31
+},
+{
+"Id": "730",
+"Name": "Curtis Malik",
+"Country": "ENG",
+"World Ranking": 32
+},
+{
+"Id": "1083",
+"Name": "Velavan Senthilkumar",
+"Country": "IND",
+"World Ranking": 33
+},
+{
+"Id": "218",
+"Name": "Veer Chotrani",
+"Country": "IND",
+"World Ranking": 34
+},
+{
+"Id": "1302",
+"Name": "Yannick Wilhelmi",
+"Country": "SUI",
+"World Ranking": 35
+},
+{
+"Id": "830",
+"Name": "Nicolas Mueller",
+"Country": "SUI",
+"World Ranking": 36
+},
+{
+"Id": "1227",
+"Name": "Sam Todd",
+"Country": "ENG",
+"World Ranking": 37
+},
+{
+"Id": "444",
+"Name": "Karim El Hammamy",
+"Country": "EGY",
+"World Ranking": 38
+},
+{
+"Id": "548",
+"Name": "Bernat Jaume",
+"Country": "ESP",
+"World Ranking": 39
+},
+{
+"Id": "640",
+"Name": "Matias Knudsen",
+"Country": "COL",
+"World Ranking": 40
+},
+{
+"Id": "475",
+"Name": "Simon Herbert",
+"Country": "ENG",
+"World Ranking": 41
+},
+{
+"Id": "460",
+"Name": "Adam Hawal",
+"Country": "EGY",
+"World Ranking": 42
+},
+{
+"Id": "598",
+"Name": "Salman Khalil",
+"Country": "EGY",
+"World Ranking": 43
+},
+{
+"Id": "929",
+"Name": "Ivan Perez",
+"Country": "ESP",
+"World Ranking": 44
+},
+{
+"Id": "1242",
+"Name": "Ryunosuke Tsukue",
+"Country": "JPN",
+"World Ranking": 45
+},
+{
+"Id": "526",
+"Name": "Muhammad Ashab Irfan",
+"Country": "PAK",
+"World Ranking": 46
+},
+{
+"Id": "1025",
+"Name": "Patrick Rooney",
+"Country": "ENG",
+"World Ranking": 47
+},
+{
+"Id": "582",
+"Name": "Raphael Kandra",
+"Country": "GER",
+"World Ranking": 48
+},
+{
+"Id": "670",
+"Name": "Alex Lau",
+"Country": "HKG",
+"World Ranking": 49
+},
+{
+"Id": "794",
+"Name": "Toufik Mekhalfi",
+"Country": "FRA",
+"World Ranking": 50
+},
+{
+"Id": "895",
+"Name": "Iker Pajares",
+"Country": "ESP",
+"World Ranking": 51
+},
+{
+"Id": "328",
+"Name": "Moustafa Elsirty",
+"Country": "EGY",
+"World Ranking": 52
+},
+{
+"Id": "323",
+"Name": "Mohamed ElSherbini",
+"Country": "SLO",
+"World Ranking": 53
+},
+{
+"Id": "222",
+"Name": "Joachim Chuah",
+"Country": "MAS",
+"World Ranking": 54
+},
+{
+"Id": "479",
+"Name": "Mazen Hesham",
+"Country": "EGY",
+"World Ranking": 55
+},
+{
+"Id": "688",
+"Name": "Henry Leung",
+"Country": "HKG",
+"World Ranking": 56
+},
+{
+"Id": "352",
+"Name": "Balazs Farkas",
+"Country": "HUN",
+"World Ranking": 57
+},
+{
+"Id": "1202",
+"Name": "Ramit Tandon",
+"Country": "IND",
+"World Ranking": 58
+},
+{
+"Id": "1307",
+"Name": "Finnlay Withington",
+"Country": "ENG",
+"World Ranking": 59
+},
+{
+"Id": "893",
+"Name": "Samuel Osborne - Wylde",
+"Country": "ENG",
+"World Ranking": 60
+},
+{
+"Id": "140",
+"Name": "David Bernet",
+"Country": "SUI",
+"World Ranking": 61
+},
+{
+"Id": "1127",
+"Name": "Yassin Shohdy",
+"Country": "EGY",
+"World Ranking": 62
+},
+{
+"Id": "341",
+"Name": "Emyr Evans",
+"Country": "WAL",
+"World Ranking": 63
+},
+{
+"Id": "551",
+"Name": "Sanjay Jeeva",
+"Country": "MAS",
+"World Ranking": 64
+},
+{
+"Id": "596",
+"Name": "Amir Khaled-Jousselin",
+"Country": "FRA",
+"World Ranking": 65
+},
+{
+"Id": "614",
+"Name": "Muhammad Asim Khan",
+"Country": "PAK",
+"World Ranking": 66
+},
+{
+"Id": "1288",
+"Name": "Tom Walsh",
+"Country": "ENG",
+"World Ranking": 67
+},
+{
+"Id": "1144",
+"Name": "Yee Xian Siow",
+"Country": "MAS",
+"World Ranking": 68
+},
+{
+"Id": "1112",
+"Name": "Mohamed Sharaf",
+"Country": "EGY",
+"World Ranking": 69
+},
+{
+"Id": "1041",
+"Name": "Omar Said",
+"Country": "EGY",
+"World Ranking": 70
+},
+{
+"Id": "1160",
+"Name": "Nicholas Spizzirri",
+"Country": "USA",
+"World Ranking": 71
+},
+{
+"Id": "103",
+"Name": "Jeremias Azaña",
+"Country": "ARG",
+"World Ranking": 72
+},
+{
+"Id": "92",
+"Name": "Marwan Assal",
+"Country": "EGY",
+"World Ranking": 73
+},
+{
+"Id": "1298",
+"Name": "Joseph White",
+"Country": "AUS",
+"World Ranking": 74
+},
+{
+"Id": "1021",
+"Name": "Leandro Romiglio",
+"Country": "ARG",
+"World Ranking": 75
+},
+{
+"Id": "735",
+"Name": "Perry Malik",
+"Country": "ENG",
+"World Ranking": 76
+},
+{
+"Id": "257",
+"Name": "Rowan Damming",
+"Country": "NED",
+"World Ranking": 77
+},
+{
+"Id": "402",
+"Name": "Mohamed Gohar",
+"Country": "EGY",
+"World Ranking": 78
+},
+{
+"Id": "313",
+"Name": "Ibrahim Elkabbani",
+"Country": "EGY",
+"World Ranking": 79
+},
+{
+"Id": "205",
+"Name": "Ameeshenraj Chandaran",
+"Country": "MAS",
+"World Ranking": 80
+},
+{
+"Id": "342",
+"Name": "Rhys Evans",
+"Country": "WAL",
+"World Ranking": 81
+},
+{
+"Id": "225",
+"Name": "Edwin Clain",
+"Country": "FRA",
+"World Ranking": 82
+},
+{
+"Id": "321",
+"Name": "Yassin Elshafei",
+"Country": "EGY",
+"World Ranking": 83
+},
+{
+"Id": "854",
+"Name": "Mohamed Nasser",
+"Country": "EGY",
+"World Ranking": 84
+},
+{
+"Id": "117",
+"Name": "David Baillargeon",
+"Country": "CAN",
+"World Ranking": 85
+},
+{
+"Id": "623",
+"Name": "Shahjahan Khan",
+"Country": "USA",
+"World Ranking": 86
+},
+{
+"Id": "1149",
+"Name": "Rui Soares",
+"Country": "POR",
+"World Ranking": 87
+},
+{
+"Id": "333",
+"Name": "Alejandro Enriquez",
+"Country": "GUA",
+"World Ranking": 88
+},
+{
+"Id": "44",
+"Name": "Abdulla Al-Tamimi",
+"Country": "QAT",
+"World Ranking": 89
+},
+{
+"Id": "517",
+"Name": "Ziad Ibrahim",
+"Country": "EGY",
+"World Ranking": 90
+},
+{
+"Id": "990",
+"Name": "Seif Refaay",
+"Country": "EGY",
+"World Ranking": 91
+},
+{
+"Id": "581",
+"Name": "Mohammad Syafiq Kamal",
+"Country": "MAS",
+"World Ranking": 92
+},
+{
+"Id": "170",
+"Name": "Sam Buckley",
+"Country": "IRL",
+"World Ranking": 93
+},
+{
+"Id": "12216",
+"Name": "Adham Roshdy",
+"Country": "EGY",
+"World Ranking": 94
+},
+{
+"Id": "901",
+"Name": "Marek Panacek",
+"Country": "CZE",
+"World Ranking": 95
+},
+{
+"Id": "690",
+"Name": "Macéo Levy",
+"Country": "FRA",
+"World Ranking": 96
+},
+{
+"Id": "1261",
+"Name": "Dewald van Niekerk",
+"Country": "RSA",
+"World Ranking": 97
+},
+{
+"Id": "1473",
+"Name": "Ahmed Said Sobhy",
+"Country": "EGY",
+"World Ranking": 98
+},
+{
+"Id": "900",
+"Name": "Ronald Palomino",
+"Country": "COL",
+"World Ranking": 99
+},
+{
+"Id": "96",
+"Name": "Benjamin Aubert",
+"Country": "FRA",
+"World Ranking": 100
+},
+{
+"Id": "1286",
+"Name": "Adrian Waller",
+"Country": "ENG",
+"World Ranking": 101
+},
+{
+"Id": "865",
+"Name": "Brice Nicolas",
+"Country": "FRA",
+"World Ranking": 102
+},
+{
+"Id": "287",
+"Name": "Oliver Dunbar",
+"Country": "NZL",
+"World Ranking": 103
+},
+{
+"Id": "948",
+"Name": "Daniel Poleshchuk",
+"Country": "ISR",
+"World Ranking": 104
+},
+{
+"Id": "435",
+"Name": "Abdullah Hafez",
+"Country": "EGY",
+"World Ranking": 105
+},
+{
+"Id": "525",
+"Name": "Nasir Iqbal",
+"Country": "PAK",
+"World Ranking": 106
+},
+{
+"Id": "1199",
+"Name": "Seif Tamer",
+"Country": "EGY",
+"World Ranking": 107
+},
+{
+"Id": "495",
+"Name": "Dillon Huang",
+"Country": "USA",
+"World Ranking": 108
+},
+{
+"Id": "676",
+"Name": "Duncan Lee",
+"Country": "MAS",
+"World Ranking": 109
+},
+{
+"Id": "819",
+"Name": "Dylan Molinaro",
+"Country": "AUS",
+"World Ranking": 110
+},
+{
+"Id": "658",
+"Name": "Matthew Lai",
+"Country": "HKG",
+"World Ranking": 111
+},
+{
+"Id": "398",
+"Name": "Diego Gobbi",
+"Country": "BRA",
+"World Ranking": 112
+},
+{
+"Id": "748",
+"Name": "Francesco Marcantonio",
+"Country": "PAR",
+"World Ranking": 113
+},
+{
+"Id": "1228",
+"Name": "Aly Tolba",
+"Country": "EGY",
+"World Ranking": 114
+},
+{
+"Id": "204",
+"Name": "Suraj Kumar Chand",
+"Country": "IND",
+"World Ranking": 115
+},
+{
+"Id": "462",
+"Name": "Naoki Hayashi",
+"Country": "JPN",
+"World Ranking": 116
+},
+{
+"Id": "1155",
+"Name": "Jakub Solnicky",
+"Country": "CZE",
+"World Ranking": 117
+},
+{
+"Id": "98",
+"Name": "Alfredo Avila Vergara",
+"Country": "MEX",
+"World Ranking": 118
+},
+{
+"Id": "887",
+"Name": "Yannik Omlor",
+"Country": "GER",
+"World Ranking": 119
+},
+{
+"Id": "113",
+"Name": "Kareem Badawi",
+"Country": "EGY",
+"World Ranking": 120
+},
+{
+"Id": "1197",
+"Name": "Marwan Tamer",
+"Country": "EGY",
+"World Ranking": 120
+},
+{
+"Id": "436",
+"Name": "Louai Hafez",
+"Country": "SUI",
+"World Ranking": 122
+},
+{
+"Id": "1285",
+"Name": "Nick Wall",
+"Country": "ENG",
+"World Ranking": 123
+},
+{
+"Id": "514",
+"Name": "Muhammad Huzaifa Ibrahim",
+"Country": "PAK",
+"World Ranking": 124
+},
+{
+"Id": "334",
+"Name": "Josue Enriquez",
+"Country": "GUA",
+"World Ranking": 125
+},
+{
+"Id": "731",
+"Name": "Heston Malik",
+"Country": "ENG",
+"World Ranking": 126
+},
+{
+"Id": "1043",
+"Name": "Cesar Salazar",
+"Country": "MEX",
+"World Ranking": 127
+},
+{
+"Id": "1050",
+"Name": "Will Salter",
+"Country": "ENG",
+"World Ranking": 128
+},
+{
+"Id": "493",
+"Name": "Hazem Hossam",
+"Country": "EGY",
+"World Ranking": 129
+},
+{
+"Id": "1220",
+"Name": "Elijah Thomas",
+"Country": "NZL",
+"World Ranking": 130
+},
+{
+"Id": "332",
+"Name": "Tomotaka Endo",
+"Country": "JPN",
+"World Ranking": 131
+},
+{
+"Id": "648",
+"Name": "Nathan Kueh",
+"Country": "MAS",
+"World Ranking": 132
+},
+{
+"Id": "1212",
+"Name": "Owain Taylor",
+"Country": "WAL",
+"World Ranking": 133
+},
+{
+"Id": "620",
+"Name": "Salim Khan",
+"Country": "USA",
+"World Ranking": 134
+},
+{
+"Id": "1232",
+"Name": "Juan Torres",
+"Country": "COL",
+"World Ranking": 135
+},
+{
+"Id": "1044",
+"Name": "Sebastian Salazar",
+"Country": "MEX",
+"World Ranking": 136
+},
+{
+"Id": "330",
+"Name": "Salah Eltorgman",
+"Country": "CAN",
+"World Ranking": 137
+},
+{
+"Id": "949",
+"Name": "Sergio Garcia",
+"Country": "ESP",
+"World Ranking": 138
+},
+{
+"Id": "729",
+"Name": "Bailey Malik",
+"Country": "ENG",
+"World Ranking": 139
+},
+{
+"Id": "155",
+"Name": "Baptiste Bouin",
+"Country": "FRA",
+"World Ranking": 140
+},
+{
+"Id": "663",
+"Name": "Ravindu Laksiri",
+"Country": "SRI",
+"World Ranking": 141
+},
+{
+"Id": "609",
+"Name": "Hamza Khan",
+"Country": "PAK",
+"World Ranking": 142
+},
+{
+"Id": "1440",
+"Name": "Eiad Daoud",
+"Country": "EGY",
+"World Ranking": 143
+},
+{
+"Id": "185",
+"Name": "Viktor Byrtus",
+"Country": "CZE",
+"World Ranking": 144
+},
+{
+"Id": "476",
+"Name": "Andres Herrera",
+"Country": "COL",
+"World Ranking": 145
+},
+{
+"Id": "1121",
+"Name": "Shady El Sherbiny",
+"Country": "EGY",
+"World Ranking": 146
+},
+{
+"Id": "1191",
+"Name": "Benedek Takacs",
+"Country": "HUN",
+"World Ranking": 147
+},
+{
+"Id": "937",
+"Name": "Joshua Phinera",
+"Country": "FRA",
+"World Ranking": 148
+},
+{
+"Id": "12816",
+"Name": "Tad Carney",
+"Country": "USA",
+"World Ranking": 149
+},
+{
+"Id": "992",
+"Name": "Aqeel Rehman",
+"Country": "AUT",
+"World Ranking": 150
+},
+{
+"Id": "1309",
+"Name": "Chi Him Wong",
+"Country": "HKG",
+"World Ranking": 151
+},
+{
+"Id": "197",
+"Name": "Jared Carter",
+"Country": "ENG",
+"World Ranking": 152
+},
+{
+"Id": "447",
+"Name": "Joeri Hapers",
+"Country": "BEL",
+"World Ranking": 153
+},
+{
+"Id": "1080",
+"Name": "Om Semwal",
+"Country": "IND",
+"World Ranking": 154
+},
+{
+"Id": "33",
+"Name": "Karim Aguib Michael",
+"Country": "CAN",
+"World Ranking": 155
+},
+{
+"Id": "1148",
+"Name": "Ben Smith",
+"Country": "ENG",
+"World Ranking": 156
+},
+{
+"Id": "721",
+"Name": "Brendan MacDonald",
+"Country": "AUS",
+"World Ranking": 157
+},
+{
+"Id": "952",
+"Name": "Segundo Portabales",
+"Country": "ARG",
+"World Ranking": 158
+},
+{
+"Id": "1088",
+"Name": "Wa Sern Low",
+"Country": "MAS",
+"World Ranking": 159
+},
+{
+"Id": "214",
+"Name": "Lwamba Chileshe",
+"Country": "NZL",
+"World Ranking": 160
+},
+{
+"Id": "1243",
+"Name": "Connor Turk",
+"Country": "CAN",
+"World Ranking": 161
+},
+{
+"Id": "423",
+"Name": "Damian Groenewald",
+"Country": "RSA",
+"World Ranking": 162
+},
+{
+"Id": "91",
+"Name": "Tayyab Aslam",
+"Country": "PAK",
+"World Ranking": 163
+},
+{
+"Id": "27",
+"Name": "Onaopemipo Adegoke",
+"Country": "NGR",
+"World Ranking": 164
+},
+{
+"Id": "824",
+"Name": "Conor Moran",
+"Country": "IRL",
+"World Ranking": 165
+},
+{
+"Id": "656",
+"Name": "Khaled Labib",
+"Country": "EGY",
+"World Ranking": 166
+},
+{
+"Id": "1120",
+"Name": "Seif El Shenawy",
+"Country": "EGY",
+"World Ranking": 167
+},
+{
+"Id": "1267",
+"Name": "Ayaan Vaziralli",
+"Country": "IND",
+"World Ranking": 168
+},
+{
+"Id": "196",
+"Name": "Matteo Carrouget",
+"Country": "FRA",
+"World Ranking": 169
+},
+{
+"Id": "904",
+"Name": "Manuel Paquemar",
+"Country": "FRA",
+"World Ranking": 170
+},
+{
+"Id": "1010",
+"Name": "Dylan Roberts",
+"Country": "ENG",
+"World Ranking": 171
+},
+{
+"Id": "799",
+"Name": "Noah Meredith",
+"Country": "ENG",
+"World Ranking": 172
+},
+{
+"Id": "543",
+"Name": "Freddie Jameson",
+"Country": "NZL",
+"World Ranking": 172
+},
+{
+"Id": "223",
+"Name": "Leo Chung",
+"Country": "HKG",
+"World Ranking": 174
+},
+{
+"Id": "693",
+"Name": "Bryan Tze Kang Lim",
+"Country": "MAS",
+"World Ranking": 175
+},
+{
+"Id": "109",
+"Name": "Omar Azzam",
+"Country": "EGY",
+"World Ranking": 176
+},
+{
+"Id": "1076",
+"Name": "Thomas Scott",
+"Country": "AUS",
+"World Ranking": 177
+},
+{
+"Id": "1117",
+"Name": "Dmytro Shcherbakov",
+"Country": "UKR",
+"World Ranking": 178
+},
+{
+"Id": "666",
+"Name": "Shing Fung Lam",
+"Country": "HKG",
+"World Ranking": 179
+},
+{
+"Id": "269",
+"Name": "Elliott Morris Devred",
+"Country": "WAL",
+"World Ranking": 180
+},
+{
+"Id": "390",
+"Name": "Samuel Gerrits",
+"Country": "NED",
+"World Ranking": 181
+},
+{
+"Id": "823",
+"Name": "Pedro Mometto",
+"Country": "BRA",
+"World Ranking": 182
+},
+{
+"Id": "320",
+"Name": "Taha Elshafei",
+"Country": "EGY",
+"World Ranking": 183
+},
+{
+"Id": "957",
+"Name": "Alasdair Prott",
+"Country": "SCO",
+"World Ranking": 184
+},
+{
+"Id": "1035",
+"Name": "Jeongmin Ryu",
+"Country": "KOR",
+"World Ranking": 185
+},
+{
+"Id": "841",
+"Name": "Henrik Mustonen",
+"Country": "FIN",
+"World Ranking": 186
+},
+{
+"Id": "1000",
+"Name": "Alejandro Reyes",
+"Country": "MEX",
+"World Ranking": 187
+},
+{
+"Id": "1246",
+"Name": "David Turner",
+"Country": "AUS",
+"World Ranking": 188
+},
+{
+"Id": "13531",
+"Name": "Farouk Mohamed",
+"Country": "EGY",
+"World Ranking": 189
+},
+{
+"Id": "254",
+"Name": "Hao Cui",
+"Country": "USA",
+"World Ranking": 190
+},
+{
+"Id": "1306",
+"Name": "Jan Wipperfürth",
+"Country": "GER",
+"World Ranking": 191
+},
+{
+"Id": "43",
+"Name": "Salem Al-Malki",
+"Country": "QAT",
+"World Ranking": 191
+},
+{
+"Id": "1214",
+"Name": "Youssef Teleb",
+"Country": "EGY",
+"World Ranking": 193
+},
+{
+"Id": "12259",
+"Name": "Ismail Amr Abdellatif",
+"Country": "EGY",
+"World Ranking": 194
+},
+{
+"Id": "11877",
+"Name": "Omar Helmy",
+"Country": "EGY",
+"World Ranking": 195
+},
+{
+"Id": "63",
+"Name": "Ammar Altamimi",
+"Country": "KUW",
+"World Ranking": 196
+},
+{
+"Id": "99",
+"Name": "Jerome Aw",
+"Country": "SIN",
+"World Ranking": 197
+},
+{
+"Id": "464",
+"Name": "Connor Hayes",
+"Country": "AUS",
+"World Ranking": 198
+},
+{
+"Id": "788",
+"Name": "John Meehan",
+"Country": "SCO",
+"World Ranking": 199
+},
+{
+"Id": "1118",
+"Name": "Yusuf Sheikh",
+"Country": "ENG",
+"World Ranking": 200
+},
+{
+"Id": "314",
+"Name": "Omar ElKattan",
+"Country": "EGY",
+"World Ranking": 201
+},
+{
+"Id": "539",
+"Name": "Hugo Jaén",
+"Country": "ESP",
+"World Ranking": 202
+},
+{
+"Id": "137",
+"Name": "Vinicius Berbel",
+"Country": "BRA",
+"World Ranking": 203
+},
+{
+"Id": "983",
+"Name": "Ahmed Waleed Rashed",
+"Country": "EGY",
+"World Ranking": 204
+},
+{
+"Id": "10859",
+"Name": "Hart Robertson",
+"Country": "USA",
+"World Ranking": 205
+},
+{
+"Id": "527",
+"Name": "Juan Irisarri",
+"Country": "COL",
+"World Ranking": 206
+},
+{
+"Id": "1552",
+"Name": "Oscar Curtis",
+"Country": "AUS",
+"World Ranking": 206
+},
+{
+"Id": "807",
+"Name": "Bransten Ming",
+"Country": "USA",
+"World Ranking": 208
+},
+{
+"Id": "195",
+"Name": "Taylor Carrick",
+"Country": "BER",
+"World Ranking": 209
+},
+{
+"Id": "814",
+"Name": "Nickhileswar Moganasundharam",
+"Country": "MAS",
+"World Ranking": 210
+},
+{
+"Id": "1323",
+"Name": "Shota Yasunari",
+"Country": "JPN",
+"World Ranking": 211
+},
+{
+"Id": "1423",
+"Name": "Amir Samimi",
+"Country": "LUX",
+"World Ranking": 212
+},
+{
+"Id": "798",
+"Name": "Hassan Menshawy",
+"Country": "EGY",
+"World Ranking": 213
+},
+{
+"Id": "769",
+"Name": "Miguel Mathis",
+"Country": "SUI",
+"World Ranking": 214
+},
+{
+"Id": "12443",
+"Name": "John Anderson",
+"Country": "RSA",
+"World Ranking": 215
+},
+{
+"Id": "1122",
+"Name": "Ahmed Sherif",
+"Country": "EGY",
+"World Ranking": 216
+},
+{
+"Id": "1176",
+"Name": "Kijan Sultana",
+"Country": "MLT",
+"World Ranking": 217
+},
+{
+"Id": "1225",
+"Name": "Wailok To",
+"Country": "HKG",
+"World Ranking": 218
+},
+{
+"Id": "984",
+"Name": "Benjamin Ratcliffe",
+"Country": "AUS",
+"World Ranking": 219
+},
+{
+"Id": "325",
+"Name": "Yusuf Elsherif",
+"Country": "EGY",
+"World Ranking": 220
+},
+{
+"Id": "118",
+"Name": "Rahul Baitha",
+"Country": "IND",
+"World Ranking": 221
+},
+{
+"Id": "850",
+"Name": "Mohammed Nasfan",
+"Country": "KSA",
+"World Ranking": 221
+},
+{
+"Id": "1217",
+"Name": "Yusuf Thani",
+"Country": "BRN",
+"World Ranking": 223
+},
+{
+"Id": "1277",
+"Name": "Joel Viksten",
+"Country": "SWE",
+"World Ranking": 224
+},
+{
+"Id": "237",
+"Name": "Cesar Segundo Corona",
+"Country": "MEX",
+"World Ranking": 225
+},
+{
+"Id": "171",
+"Name": "Alvaro Buenaño",
+"Country": "ECU",
+"World Ranking": 226
+},
+{
+"Id": "884",
+"Name": "Ruan Olivier",
+"Country": "RSA",
+"World Ranking": 227
+},
+{
+"Id": "641",
+"Name": "Finn Lennart Koch",
+"Country": "GER",
+"World Ranking": 228
+},
+{
+"Id": "1330",
+"Name": "Remi Young",
+"Country": "AUS",
+"World Ranking": 229
+},
+{
+"Id": "704",
+"Name": "Laouenan Loaëc",
+"Country": "FRA",
+"World Ranking": 230
+},
+{
+"Id": "10428",
+"Name": "Yuri Pollak",
+"Country": "BRA",
+"World Ranking": 231
+},
+{
+"Id": "433",
+"Name": "Ryan Gwidzima",
+"Country": "ZIM",
+"World Ranking": 232
+},
+{
+"Id": "897",
+"Name": "Sandhesh Palanivel Ravikumar",
+"Country": "IND",
+"World Ranking": 233
+},
+{
+"Id": "371",
+"Name": "Bradley Fullick",
+"Country": "AUS",
+"World Ranking": 233
+},
+{
+"Id": "852",
+"Name": "Abdelrahman Nassar",
+"Country": "EGY",
+"World Ranking": 235
+},
+{
+"Id": "1480",
+"Name": "Yash Fadte",
+"Country": "IND",
+"World Ranking": 236
+},
+{
+"Id": "1282",
+"Name": "Shamil Wakeel",
+"Country": "SRI",
+"World Ranking": 236
+},
+{
+"Id": "93",
+"Name": "Lap Man Au",
+"Country": "HKG",
+"World Ranking": 238
+},
+{
+"Id": "1012",
+"Name": "Hollis Robertson",
+"Country": "USA",
+"World Ranking": 239
+},
+{
+"Id": "1547",
+"Name": "AbdAllah Eissa",
+"Country": "ENG",
+"World Ranking": 240
+},
+{
+"Id": "470",
+"Name": "Seif Wael",
+"Country": "KUW",
+"World Ranking": 241
+},
+{
+"Id": "1093",
+"Name": "Anas Shah",
+"Country": "PAK",
+"World Ranking": 242
+},
+{
+"Id": "489",
+"Name": "Sebastiaan Hofman",
+"Country": "NED",
+"World Ranking": 243
+},
+{
+"Id": "859",
+"Name": "Abdullah Nawaz",
+"Country": "PAK",
+"World Ranking": 243
+},
+{
+"Id": "12271",
+"Name": "Oliver Tate",
+"Country": "ENG",
+"World Ranking": 243
+},
+{
+"Id": "1004",
+"Name": "Rory Richmond",
+"Country": "SCO",
+"World Ranking": 246
+},
+{
+"Id": "960",
+"Name": "Jakub Pytlowany",
+"Country": "POL",
+"World Ranking": 247
+},
+{
+"Id": "760",
+"Name": "Alejandro Martinez",
+"Country": "COL",
+"World Ranking": 248
+},
+{
+"Id": "665",
+"Name": "Harley Lam",
+"Country": "HKG",
+"World Ranking": 249
+},
+{
+"Id": "1391",
+"Name": "Youssef Taha",
+"Country": "CAN",
+"World Ranking": 250
+},
+{
+"Id": "345",
+"Name": "Ignacio Fajardo",
+"Country": "ESP",
+"World Ranking": 251
+},
+{
+"Id": "1426",
+"Name": "Makar Esin",
+"Country": "AIN",
+"World Ranking": 251
+},
+{
+"Id": "723",
+"Name": "David Maier",
+"Country": "LIE",
+"World Ranking": 253
+},
+{
+"Id": "23",
+"Name": "Malek Abozahra",
+"Country": "EGY",
+"World Ranking": 254
+},
+{
+"Id": "528",
+"Name": "Titouan Isambard",
+"Country": "FRA",
+"World Ranking": 255
+},
+{
+"Id": "315",
+"Name": "Omar Elkeiy",
+"Country": "AIN",
+"World Ranking": 256
+},
+{
+"Id": "691",
+"Name": "Haizhen Li",
+"Country": "CHN",
+"World Ranking": 257
+},
+{
+"Id": "411",
+"Name": "Pascal Gomez",
+"Country": "ESP",
+"World Ranking": 258
+},
+{
+"Id": "1274",
+"Name": "Reuel Videler",
+"Country": "RSA",
+"World Ranking": 259
+},
+{
+"Id": "10492",
+"Name": "Youssef Roushdy",
+"Country": "EGY",
+"World Ranking": 260
+},
+{
+"Id": "59",
+"Name": "Aaron Allpress",
+"Country": "IRL",
+"World Ranking": 261
+},
+{
+"Id": "304",
+"Name": "Karim Elbarbary",
+"Country": "EGY",
+"World Ranking": 262
+},
+{
+"Id": "849",
+"Name": "Jahangir Naseem",
+"Country": "USA",
+"World Ranking": 262
+},
+{
+"Id": "298",
+"Name": "Sohail El Shenawy",
+"Country": "EGY",
+"World Ranking": 264
+},
+{
+"Id": "657",
+"Name": "Matias Lacroix",
+"Country": "CHI",
+"World Ranking": 265
+},
+{
+"Id": "1052",
+"Name": "Oriol Salvia",
+"Country": "ESP",
+"World Ranking": 265
+},
+{
+"Id": "643",
+"Name": "Islam Kouritam",
+"Country": "EGY",
+"World Ranking": 267
+},
+{
+"Id": "153",
+"Name": "Sebastien Bonmalais",
+"Country": "FRA",
+"World Ranking": 268
+},
+{
+"Id": "12",
+"Name": "Saeed Abdul",
+"Country": "PAK",
+"World Ranking": 269
+},
+{
+"Id": "997",
+"Name": "Mateo Restrepo",
+"Country": "COL",
+"World Ranking": 270
+},
+{
+"Id": "13154",
+"Name": "Youssef Rahma",
+"Country": "EGY",
+"World Ranking": 271
+},
+{
+"Id": "928",
+"Name": "Murilo Penteado",
+"Country": "BRA",
+"World Ranking": 272
+},
+{
+"Id": "11914",
+"Name": "Azan Ali Khan",
+"Country": "PAK",
+"World Ranking": 273
+},
+{
+"Id": "361",
+"Name": "Valerii Fedoruk",
+"Country": "UKR",
+"World Ranking": 274
+},
+{
+"Id": "763",
+"Name": "Vojtech Martinovsky",
+"Country": "CZE",
+"World Ranking": 275
+},
+{
+"Id": "571",
+"Name": "Youssef Kabbash",
+"Country": "EGY",
+"World Ranking": 276
+},
+{
+"Id": "858",
+"Name": "Abbas Nawaz",
+"Country": "CAN",
+"World Ranking": 276
+},
+{
+"Id": "397",
+"Name": "Andrew Glen",
+"Country": "SCO",
+"World Ranking": 278
+},
+{
+"Id": "147",
+"Name": "Yukhym Bielikov",
+"Country": "GER",
+"World Ranking": 279
+},
+{
+"Id": "962",
+"Name": "Tay Jun Qian",
+"Country": "MAS",
+"World Ranking": 280
+},
+{
+"Id": "926",
+"Name": "Penglin Zhou",
+"Country": "CHN",
+"World Ranking": 281
+},
+{
+"Id": "186",
+"Name": "Nicholas Calvert",
+"Country": "AUS",
+"World Ranking": 282
+},
+{
+"Id": "1114",
+"Name": "Ioan Sharpe",
+"Country": "WAL",
+"World Ranking": 283
+},
+{
+"Id": "747",
+"Name": "Wasey Maqsood",
+"Country": "CAN",
+"World Ranking": 284
+},
+{
+"Id": "180",
+"Name": "Gianluca Bushell-O'Connor",
+"Country": "AUS",
+"World Ranking": 285
+},
+{
+"Id": "1166",
+"Name": "Martin Stepan",
+"Country": "CZE",
+"World Ranking": 286
+},
+{
+"Id": "258",
+"Name": "Harith Danial",
+"Country": "MAS",
+"World Ranking": 286
+},
+{
+"Id": "1567",
+"Name": "Jan Samborski",
+"Country": "POL",
+"World Ranking": 288
+},
+{
+"Id": "481",
+"Name": "Ronnie Hickling",
+"Country": "ENG",
+"World Ranking": 288
+},
+{
+"Id": "1571",
+"Name": "Thomas Marshall",
+"Country": "NZL",
+"World Ranking": 290
+},
+{
+"Id": "133",
+"Name": "Reymark Perez Begornia",
+"Country": "PHI",
+"World Ranking": 291
+},
+{
+"Id": "9990",
+"Name": "Daniel Simon",
+"Country": "HUN",
+"World Ranking": 292
+},
+{
+"Id": "12292",
+"Name": "Muhammad Mustafo Abdurakhmonov",
+"Country": "UZB",
+"World Ranking": 293
+},
+{
+"Id": "13577",
+"Name": "Seif El-Din Ahmed Dahshan",
+"Country": "EGY",
+"World Ranking": 294
+},
+{
+"Id": "437",
+"Name": "Altamis Aqhar Sallam Haji Sufian",
+"Country": "MAS",
+"World Ranking": 295
+},
+{
+"Id": "717",
+"Name": "Daniel Lutz",
+"Country": "AUT",
+"World Ranking": 296
+},
+{
+"Id": "1254",
+"Name": "Muhammad Sami Ullah",
+"Country": "PAK",
+"World Ranking": 297
+},
+{
+"Id": "765",
+"Name": "Marc Altarriba Massague",
+"Country": "ESP",
+"World Ranking": 298
+},
+{
+"Id": "11941",
+"Name": "Kent Rawlins",
+"Country": "CAN",
+"World Ranking": 299
+},
+{
+"Id": "424",
+"Name": "Luhann Groenewald",
+"Country": "RSA",
+"World Ranking": 300
+},
+{
+"Id": "9153",
+"Name": "Aaron Liang",
+"Country": "SIN",
+"World Ranking": 301
+},
+{
+"Id": "1494",
+"Name": "Fabian Seitz",
+"Country": "SUI",
+"World Ranking": 302
+},
+{
+"Id": "964",
+"Name": "Luis Angel Quisquinay",
+"Country": "GUA",
+"World Ranking": 303
+},
+{
+"Id": "100",
+"Name": "Ahsan Ayaz",
+"Country": "PAK",
+"World Ranking": 304
+},
+{
+"Id": "1020",
+"Name": "Antonin Romieu",
+"Country": "FRA",
+"World Ranking": 305
+},
+{
+"Id": "13159",
+"Name": "Judah Michael Phillips",
+"Country": "RSA",
+"World Ranking": 306
+},
+{
+"Id": "10426",
+"Name": "Miguel Pujol",
+"Country": "ARG",
+"World Ranking": 307
+},
+{
+"Id": "12436",
+"Name": "Kousha Moslehi",
+"Country": "FRA",
+"World Ranking": 308
+},
+{
+"Id": "13123",
+"Name": "Yahya Aboraya",
+"Country": "EGY",
+"World Ranking": 309
+},
+{
+"Id": "250",
+"Name": "Michael Creaven",
+"Country": "IRL",
+"World Ranking": 310
+},
+{
+"Id": "399",
+"Name": "Maximilien Godbout",
+"Country": "CAN",
+"World Ranking": 311
+},
+{
+"Id": "1196",
+"Name": "Tommy Tam",
+"Country": "HKG",
+"World Ranking": 312
+},
+{
+"Id": "1106",
+"Name": "Yaseen Shalaby",
+"Country": "USA",
+"World Ranking": 312
+},
+{
+"Id": "818",
+"Name": "Aly Ezzat",
+"Country": "EGY",
+"World Ranking": 314
+},
+{
+"Id": "885",
+"Name": "Gabriel Olufunmilayo",
+"Country": "NGR",
+"World Ranking": 315
+},
+{
+"Id": "562",
+"Name": "Oliver Jones",
+"Country": "WAL",
+"World Ranking": 316
+},
+{
+"Id": "1013",
+"Name": "Ethan Robinson",
+"Country": "RSA",
+"World Ranking": 317
+},
+{
+"Id": "843",
+"Name": "Jooyoung Na",
+"Country": "KOR",
+"World Ranking": 318
+},
+{
+"Id": "725",
+"Name": "Tsun Hei Mak",
+"Country": "HKG",
+"World Ranking": 319
+},
+{
+"Id": "385",
+"Name": "Thomas André Garcia",
+"Country": "FRA",
+"World Ranking": 320
+},
+{
+"Id": "1060",
+"Name": "Wally de los Santos",
+"Country": "MEX",
+"World Ranking": 321
+},
+{
+"Id": "439",
+"Name": "Callan Hall",
+"Country": "RSA",
+"World Ranking": 322
+},
+{
+"Id": "703",
+"Name": "James Lloyd",
+"Country": "AUS",
+"World Ranking": 323
+},
+{
+"Id": "129",
+"Name": "Edgar Ramirez Bautista",
+"Country": "COL",
+"World Ranking": 324
+},
+{
+"Id": "80",
+"Name": "Luis Aquino Melo",
+"Country": "MEX",
+"World Ranking": 325
+},
+{
+"Id": "833",
+"Name": "Anas Khan",
+"Country": "PAK",
+"World Ranking": 326
+},
+{
+"Id": "844",
+"Name": "Mohamed Nawar",
+"Country": "USA",
+"World Ranking": 327
+},
+{
+"Id": "308",
+"Name": "Omar Eldeeb",
+"Country": "EGY",
+"World Ranking": 328
+},
+{
+"Id": "1333",
+"Name": "Noa Yulzari",
+"Country": "FRA",
+"World Ranking": 329
+},
+{
+"Id": "127",
+"Name": "Youssef Bastawy",
+"Country": "EGY",
+"World Ranking": 330
+},
+{
+"Id": "11991",
+"Name": "Axel Daujon",
+"Country": "FRA",
+"World Ranking": 330
+},
+{
+"Id": "12254",
+"Name": "Abdullah Tabarak",
+"Country": "EGY",
+"World Ranking": 332
+},
+{
+"Id": "9844",
+"Name": "Fabian Igelbrink",
+"Country": "GER",
+"World Ranking": 333
+},
+{
+"Id": "12273",
+"Name": "Quadri Yusuf",
+"Country": "NGR",
+"World Ranking": 334
+},
+{
+"Id": "60",
+"Name": "Bader Almaghrebi",
+"Country": "KUW",
+"World Ranking": 335
+},
+{
+"Id": "558",
+"Name": "Caleb Johnson",
+"Country": "AUS",
+"World Ranking": 336
+},
+{
+"Id": "37",
+"Name": "Mahmoud Ahmed",
+"Country": "EGY",
+"World Ranking": 336
+},
+{
+"Id": "1204",
+"Name": "Ming Hong Tang",
+"Country": "HKG",
+"World Ranking": 338
+},
+{
+"Id": "708",
+"Name": "Oisin Logan",
+"Country": "IRL",
+"World Ranking": 338
+},
+{
+"Id": "1338",
+"Name": "Omar Zakaria",
+"Country": "EGY",
+"World Ranking": 340
+},
+{
+"Id": "1575",
+"Name": "Emilio Carrillo",
+"Country": "CAN",
+"World Ranking": 341
+},
+{
+"Id": "13376",
+"Name": "Ziad Shorim",
+"Country": "MAR",
+"World Ranking": 341
+},
+{
+"Id": "880",
+"Name": "Armando Olguin",
+"Country": "MEX",
+"World Ranking": 341
+},
+{
+"Id": "407",
+"Name": "Bruno Gomes",
+"Country": "POR",
+"World Ranking": 344
+},
+{
+"Id": "698",
+"Name": "Robert Lindner",
+"Country": "NED",
+"World Ranking": 345
+},
+{
+"Id": "305",
+"Name": "Ahmed Elbeshouty",
+"Country": "EGY",
+"World Ranking": 345
+},
+{
+"Id": "12458",
+"Name": "Philip Georgiev",
+"Country": "BUL",
+"World Ranking": 347
+},
+{
+"Id": "115",
+"Name": "Omar Bahgat",
+"Country": "EGY",
+"World Ranking": 348
+},
+{
+"Id": "612",
+"Name": "Kaleem Khan",
+"Country": "PAK",
+"World Ranking": 349
+},
+{
+"Id": "9",
+"Name": "Abdelrahman Abdelkhalek",
+"Country": "EGY",
+"World Ranking": 349
+},
+{
+"Id": "1159",
+"Name": "Rhuan Sousa",
+"Country": "BRA",
+"World Ranking": 349
+},
+{
+"Id": "11519",
+"Name": "Ziad Thabet",
+"Country": "EGY",
+"World Ranking": 352
+},
+{
+"Id": "1560",
+"Name": "Ricardo Toscano",
+"Country": "GUA",
+"World Ranking": 352
+},
+{
+"Id": "1084",
+"Name": "Oh Seojin",
+"Country": "KOR",
+"World Ranking": 352
+},
+{
+"Id": "540",
+"Name": "Mohammadreza Jafarzadeh",
+"Country": "CAN",
+"World Ranking": 352
+},
+{
+"Id": "206",
+"Name": "Joe Chapman",
+"Country": "IVB",
+"World Ranking": 356
+},
+{
+"Id": "477",
+"Name": "Jason Sano Herring",
+"Country": "JPN",
+"World Ranking": 356
+},
+{
+"Id": "13479",
+"Name": "Leandro Vogel",
+"Country": "SUI",
+"World Ranking": 358
+},
+{
+"Id": "812",
+"Name": "Diodivine Meluleki Mkhize",
+"Country": "RSA",
+"World Ranking": 359
+},
+{
+"Id": "426",
+"Name": "Muhammad Shamlan Gul",
+"Country": "PAK",
+"World Ranking": 359
+},
+{
+"Id": "595",
+"Name": "Aqil Mirza Naim Khairil Fariz",
+"Country": "MAS",
+"World Ranking": 361
+},
+{
+"Id": "921",
+"Name": "James Peach",
+"Country": "ENG",
+"World Ranking": 362
+},
+{
+"Id": "945",
+"Name": "Gustavo Pizatto",
+"Country": "BRA",
+"World Ranking": 363
+},
+{
+"Id": "42",
+"Name": "Waleed Al Nairi",
+"Country": "OMA",
+"World Ranking": 363
+},
+{
+"Id": "11226",
+"Name": "Julian Scerri",
+"Country": "MLT",
+"World Ranking": 365
+},
+{
+"Id": "1045",
+"Name": "Salman Saleem",
+"Country": "PAK",
+"World Ranking": 366
+},
+{
+"Id": "221",
+"Name": "Erwin Christopher",
+"Country": "MAS",
+"World Ranking": 367
+},
+{
+"Id": "13188",
+"Name": "Muhammad Naveed Alam",
+"Country": "USA",
+"World Ranking": 368
+},
+{
+"Id": "512",
+"Name": "Sebastian Hylland",
+"Country": "NOR",
+"World Ranking": 369
+},
+{
+"Id": "785",
+"Name": "Bryce McMullen",
+"Country": "NZL",
+"World Ranking": 369
+},
+{
+"Id": "12274",
+"Name": "Theo Baudry",
+"Country": "FRA",
+"World Ranking": 369
+},
+{
+"Id": "1313",
+"Name": "Rain Wong",
+"Country": "HKG",
+"World Ranking": 372
+},
+{
+"Id": "12449",
+"Name": "Giwa Idunnmi Shuaib",
+"Country": "NGR",
+"World Ranking": 372
+},
+{
+"Id": "699",
+"Name": "Andes Ling",
+"Country": "HKG",
+"World Ranking": 374
+},
+{
+"Id": "279",
+"Name": "William Donnelly",
+"Country": "NZL",
+"World Ranking": 374
+},
+{
+"Id": "873",
+"Name": "Tate Norris",
+"Country": "AUS",
+"World Ranking": 374
+},
+{
+"Id": "12524",
+"Name": "Jake Sim-Baskar",
+"Country": "ENG",
+"World Ranking": 377
+},
+{
+"Id": "1253",
+"Name": "Sadam Ul Haq",
+"Country": "PAK",
+"World Ranking": 378
+},
+{
+"Id": "554",
+"Name": "Quinlan Jeudy",
+"Country": "USA",
+"World Ranking": 379
+},
+{
+"Id": "1015",
+"Name": "Anthony Rogal",
+"Country": "ENG",
+"World Ranking": 380
+},
+{
+"Id": "10227",
+"Name": "Mikhail Skurikhin",
+"Country": "AIN",
+"World Ranking": 380
+},
+{
+"Id": "6386",
+"Name": "Juanse Barreyro",
+"Country": "ARG",
+"World Ranking": 382
+},
+{
+"Id": "1317",
+"Name": "Jackson Wylie",
+"Country": "AUS",
+"World Ranking": 383
+},
+{
+"Id": "553",
+"Name": "Marcus Søby Jepsen",
+"Country": "DEN",
+"World Ranking": 383
+},
+{
+"Id": "751",
+"Name": "Lukasz Marcinkowski",
+"Country": "POL",
+"World Ranking": 385
+},
+{
+"Id": "12275",
+"Name": "Elad Robenshtok",
+"Country": "ISR",
+"World Ranking": 386
+},
+{
+"Id": "203",
+"Name": "Wilson Chan",
+"Country": "HKG",
+"World Ranking": 386
+},
+{
+"Id": "572",
+"Name": "Dylan Kachur",
+"Country": "USA",
+"World Ranking": 388
+},
+{
+"Id": "13525",
+"Name": "Matthew Earl",
+"Country": "RSA",
+"World Ranking": 388
+},
+{
+"Id": "190",
+"Name": "Matheus Carbonieri",
+"Country": "BRA",
+"World Ranking": 390
+},
+{
+"Id": "13229",
+"Name": "Omar Eltabbakh",
+"Country": "EGY",
+"World Ranking": 391
+},
+{
+"Id": "12474",
+"Name": "Daniel Ince",
+"Country": "GUY",
+"World Ranking": 392
+},
+{
+"Id": "639",
+"Name": "Andreas Knoph",
+"Country": "NOR",
+"World Ranking": 393
+},
+{
+"Id": "10946",
+"Name": "Kreethi Pillay",
+"Country": "MAS",
+"World Ranking": 394
+},
+{
+"Id": "588",
+"Name": "Kehinde Samuel Kehinde",
+"Country": "NGR",
+"World Ranking": 395
+},
+{
+"Id": "11925",
+"Name": "Long Ching LAI",
+"Country": "HKG",
+"World Ranking": 396
+},
+{
+"Id": "1137",
+"Name": "Diwakar Singh",
+"Country": "IND",
+"World Ranking": 396
+},
+{
+"Id": "930",
+"Name": "Lucas Pérez Carrillo",
+"Country": "CHI",
+"World Ranking": 398
+},
+{
+"Id": "13010",
+"Name": "Brendan Tagliarini",
+"Country": "USA",
+"World Ranking": 398
+},
+{
+"Id": "12385",
+"Name": "Floris Dupuy-Constant",
+"Country": "FRA",
+"World Ranking": 398
+},
+{
+"Id": "12575",
+"Name": "Francisco Alfonso",
+"Country": "ARG",
+"World Ranking": 401
+},
+{
+"Id": "915",
+"Name": "Vedant Patel",
+"Country": "IND",
+"World Ranking": 402
+},
+{
+"Id": "146",
+"Name": "Mohit Bhatt",
+"Country": "IND",
+"World Ranking": 402
+},
+{
+"Id": "1143",
+"Name": "Adam Sinkule",
+"Country": "CZE",
+"World Ranking": 404
+},
+{
+"Id": "249",
+"Name": "Gareth Craigen",
+"Country": "RSA",
+"World Ranking": 405
+},
+{
+"Id": "597",
+"Name": "Fawad Khalil",
+"Country": "PAK",
+"World Ranking": 406
+},
+{
+"Id": "678",
+"Name": "Jonghyeok LEE",
+"Country": "KOR",
+"World Ranking": 407
+},
+{
+"Id": "72",
+"Name": "Ahmed Amr",
+"Country": "EGY",
+"World Ranking": 407
+},
+{
+"Id": "12293",
+"Name": "Yakhyokhon Nazirov",
+"Country": "UZB",
+"World Ranking": 409
+},
+{
+"Id": "1416",
+"Name": "Sepehr Etemadpoor",
+"Country": "IRI",
+"World Ranking": 410
+},
+{
+"Id": "851",
+"Name": "Wajiullah Nasim",
+"Country": "PAK",
+"World Ranking": 411
+},
+{
+"Id": "710",
+"Name": "Alfredo Lopez",
+"Country": "MEX",
+"World Ranking": 412
+},
+{
+"Id": "13",
+"Name": "Muhammad Hafiz Abdul Harif",
+"Country": "MAS",
+"World Ranking": 412
+},
+{
+"Id": "412",
+"Name": "Jorge Gomez Dominguez",
+"Country": "MEX",
+"World Ranking": 412
+},
+{
+"Id": "13133",
+"Name": "Mathias Bezandry",
+"Country": "MRI",
+"World Ranking": 415
+},
+{
+"Id": "465",
+"Name": "Darcy Hayes",
+"Country": "AUS",
+"World Ranking": 415
+},
+{
+"Id": "1153",
+"Name": "Olli Soini",
+"Country": "FIN",
+"World Ranking": 417
+},
+{
+"Id": "795",
+"Name": "Mostafa Mekki",
+"Country": "EGY",
+"World Ranking": 418
+},
+{
+"Id": "746",
+"Name": "Leandro Mannhart",
+"Country": "SUI",
+"World Ranking": 418
+},
+{
+"Id": "299",
+"Name": "Omar El Torkey",
+"Country": "EGY",
+"World Ranking": 418
+},
+{
+"Id": "14104",
+"Name": "Lysandro Joneau",
+"Country": "FRA",
+"World Ranking": 421
+},
+{
+"Id": "1022",
+"Name": "Javier Romo Lopez",
+"Country": "ECU",
+"World Ranking": 421
+},
+{
+"Id": "451",
+"Name": "Will Harris",
+"Country": "CAN",
+"World Ranking": 423
+},
+{
+"Id": "375",
+"Name": "Robin Gadola",
+"Country": "SUI",
+"World Ranking": 424
+},
+{
+"Id": "1089",
+"Name": "Nicolas Serna",
+"Country": "ITA",
+"World Ranking": 425
+},
+{
+"Id": "943",
+"Name": "Diego Pita",
+"Country": "POR",
+"World Ranking": 426
+},
+{
+"Id": "13083",
+"Name": "Brett Raynars",
+"Country": "ZIM",
+"World Ranking": 427
+},
+{
+"Id": "701",
+"Name": "Kajetan Lipski",
+"Country": "POL",
+"World Ranking": 427
+},
+{
+"Id": "10858",
+"Name": "Dean Venter",
+"Country": "RSA",
+"World Ranking": 429
+},
+{
+"Id": "11858",
+"Name": "Philopater Ehab",
+"Country": "EGY",
+"World Ranking": 429
+},
+{
+"Id": "11835",
+"Name": "Abdulrahman Almaghrebi",
+"Country": "KUW",
+"World Ranking": 431
+},
+{
+"Id": "1001",
+"Name": "Jonathan Reyes",
+"Country": "PHI",
+"World Ranking": 431
+},
+{
+"Id": "917",
+"Name": "Nikhil Pather",
+"Country": "RSA",
+"World Ranking": 431
+},
+{
+"Id": "916",
+"Name": "Zane Patel",
+"Country": "USA",
+"World Ranking": 434
+},
+{
+"Id": "12264",
+"Name": "Aryaveer Dewan",
+"Country": "IND",
+"World Ranking": 435
+},
+{
+"Id": "766",
+"Name": "Nathan Masset",
+"Country": "BEL",
+"World Ranking": 435
+},
+{
+"Id": "1049",
+"Name": "Barnabas Sali",
+"Country": "HUN",
+"World Ranking": 437
+},
+{
+"Id": "13273",
+"Name": "Abdallah Ayman",
+"Country": "EGY",
+"World Ranking": 438
+},
+{
+"Id": "13072",
+"Name": "Ignatius Lahorra",
+"Country": "USA",
+"World Ranking": 438
+},
+{
+"Id": "12788",
+"Name": "Guy Pascal",
+"Country": "AUS",
+"World Ranking": 440
+},
+{
+"Id": "264",
+"Name": "Evan Davies-Clarke",
+"Country": "WAL",
+"World Ranking": 441
+},
+{
+"Id": "10312",
+"Name": "Jack Webster",
+"Country": "ENG",
+"World Ranking": 441
+},
+{
+"Id": "853",
+"Name": "Ezz Nasser",
+"Country": "EGY",
+"World Ranking": 441
+},
+{
+"Id": "434",
+"Name": "Stu Hadden",
+"Country": "IRL",
+"World Ranking": 441
+},
+{
+"Id": "1138",
+"Name": "Gurveer Singh",
+"Country": "IND",
+"World Ranking": 445
+},
+{
+"Id": "1126",
+"Name": "Kaleem Ullah Shoaib",
+"Country": "PAK",
+"World Ranking": 446
+},
+{
+"Id": "1273",
+"Name": "Nilo Vidal",
+"Country": "ESP",
+"World Ranking": 446
+},
+{
+"Id": "212",
+"Name": "Kasper Cheung",
+"Country": "AUS",
+"World Ranking": 448
+},
+{
+"Id": "391",
+"Name": "Jassim AlGhareeb",
+"Country": "KUW",
+"World Ranking": 449
+},
+{
+"Id": "536",
+"Name": "Luke Jacoby",
+"Country": "RSA",
+"World Ranking": 450
+},
+{
+"Id": "646",
+"Name": "Leon Krysiak",
+"Country": "POL",
+"World Ranking": 451
+},
+{
+"Id": "11535",
+"Name": "Eddie Slama",
+"Country": "CAN",
+"World Ranking": 452
+},
+{
+"Id": "236",
+"Name": "Filippo Conti",
+"Country": "ITA",
+"World Ranking": 453
+},
+{
+"Id": "494",
+"Name": "Theis Houlberg",
+"Country": "DEN",
+"World Ranking": 453
+},
+{
+"Id": "242",
+"Name": "Gabriel Cox",
+"Country": "IRL",
+"World Ranking": 455
+},
+{
+"Id": "982",
+"Name": "Valentin Rapp",
+"Country": "GER",
+"World Ranking": 456
+},
+{
+"Id": "13260",
+"Name": "Rehaan Singh",
+"Country": "SIN",
+"World Ranking": 457
+},
+{
+"Id": "12812",
+"Name": "Jarrod Steven Cousins",
+"Country": "RSA",
+"World Ranking": 457
+},
+{
+"Id": "12319",
+"Name": "Yuxi Shi",
+"Country": "CHN",
+"World Ranking": 459
+},
+{
+"Id": "158",
+"Name": "Juan-Corné Brand",
+"Country": "RSA",
+"World Ranking": 460
+},
+{
+"Id": "13557",
+"Name": "Mateusz Ptaszek",
+"Country": "POL",
+"World Ranking": 461
+},
+{
+"Id": "1094",
+"Name": "Hridhaan Kamalbhai Shah",
+"Country": "IND",
+"World Ranking": 462
+},
+{
+"Id": "1265",
+"Name": "Hapun Vasile",
+"Country": "ROU",
+"World Ranking": 463
+},
+{
+"Id": "12752",
+"Name": "Justin Yap Chong Jin",
+"Country": "SIN",
+"World Ranking": 464
+},
+{
+"Id": "13782",
+"Name": "yassin kouritam",
+"Country": "EGY",
+"World Ranking": 465
+},
+{
+"Id": "1320",
+"Name": "Yassin Yacout",
+"Country": "EGY",
+"World Ranking": 465
+},
+{
+"Id": "71",
+"Name": "Muhammad Ammad",
+"Country": "PAK",
+"World Ranking": 465
+},
+{
+"Id": "420",
+"Name": "Nick Melvin Greter",
+"Country": "SUI",
+"World Ranking": 468
+},
+{
+"Id": "12413",
+"Name": "Adham Elsaadany",
+"Country": "EGY",
+"World Ranking": 469
+},
+{
+"Id": "12949",
+"Name": "Franciszek Michniewicz",
+"Country": "POL",
+"World Ranking": 470
+},
+{
+"Id": "474",
+"Name": "Tuwin Osanda Herath",
+"Country": "SRI",
+"World Ranking": 471
+},
+{
+"Id": "520",
+"Name": "Yujin Ikeda",
+"Country": "JPN",
+"World Ranking": 472
+},
+{
+"Id": "1311",
+"Name": "Larry Wong",
+"Country": "HKG",
+"World Ranking": 472
+},
+{
+"Id": "1168",
+"Name": "Sven Stettler",
+"Country": "SUI",
+"World Ranking": 474
+},
+{
+"Id": "12573",
+"Name": "Ali Al-Darwish",
+"Country": "QAT",
+"World Ranking": 475
+},
+{
+"Id": "53",
+"Name": "Javed Ali",
+"Country": "AUS",
+"World Ranking": 475
+},
+{
+"Id": "600",
+"Name": "Abdul Basit Khan",
+"Country": "PAK",
+"World Ranking": 475
+},
+{
+"Id": "156",
+"Name": "Caleb Boy",
+"Country": "ENG",
+"World Ranking": 478
+},
+{
+"Id": "337",
+"Name": "Yehia Essam",
+"Country": "EGY",
+"World Ranking": 478
+},
+{
+"Id": "518",
+"Name": "Addeen Idrakie",
+"Country": "MAS",
+"World Ranking": 480
+},
+{
+"Id": "135",
+"Name": "Alexander Beloborodov",
+"Country": "AIN",
+"World Ranking": 480
+},
+{
+"Id": "1027",
+"Name": "Carl-Edmund Roux",
+"Country": "CAN",
+"World Ranking": 482
+},
+{
+"Id": "12705",
+"Name": "Nhlanhla Maseko",
+"Country": "RSA",
+"World Ranking": 483
+},
+{
+"Id": "11356",
+"Name": "Keshvan Gunasekaran",
+"Country": "MAS",
+"World Ranking": 484
+},
+{
+"Id": "255",
+"Name": "Hasanain Obaid Dakheel",
+"Country": "IRQ",
+"World Ranking": 485
+},
+{
+"Id": "503",
+"Name": "Eesa Huq",
+"Country": "CAN",
+"World Ranking": 485
+},
+{
+"Id": "13524",
+"Name": "Connor Earl",
+"Country": "RSA",
+"World Ranking": 487
+},
+{
+"Id": "1248",
+"Name": "Lukas Tuzincin",
+"Country": "SVK",
+"World Ranking": 488
+},
+{
+"Id": "13846",
+"Name": "Tavneet Singh Mundra",
+"Country": "IND",
+"World Ranking": 489
+},
+{
+"Id": "752",
+"Name": "Mateusz Marcinkowski",
+"Country": "POL",
+"World Ranking": 489
+},
+{
+"Id": "12310",
+"Name": "Shamil Khan",
+"Country": "CAN",
+"World Ranking": 491
+},
+{
+"Id": "1075",
+"Name": "Finlay Scott",
+"Country": "SCO",
+"World Ranking": 491
+},
+{
+"Id": "12659",
+"Name": "Asbjørn Kristensen",
+"Country": "DEN",
+"World Ranking": 493
+},
+{
+"Id": "97",
+"Name": "James Averill",
+"Country": "ENG",
+"World Ranking": 494
+},
+{
+"Id": "122",
+"Name": "Adarsh Banodha",
+"Country": "IND",
+"World Ranking": 495
+},
+{
+"Id": "9277",
+"Name": "Vitor Magnani",
+"Country": "BRA",
+"World Ranking": 495
+},
+{
+"Id": "13830",
+"Name": "Sherif Samra",
+"Country": "EGY",
+"World Ranking": 497
+},
+{
+"Id": "12761",
+"Name": "Mika von Aesch",
+"Country": "SUI",
+"World Ranking": 498
+},
+{
+"Id": "12839",
+"Name": "Ahmed Metwally",
+"Country": "EGY",
+"World Ranking": 499
+},
+{
+"Id": "13538",
+"Name": "Damian Duckett",
+"Country": "ENG",
+"World Ranking": 500
+},
+{
+"Id": "772",
+"Name": "Thomas Mauras",
+"Country": "FRA",
+"World Ranking": 500
+},
+{
+"Id": "31",
+"Name": "Abhishek Agarwal",
+"Country": "IND",
+"World Ranking": 502
+},
+{
+"Id": "261",
+"Name": "Cameron Darton",
+"Country": "AUS",
+"World Ranking": 502
+},
+{
+"Id": "13183",
+"Name": "João Victor",
+"Country": "BRA",
+"World Ranking": 504
+},
+{
+"Id": "11444",
+"Name": "Radwan Zamel",
+"Country": "EGY",
+"World Ranking": 504
+},
+{
+"Id": "12422",
+"Name": "Paweł Mienkus",
+"Country": "POL",
+"World Ranking": 504
+},
+{
+"Id": "163",
+"Name": "Mattias Brinker",
+"Country": "NED",
+"World Ranking": 507
+},
+{
+"Id": "138",
+"Name": "Lukas Bergenhök",
+"Country": "SWE",
+"World Ranking": 507
+},
+{
+"Id": "838",
+"Name": "Akifumi Murakami",
+"Country": "HKG",
+"World Ranking": 507
+},
+{
+"Id": "5247",
+"Name": "Cameron Seth",
+"Country": "CAN",
+"World Ranking": 507
+},
+{
+"Id": "1591",
+"Name": "Jacob Miller",
+"Country": "USA",
+"World Ranking": 511
+},
+{
+"Id": "13279",
+"Name": "Federico Alfonso",
+"Country": "ARG",
+"World Ranking": 511
+},
+{
+"Id": "1206",
+"Name": "Sakhiullah Tareen",
+"Country": "PAK",
+"World Ranking": 511
+},
+{
+"Id": "73",
+"Name": "Abinaash Abi Anbarasu",
+"Country": "MAS",
+"World Ranking": 514
+},
+{
+"Id": "1215",
+"Name": "Glenn Templeton",
+"Country": "NZL",
+"World Ranking": 515
+},
+{
+"Id": "9853",
+"Name": "Amukelani Miles Zitha",
+"Country": "RSA",
+"World Ranking": 515
+},
+{
+"Id": "319",
+"Name": "Mohamed Elserafy",
+"Country": "CAN",
+"World Ranking": 515
+},
+{
+"Id": "811",
+"Name": "Jack Mitterer",
+"Country": "ENG",
+"World Ranking": 515
+},
+{
+"Id": "10968",
+"Name": "Erik Castillo",
+"Country": "MEX",
+"World Ranking": 519
+},
+{
+"Id": "13509",
+"Name": "Corey Chuan-Jie Shen",
+"Country": "USA",
+"World Ranking": 520
+},
+{
+"Id": "12770",
+"Name": "Oleksii Bielikov",
+"Country": "GER",
+"World Ranking": 520
+},
+{
+"Id": "13262",
+"Name": "James Thompson",
+"Country": "NZL",
+"World Ranking": 522
+},
+{
+"Id": "1308",
+"Name": "Anson Wong",
+"Country": "HKG",
+"World Ranking": 523
+},
+{
+"Id": "1331",
+"Name": "Mina Youssef",
+"Country": "USA",
+"World Ranking": 524
+},
+{
+"Id": "1064",
+"Name": "Youssef Sarhan",
+"Country": "CAN",
+"World Ranking": 524
+},
+{
+"Id": "318",
+"Name": "Jack Elriani",
+"Country": "USA",
+"World Ranking": 524
+},
+{
+"Id": "12547",
+"Name": "Abhiroop Reddy Nagireddygari",
+"Country": "USA",
+"World Ranking": 524
+},
+{
+"Id": "405",
+"Name": "Omar Gohary",
+"Country": "EGY",
+"World Ranking": 524
+},
+{
+"Id": "680",
+"Name": "Minwoo Lee",
+"Country": "KOR",
+"World Ranking": 524
+},
+{
+"Id": "872",
+"Name": "Muhammad Ibrahim Noorani",
+"Country": "PAK",
+"World Ranking": 530
+},
+{
+"Id": "13193",
+"Name": "Etienne Schutte",
+"Country": "RSA",
+"World Ranking": 531
+},
+{
+"Id": "924",
+"Name": "David William Pelino",
+"Country": "PHI",
+"World Ranking": 531
+},
+{
+"Id": "13287",
+"Name": "Maximus Mathews",
+"Country": "NZL",
+"World Ranking": 533
+},
+{
+"Id": "976",
+"Name": "Purav Rambhia",
+"Country": "IND",
+"World Ranking": 534
+},
+{
+"Id": "521",
+"Name": "Samuel Ince-Carvalhal",
+"Country": "GUY",
+"World Ranking": 535
+},
+{
+"Id": "11482",
+"Name": "Regő Komlódi",
+"Country": "HUN",
+"World Ranking": 536
+},
+{
+"Id": "12382",
+"Name": "Mauricio Sanchez de la Paz",
+"Country": "MEX",
+"World Ranking": 537
+},
+{
+"Id": "12373",
+"Name": "Pol Asensio",
+"Country": "ESP",
+"World Ranking": 537
+},
+{
+"Id": "575",
+"Name": "Arihant Kalamangalam Sunil",
+"Country": "IND",
+"World Ranking": 537
+},
+{
+"Id": "574",
+"Name": "Mitchell Kahnert",
+"Country": "CAN",
+"World Ranking": 540
+},
+{
+"Id": "13227",
+"Name": "Anton Sinev",
+"Country": "AIN",
+"World Ranking": 541
+},
+{
+"Id": "1063",
+"Name": "Marat Sargsyan",
+"Country": "CAN",
+"World Ranking": 542
+},
+{
+"Id": "583",
+"Name": "Samuel Kang",
+"Country": "SIN",
+"World Ranking": 543
+},
+{
+"Id": "1174",
+"Name": "Faruq Sulaimon",
+"Country": "NGR",
+"World Ranking": 543
+},
+{
+"Id": "13298",
+"Name": "Samuel Quek Wei Yi",
+"Country": "SIN",
+"World Ranking": 545
+},
+{
+"Id": "419",
+"Name": "Matt Gregory",
+"Country": "ENG",
+"World Ranking": 546
+},
+{
+"Id": "10542",
+"Name": "Clay Canty",
+"Country": "AUS",
+"World Ranking": 546
+},
+{
+"Id": "34",
+"Name": "Muhammad Ahmed",
+"Country": "PAK",
+"World Ranking": 548
+},
+{
+"Id": "661",
+"Name": "Nevindu Lakman",
+"Country": "SRI",
+"World Ranking": 549
+},
+{
+"Id": "1017",
+"Name": "Cristian Romero",
+"Country": "ESP",
+"World Ranking": 549
+},
+{
+"Id": "10871",
+"Name": "Carlos Zendejas",
+"Country": "MEX",
+"World Ranking": 549
+},
+{
+"Id": "12470",
+"Name": "Ben Beachill",
+"Country": "ENG",
+"World Ranking": 549
+},
+{
+"Id": "11472",
+"Name": "Malek Khalil",
+"Country": "EGY",
+"World Ranking": 549
+},
+{
+"Id": "13166",
+"Name": "Mohamed Saleh",
+"Country": "EGY",
+"World Ranking": 549
+},
+{
+"Id": "1514",
+"Name": "Athbi Hamad",
+"Country": "KUW",
+"World Ranking": 555
+},
+{
+"Id": "275",
+"Name": "Ravi Dixit",
+"Country": "IND",
+"World Ranking": 555
+},
+{
+"Id": "15",
+"Name": "Shedrack Oluseyi Abel",
+"Country": "NGR",
+"World Ranking": 555
+},
+{
+"Id": "13122",
+"Name": "Zein Elsayad",
+"Country": "EGY",
+"World Ranking": 558
+},
+{
+"Id": "13244",
+"Name": "Levi Visser",
+"Country": "GER",
+"World Ranking": 558
+},
+{
+"Id": "903",
+"Name": "Felipe Pantle",
+"Country": "USA",
+"World Ranking": 560
+},
+{
+"Id": "804",
+"Name": "Ethan Middleton",
+"Country": "AUS",
+"World Ranking": 560
+},
+{
+"Id": "82",
+"Name": "Adam Ardito",
+"Country": "JAM",
+"World Ranking": 562
+},
+{
+"Id": "40",
+"Name": "Babatunde Ajagbe",
+"Country": "NGR",
+"World Ranking": 562
+},
+{
+"Id": "307",
+"Name": "Marwan ElBorolossy",
+"Country": "EGY",
+"World Ranking": 562
+},
+{
+"Id": "11155",
+"Name": "Angel Enriquez",
+"Country": "GUA",
+"World Ranking": 562
+},
+{
+"Id": "745",
+"Name": "Nittish Manimaran",
+"Country": "MAS",
+"World Ranking": 562
+},
+{
+"Id": "995",
+"Name": "Gioele Reniero",
+"Country": "ITA",
+"World Ranking": 567
+},
+{
+"Id": "227",
+"Name": "Thomas Clark",
+"Country": "SCO",
+"World Ranking": 567
+},
+{
+"Id": "12403",
+"Name": "Haocong Liang",
+"Country": "CHN",
+"World Ranking": 567
+},
+{
+"Id": "1207",
+"Name": "Kumail Tariq",
+"Country": "PAK",
+"World Ranking": 570
+},
+{
+"Id": "11895",
+"Name": "Jat Tse",
+"Country": "HKG",
+"World Ranking": 571
+},
+{
+"Id": "741",
+"Name": "Deepak Mandal",
+"Country": "IND",
+"World Ranking": 571
+},
+{
+"Id": "14276",
+"Name": "Yamin Nagy",
+"Country": "EGY",
+"World Ranking": 571
+},
+{
+"Id": "14554",
+"Name": "Kareem Abdelkader",
+"Country": "EGY",
+"World Ranking": 571
+},
+{
+"Id": "587",
+"Name": "Charles Keeble",
+"Country": "ENG",
+"World Ranking": 575
+},
+{
+"Id": "1071",
+"Name": "Anthony Schwab",
+"Country": "NED",
+"World Ranking": 575
+},
+{
+"Id": "552",
+"Name": "Joakim Jepsen",
+"Country": "DEN",
+"World Ranking": 577
+},
+{
+"Id": "497",
+"Name": "Jack Hudson",
+"Country": "AUS",
+"World Ranking": 577
+},
+{
+"Id": "13218",
+"Name": "Muhammad Suleman Jilani",
+"Country": "PAK",
+"World Ranking": 579
+},
+{
+"Id": "991",
+"Name": "Victor Reguera",
+"Country": "ESP",
+"World Ranking": 579
+},
+{
+"Id": "14402",
+"Name": "Alex Boni",
+"Country": "ESP",
+"World Ranking": 579
+},
+{
+"Id": "13517",
+"Name": "Izz Nabil Iman Shahrizan Azrol",
+"Country": "MAS",
+"World Ranking": 579
+},
+{
+"Id": "13461",
+"Name": "Botirjon Anvarjonov",
+"Country": "UZB",
+"World Ranking": 583
+},
+{
+"Id": "11742",
+"Name": "Quinten van Es",
+"Country": "NED",
+"World Ranking": 584
+},
+{
+"Id": "954",
+"Name": "Darren Pragasam",
+"Country": "MAS",
+"World Ranking": 585
+},
+{
+"Id": "14552",
+"Name": "Nauman Khan",
+"Country": "PAK",
+"World Ranking": 586
+},
+{
+"Id": "11974",
+"Name": "Muhamamd Haq",
+"Country": "USA",
+"World Ranking": 586
+},
+{
+"Id": "29",
+"Name": "Aley Afifi",
+"Country": "EGY",
+"World Ranking": 586
+},
+{
+"Id": "13040",
+"Name": "Harshal Rana",
+"Country": "IND",
+"World Ranking": 589
+},
+{
+"Id": "335",
+"Name": "Adrian Revert",
+"Country": "ESP",
+"World Ranking": 590
+},
+{
+"Id": "499",
+"Name": "Elliott Hunt",
+"Country": "CAN",
+"World Ranking": 591
+},
+{
+"Id": "902",
+"Name": "Joe Pannell",
+"Country": "ENG",
+"World Ranking": 591
+},
+{
+"Id": "12318",
+"Name": "Leo Gailland",
+"Country": "FRA",
+"World Ranking": 593
+},
+{
+"Id": "1322",
+"Name": "Rounak Yadav",
+"Country": "IND",
+"World Ranking": 594
+},
+{
+"Id": "336",
+"Name": "Ville Eskola",
+"Country": "FIN",
+"World Ranking": 594
+},
+{
+"Id": "611",
+"Name": "Imran Khan",
+"Country": "PAK",
+"World Ranking": 596
+},
+{
+"Id": "1219",
+"Name": "Rob Thirst",
+"Country": "ENG",
+"World Ranking": 597
+},
+{
+"Id": "1113",
+"Name": "Hamza Sharif",
+"Country": "PAK",
+"World Ranking": 597
+},
+{
+"Id": "941",
+"Name": "Kyle Piggott",
+"Country": "AUS",
+"World Ranking": 597
+},
+{
+"Id": "1188",
+"Name": "Mahmoud Taher",
+"Country": "EGY",
+"World Ranking": 597
+},
+{
+"Id": "183",
+"Name": "Abdullah Nadeem Nadeem",
+"Country": "PAK",
+"World Ranking": 601
+},
+{
+"Id": "87",
+"Name": "Samson Asade",
+"Country": "NGR",
+"World Ranking": 601
+},
+{
+"Id": "755",
+"Name": "Daniel Marsh",
+"Country": "AUS",
+"World Ranking": 601
+},
+{
+"Id": "11983",
+"Name": "Abdullah Zaman",
+"Country": "PAK",
+"World Ranking": 604
+},
+{
+"Id": "671",
+"Name": "Callum Lawton",
+"Country": "ZIM",
+"World Ranking": 605
+},
+{
+"Id": "13230",
+"Name": "Yassin Elatmas",
+"Country": "EGY",
+"World Ranking": 606
+},
+{
+"Id": "617",
+"Name": "Muhammad Zaman Khan",
+"Country": "PAK",
+"World Ranking": 607
+},
+{
+"Id": "806",
+"Name": "Rene Mijs",
+"Country": "NED",
+"World Ranking": 607
+},
+{
+"Id": "12460",
+"Name": "Kevin George",
+"Country": "EGY",
+"World Ranking": 609
+},
+{
+"Id": "300",
+"Name": "Ali El Toukhy",
+"Country": "EGY",
+"World Ranking": 609
+},
+{
+"Id": "864",
+"Name": "James Nicholas",
+"Country": "AUS",
+"World Ranking": 611
+},
+{
+"Id": "13082",
+"Name": "Brayden Raynars",
+"Country": "ZIM",
+"World Ranking": 611
+},
+{
+"Id": "1097",
+"Name": "Mutahir Ali Shah",
+"Country": "PAK",
+"World Ranking": 613
+},
+{
+"Id": "11997",
+"Name": "Martin Falconi",
+"Country": "ECU",
+"World Ranking": 614
+},
+{
+"Id": "30",
+"Name": "Omar Afifi",
+"Country": "EGY",
+"World Ranking": 614
+},
+{
+"Id": "732",
+"Name": "Khakan Malik",
+"Country": "PAK",
+"World Ranking": 616
+},
+{
+"Id": "894",
+"Name": "Adrian Ostbye",
+"Country": "NOR",
+"World Ranking": 617
+},
+{
+"Id": "10605",
+"Name": "Nathan S Rosenzweig",
+"Country": "USA",
+"World Ranking": 618
+},
+{
+"Id": "14057",
+"Name": "Murdo MacKenzie",
+"Country": "GBR",
+"World Ranking": 618
+},
+{
+"Id": "743",
+"Name": "Rohan Troy Mandil",
+"Country": "FRA",
+"World Ranking": 618
+},
+{
+"Id": "11901",
+"Name": "Daniel Breinbjerg",
+"Country": "DEN",
+"World Ranking": 618
+},
+{
+"Id": "1200",
+"Name": "Yassin Tamer",
+"Country": "EGY",
+"World Ranking": 622
+},
+{
+"Id": "253",
+"Name": "Joab Cueto",
+"Country": "MEX",
+"World Ranking": 623
+},
+{
+"Id": "1272",
+"Name": "Arturo Vidal",
+"Country": "MEX",
+"World Ranking": 623
+},
+{
+"Id": "1170",
+"Name": "Florian Stöger",
+"Country": "GER",
+"World Ranking": 625
+},
+{
+"Id": "828",
+"Name": "Maddox Moxham",
+"Country": "BEL",
+"World Ranking": 625
+},
+{
+"Id": "11993",
+"Name": "Muhammad Mustafa Irfan",
+"Country": "PAK",
+"World Ranking": 627
+},
+{
+"Id": "12988",
+"Name": "Alex Kelar",
+"Country": "CZE",
+"World Ranking": 628
+},
+{
+"Id": "631",
+"Name": "Muhammad Azlan Khawar",
+"Country": "PAK",
+"World Ranking": 629
+},
+{
+"Id": "9938",
+"Name": "Tarek ziad",
+"Country": "EGY",
+"World Ranking": 630
+},
+{
+"Id": "1546",
+"Name": "Sean Murphy",
+"Country": "IRL",
+"World Ranking": 630
+},
+{
+"Id": "994",
+"Name": "Blake Reinson",
+"Country": "CAN",
+"World Ranking": 630
+},
+{
+"Id": "10784",
+"Name": "Ben Gemma",
+"Country": "USA",
+"World Ranking": 630
+},
+{
+"Id": "1059",
+"Name": "Jose Santamaria",
+"Country": "COL",
+"World Ranking": 630
+},
+{
+"Id": "184",
+"Name": "Ashar Butt",
+"Country": "PAK",
+"World Ranking": 635
+},
+{
+"Id": "998",
+"Name": "Ernesto Revert",
+"Country": "ESP",
+"World Ranking": 635
+},
+{
+"Id": "11965",
+"Name": "Abdul Aahad Butt",
+"Country": "PAK",
+"World Ranking": 637
+},
+{
+"Id": "13160",
+"Name": "Šimon Rynt",
+"Country": "CZE",
+"World Ranking": 638
+},
+{
+"Id": "282",
+"Name": "Robert Downer",
+"Country": "ENG",
+"World Ranking": 638
+},
+{
+"Id": "440",
+"Name": "Finlay Halton",
+"Country": "SCO",
+"World Ranking": 640
+},
+{
+"Id": "12664",
+"Name": "Mohammad Changanian",
+"Country": "IRI",
+"World Ranking": 640
+},
+{
+"Id": "13626",
+"Name": "Seif El Shal",
+"Country": "EGY",
+"World Ranking": 640
+},
+{
+"Id": "13879",
+"Name": "André Igelbrink",
+"Country": "GER",
+"World Ranking": 643
+},
+{
+"Id": "878",
+"Name": "Ayomide Michael Oladipupo",
+"Country": "NGR",
+"World Ranking": 643
+},
+{
+"Id": "13545",
+"Name": "Nathanael Ndebele",
+"Country": "RSA",
+"World Ranking": 645
+},
+{
+"Id": "11915",
+"Name": "Shiven Agarwal",
+"Country": "IND",
+"World Ranking": 645
+},
+{
+"Id": "647",
+"Name": "Ming-Rui Ethan Kuan",
+"Country": "SIN",
+"World Ranking": 647
+},
+{
+"Id": "834",
+"Name": "Blessing Muhwati",
+"Country": "ZIM",
+"World Ranking": 647
+},
+{
+"Id": "790",
+"Name": "Mehmood Mehboob",
+"Country": "PAK",
+"World Ranking": 649
+},
+{
+"Id": "5312",
+"Name": "Zane McGee-Lowdermilk",
+"Country": "USA",
+"World Ranking": 650
+},
+{
+"Id": "13780",
+"Name": "Md Aminul Ashik",
+"Country": "BAN",
+"World Ranking": 651
+},
+{
+"Id": "734",
+"Name": "Pardeep Malik",
+"Country": "IND",
+"World Ranking": 651
+},
+{
+"Id": "10948",
+"Name": "Archibald Chatwin",
+"Country": "ENG",
+"World Ranking": 651
+},
+{
+"Id": "12780",
+"Name": "Shiv Kaul",
+"Country": "SIN",
+"World Ranking": 651
+},
+{
+"Id": "1537",
+"Name": "Abdullah Taha",
+"Country": "USA",
+"World Ranking": 655
+},
+{
+"Id": "632",
+"Name": "Law Arthur Pak Ki",
+"Country": "HKG",
+"World Ranking": 656
+},
+{
+"Id": "13307",
+"Name": "Samuel Lau",
+"Country": "SIN",
+"World Ranking": 657
+},
+{
+"Id": "270",
+"Name": "Gerardo Diaz Gonzalez Salas",
+"Country": "MEX",
+"World Ranking": 658
+},
+{
+"Id": "909",
+"Name": "Seungmin Park",
+"Country": "KOR",
+"World Ranking": 658
+},
+{
+"Id": "1183",
+"Name": "Christian Swanepoel",
+"Country": "RSA",
+"World Ranking": 660
+},
+{
+"Id": "993",
+"Name": "Naveed Rehman",
+"Country": "PAK",
+"World Ranking": 661
+},
+{
+"Id": "278",
+"Name": "Ji Donghyun",
+"Country": "KOR",
+"World Ranking": 662
+},
+{
+"Id": "14078",
+"Name": "Sharif Khan",
+"Country": "USA",
+"World Ranking": 663
+},
+{
+"Id": "739",
+"Name": "Michael Man",
+"Country": "HKG",
+"World Ranking": 663
+},
+{
+"Id": "506",
+"Name": "Fawad Hussain",
+"Country": "PAK",
+"World Ranking": 665
+},
+{
+"Id": "13563",
+"Name": "Maksim Stepanenko",
+"Country": "UZB",
+"World Ranking": 666
+},
+{
+"Id": "10763",
+"Name": "Bjarne Schaillee",
+"Country": "BEL",
+"World Ranking": 666
+},
+{
+"Id": "13334",
+"Name": "Rafael Pereira Neto",
+"Country": "POR",
+"World Ranking": 668
+},
+{
+"Id": "12605",
+"Name": "Nirui Yang",
+"Country": "CHN",
+"World Ranking": 669
+},
+{
+"Id": "11952",
+"Name": "Temiloluwa Austin Adegoke",
+"Country": "NGR",
+"World Ranking": 670
+},
+{
+"Id": "12467",
+"Name": "Arthur Deletre",
+"Country": "FRA",
+"World Ranking": 671
+},
+{
+"Id": "112",
+"Name": "Michael Babra",
+"Country": "SWE",
+"World Ranking": 671
+},
+{
+"Id": "382",
+"Name": "Alan Garcia",
+"Country": "MEX",
+"World Ranking": 673
+},
+{
+"Id": "13300",
+"Name": "Pak To Lau",
+"Country": "HKG",
+"World Ranking": 674
+},
+{
+"Id": "13187",
+"Name": "Ivan Jia Yu Chang",
+"Country": "MAS",
+"World Ranking": 674
+},
+{
+"Id": "36",
+"Name": "Israr Ahmed",
+"Country": "PAK",
+"World Ranking": 674
+},
+{
+"Id": "13164",
+"Name": "Lucca chico",
+"Country": "BRA",
+"World Ranking": 677
+},
+{
+"Id": "51",
+"Name": "Adyan Ali",
+"Country": "NOR",
+"World Ranking": 677
+},
+{
+"Id": "11",
+"Name": "Ammar yasser",
+"Country": "EGY",
+"World Ranking": 677
+},
+{
+"Id": "12260",
+"Name": "Zachary Ingber",
+"Country": "USA",
+"World Ranking": 680
+},
+{
+"Id": "244",
+"Name": "Lachlan Coxsedge",
+"Country": "AUS",
+"World Ranking": 681
+},
+{
+"Id": "10440",
+"Name": "Charlie Taylor",
+"Country": "ENG",
+"World Ranking": 681
+},
+{
+"Id": "968",
+"Name": "Affan Salman Rafique",
+"Country": "USA",
+"World Ranking": 681
+},
+{
+"Id": "13067",
+"Name": "Omar Elkarmouty",
+"Country": "EGY",
+"World Ranking": 681
+},
+{
+"Id": "13220",
+"Name": "Shreyansh Jha",
+"Country": "IND",
+"World Ranking": 685
+},
+{
+"Id": "111",
+"Name": "Muhammad Babar",
+"Country": "PAK",
+"World Ranking": 686
+},
+{
+"Id": "1026",
+"Name": "Ian",
+"Country": "USA",
+"World Ranking": 686
+},
+{
+"Id": "12834",
+"Name": "Aayush Verma",
+"Country": "IND",
+"World Ranking": 688
+},
+{
+"Id": "13824",
+"Name": "Yahia Arafa",
+"Country": "EGY",
+"World Ranking": 688
+},
+{
+"Id": "1252",
+"Name": "Viduranga Udantha",
+"Country": "SRI",
+"World Ranking": 690
+},
+{
+"Id": "75",
+"Name": "Lewis Anderson",
+"Country": "ENG",
+"World Ranking": 691
+},
+{
+"Id": "187",
+"Name": "Kayden Canty",
+"Country": "AUS",
+"World Ranking": 692
+},
+{
+"Id": "610",
+"Name": "Huraira Khan",
+"Country": "PAK",
+"World Ranking": 692
+},
+{
+"Id": "55",
+"Name": "Shamlan Ali",
+"Country": "KUW",
+"World Ranking": 692
+},
+{
+"Id": "150",
+"Name": "Syed Ali Mujtaba Shah Bokhari",
+"Country": "PAK",
+"World Ranking": 692
+},
+{
+"Id": "871",
+"Name": "Muhammad Qasim Noorani",
+"Country": "PAK",
+"World Ranking": 696
+},
+{
+"Id": "556",
+"Name": "Xavier John",
+"Country": "PAK",
+"World Ranking": 696
+},
+{
+"Id": "10518",
+"Name": "Dylan Moran",
+"Country": "IRL",
+"World Ranking": 698
+},
+{
+"Id": "13712",
+"Name": "Fernando Cuadrado",
+"Country": "ESP",
+"World Ranking": 698
+},
+{
+"Id": "13278",
+"Name": "Daniel Cloete",
+"Country": "RSA",
+"World Ranking": 700
+},
+{
+"Id": "12507",
+"Name": "Maxence Imbert",
+"Country": "FRA",
+"World Ranking": 701
+},
+{
+"Id": "12612",
+"Name": "Shaurya Bawa",
+"Country": "IND",
+"World Ranking": 702
+},
+{
+"Id": "1131",
+"Name": "Isaias Silva",
+"Country": "BRA",
+"World Ranking": 702
+},
+{
+"Id": "13297",
+"Name": "Bihandu Nanayakkara",
+"Country": "NZL",
+"World Ranking": 702
+},
+{
+"Id": "7949",
+"Name": "Charles de la Riva",
+"Country": "CAN",
+"World Ranking": 702
+},
+{
+"Id": "1023",
+"Name": "Jia Rong",
+"Country": "MAS",
+"World Ranking": 706
+},
+{
+"Id": "1162",
+"Name": "Lorenzo Staurengo",
+"Country": "ITA",
+"World Ranking": 706
+},
+{
+"Id": "13263",
+"Name": "Clément Lebrun",
+"Country": "BEL",
+"World Ranking": 708
+},
+{
+"Id": "13699",
+"Name": "MD Saimoon Islam",
+"Country": "BAN",
+"World Ranking": 708
+},
+{
+"Id": "89",
+"Name": "Varun Asif",
+"Country": "PAK",
+"World Ranking": 710
+},
+{
+"Id": "455",
+"Name": "Rayan Hashmi",
+"Country": "CAN",
+"World Ranking": 710
+},
+{
+"Id": "14483",
+"Name": "Aly Ouda",
+"Country": "QAT",
+"World Ranking": 712
+},
+{
+"Id": "13079",
+"Name": "Omar Hanafi",
+"Country": "EGY",
+"World Ranking": 712
+},
+{
+"Id": "14026",
+"Name": "Yehia Galal",
+"Country": "EGY",
+"World Ranking": 712
+},
+{
+"Id": "1128",
+"Name": "Jayden Shortt",
+"Country": "CAN",
+"World Ranking": 712
+},
+{
+"Id": "758",
+"Name": "Javier Martin",
+"Country": "ESP",
+"World Ranking": 712
+},
+{
+"Id": "1398",
+"Name": "Carlos Martín",
+"Country": "ESP",
+"World Ranking": 712
+},
+{
+"Id": "13956",
+"Name": "Amr Ghoneim",
+"Country": "EGY",
+"World Ranking": 712
+},
+{
+"Id": "159",
+"Name": "Gabriel Bravo",
+"Country": "CRC",
+"World Ranking": 719
+},
+{
+"Id": "12505",
+"Name": "Roshan Gampala",
+"Country": "USA",
+"World Ranking": 720
+},
+{
+"Id": "12783",
+"Name": "Regan Tan",
+"Country": "SIN",
+"World Ranking": 720
+},
+{
+"Id": "608",
+"Name": "Faizan Khan",
+"Country": "PAK",
+"World Ranking": 722
+},
+{
+"Id": "14106",
+"Name": "Tom Gartner",
+"Country": "ITA",
+"World Ranking": 722
+},
+{
+"Id": "14079",
+"Name": "Elijah Rolls",
+"Country": "AUS",
+"World Ranking": 722
+},
+{
+"Id": "1427",
+"Name": "Jacopo Luciano Rossi",
+"Country": "ITA",
+"World Ranking": 725
+},
+{
+"Id": "13000",
+"Name": "Noureldin Mostafa",
+"Country": "EGY",
+"World Ranking": 725
+},
+{
+"Id": "13241",
+"Name": "Hamza Shorbagi",
+"Country": "EGY",
+"World Ranking": 727
+},
+{
+"Id": "13276",
+"Name": "Tay Jun Ren",
+"Country": "MAS",
+"World Ranking": 727
+},
+{
+"Id": "1344",
+"Name": "Miled Zarazúa",
+"Country": "MEX",
+"World Ranking": 729
+},
+{
+"Id": "12968",
+"Name": "Dominik mozer",
+"Country": "POL",
+"World Ranking": 729
+},
+{
+"Id": "47",
+"Name": "Ramiro Albelo",
+"Country": "ARG",
+"World Ranking": 731
+},
+{
+"Id": "619",
+"Name": "Rafi Khan",
+"Country": "CAN",
+"World Ranking": 731
+},
+{
+"Id": "12487",
+"Name": "Shadow-Xavier Lilico",
+"Country": "ENG",
+"World Ranking": 731
+},
+{
+"Id": "12473",
+"Name": "Shu Takahashi",
+"Country": "JPN",
+"World Ranking": 731
+},
+{
+"Id": "11044",
+"Name": "Ismail Khalil",
+"Country": "ENG",
+"World Ranking": 735
+},
+{
+"Id": "9320",
+"Name": "Julius Benthin",
+"Country": "GER",
+"World Ranking": 736
+},
+{
+"Id": "1516",
+"Name": "Youssef Farag",
+"Country": "QAT",
+"World Ranking": 736
+},
+{
+"Id": "1386",
+"Name": "Zahed Salem",
+"Country": "EGY",
+"World Ranking": 736
+},
+{
+"Id": "14153",
+"Name": "Hector Knight Durbach",
+"Country": "RSA",
+"World Ranking": 739
+},
+{
+"Id": "351",
+"Name": "Muhammad Farhan",
+"Country": "PAK",
+"World Ranking": 740
+},
+{
+"Id": "14175",
+"Name": "Jens Bolder",
+"Country": "CAN",
+"World Ranking": 741
+},
+{
+"Id": "538",
+"Name": "Lim Jaehyeon",
+"Country": "KOR",
+"World Ranking": 741
+},
+{
+"Id": "1399",
+"Name": "Christian Keng",
+"Country": "USA",
+"World Ranking": 741
+},
+{
+"Id": "12891",
+"Name": "Tanay Kapoor",
+"Country": "USA",
+"World Ranking": 741
+},
+{
+"Id": "1107",
+"Name": "Hassan Shamim",
+"Country": "PAK",
+"World Ranking": 745
+},
+{
+"Id": "12432",
+"Name": "Ahmed Ali",
+"Country": "EGY",
+"World Ranking": 746
+},
+{
+"Id": "13267",
+"Name": "Amaury Lecomte",
+"Country": "FRA",
+"World Ranking": 747
+},
+{
+"Id": "179",
+"Name": "Joseph Burman",
+"Country": "LUX",
+"World Ranking": 747
+},
+{
+"Id": "1116",
+"Name": "Hamza Shaukat",
+"Country": "PAK",
+"World Ranking": 749
+},
+{
+"Id": "12995",
+"Name": "Taras Lisitsin",
+"Country": "AIN",
+"World Ranking": 749
+},
+{
+"Id": "271",
+"Name": "Arno Diekmann",
+"Country": "NAM",
+"World Ranking": 749
+},
+{
+"Id": "14619",
+"Name": "Francois Hanekom",
+"Country": "NAM",
+"World Ranking": 749
+},
+{
+"Id": "18",
+"Name": "Hany Abou Taleb",
+"Country": "ENG",
+"World Ranking": 753
+},
+{
+"Id": "12024",
+"Name": "Yassine Mehanna",
+"Country": "EGY",
+"World Ranking": 753
+},
+{
+"Id": "796",
+"Name": "Guilherme Melo",
+"Country": "BRA",
+"World Ranking": 753
+},
+{
+"Id": "12617",
+"Name": "Rasmus Taube Eliasson",
+"Country": "SWE",
+"World Ranking": 753
+},
+{
+"Id": "697",
+"Name": "Guido Lindner",
+"Country": "NED",
+"World Ranking": 757
+},
+{
+"Id": "961",
+"Name": "Muhammad Abdul Qadir",
+"Country": "PAK",
+"World Ranking": 757
+},
+{
+"Id": "126",
+"Name": "George Barker",
+"Country": "ENG",
+"World Ranking": 759
+},
+{
+"Id": "12320",
+"Name": "Alexandre Baruzzi",
+"Country": "BRA",
+"World Ranking": 760
+},
+{
+"Id": "11889",
+"Name": "Muhammad Umair Arif",
+"Country": "PAK",
+"World Ranking": 761
+},
+{
+"Id": "567",
+"Name": "Antonio jose Junior Christovam",
+"Country": "BRA",
+"World Ranking": 761
+},
+{
+"Id": "1102",
+"Name": "Huzaifa Shahid",
+"Country": "PAK",
+"World Ranking": 763
+},
+{
+"Id": "13293",
+"Name": "Stanley Chung",
+"Country": "AUS",
+"World Ranking": 763
+},
+{
+"Id": "684",
+"Name": "Clément Leperlier",
+"Country": "CAN",
+"World Ranking": 765
+},
+{
+"Id": "11865",
+"Name": "Saif Ullah Bahadar",
+"Country": "PAK",
+"World Ranking": 765
+},
+{
+"Id": "12401",
+"Name": "William Smith",
+"Country": "USA",
+"World Ranking": 765
+},
+{
+"Id": "12381",
+"Name": "Alex Demars",
+"Country": "FRA",
+"World Ranking": 768
+},
+{
+"Id": "13484",
+"Name": "Ciaran Manning",
+"Country": "NZL",
+"World Ranking": 768
+},
+{
+"Id": "1314",
+"Name": "Methmal Wood",
+"Country": "SRI",
+"World Ranking": 770
+},
+{
+"Id": "452",
+"Name": "Youssef Hashem",
+"Country": "EGY",
+"World Ranking": 770
+},
+{
+"Id": "438",
+"Name": "Shariff Hakeem",
+"Country": "SRI",
+"World Ranking": 770
+},
+{
+"Id": "14241",
+"Name": "Parvez Karim",
+"Country": "BAN",
+"World Ranking": 773
+},
+{
+"Id": "13213",
+"Name": "Ismail Hassouba",
+"Country": "EGY",
+"World Ranking": 774
+},
+{
+"Id": "12429",
+"Name": "Aley Amin",
+"Country": "EGY",
+"World Ranking": 774
+},
+{
+"Id": "14549",
+"Name": "David Focsanschi",
+"Country": "ROU",
+"World Ranking": 774
+},
+{
+"Id": "580",
+"Name": "Mohamed Kamal",
+"Country": "CAN",
+"World Ranking": 774
+},
+{
+"Id": "13853",
+"Name": "Magnus Laursen",
+"Country": "DEN",
+"World Ranking": 774
+},
+{
+"Id": "12559",
+"Name": "Michael Chak",
+"Country": "ENG",
+"World Ranking": 779
+},
+{
+"Id": "274",
+"Name": "Moeen Ud Din",
+"Country": "PAK",
+"World Ranking": 780
+},
+{
+"Id": "12829",
+"Name": "Bram van den Akker",
+"Country": "NED",
+"World Ranking": 781
+},
+{
+"Id": "13829",
+"Name": "Lars Gertsen",
+"Country": "USA",
+"World Ranking": 782
+},
+{
+"Id": "685",
+"Name": "Hugo Leperlier",
+"Country": "CAN",
+"World Ranking": 782
+},
+{
+"Id": "4436",
+"Name": "Josh Larkin",
+"Country": "AUS",
+"World Ranking": 782
+},
+{
+"Id": "14648",
+"Name": "Aly Abdelfattah",
+"Country": "EGY",
+"World Ranking": 782
+},
+{
+"Id": "12967",
+"Name": "Sascha Steps",
+"Country": "NED",
+"World Ranking": 782
+},
+{
+"Id": "13313",
+"Name": "Mohammed Khalil",
+"Country": "EGY",
+"World Ranking": 787
+},
+{
+"Id": "1115",
+"Name": "Shamiel Haeyzad",
+"Country": "MAS",
+"World Ranking": 787
+},
+{
+"Id": "3629",
+"Name": "Brandon McLaughlin",
+"Country": "USA",
+"World Ranking": 787
+},
+{
+"Id": "630",
+"Name": "Meer Khawaja",
+"Country": "PAK",
+"World Ranking": 790
+},
+{
+"Id": "13871",
+"Name": "Liam Fehrsen",
+"Country": "RSA",
+"World Ranking": 791
+},
+{
+"Id": "875",
+"Name": "Jack O'Flynn",
+"Country": "IRL",
+"World Ranking": 792
+},
+{
+"Id": "10825",
+"Name": "Rudransh Shukla",
+"Country": "USA",
+"World Ranking": 792
+},
+{
+"Id": "12691",
+"Name": "Chun hin Ho",
+"Country": "HKG",
+"World Ranking": 794
+},
+{
+"Id": "12870",
+"Name": "Samuel Kamphuys",
+"Country": "NED",
+"World Ranking": 794
+},
+{
+"Id": "13312",
+"Name": "Sacha Cessac",
+"Country": "FRA",
+"World Ranking": 796
+},
+{
+"Id": "13070",
+"Name": "Lokesh Subramani",
+"Country": "IND",
+"World Ranking": 797
+},
+{
+"Id": "11988",
+"Name": "Seif El-Sheikh",
+"Country": "EGY",
+"World Ranking": 797
+},
+{
+"Id": "13565",
+"Name": "Muhammad Rayyan Bahadur",
+"Country": "PAK",
+"World Ranking": 797
+},
+{
+"Id": "396",
+"Name": "Dave Glass",
+"Country": "CAN",
+"World Ranking": 797
+},
+{
+"Id": "662",
+"Name": "Meyyappan Lakshmana Vignesh",
+"Country": "IND",
+"World Ranking": 797
+},
+{
+"Id": "606",
+"Name": "Danish Khan",
+"Country": "PAK",
+"World Ranking": 802
+},
+{
+"Id": "13768",
+"Name": "Jawad Khan",
+"Country": "PAK",
+"World Ranking": 802
+},
+{
+"Id": "13135",
+"Name": "Karim Abdelmeguid",
+"Country": "EGY",
+"World Ranking": 804
+},
+{
+"Id": "276",
+"Name": "Chester Dockray",
+"Country": "ENG",
+"World Ranking": 804
+},
+{
+"Id": "12252",
+"Name": "Matthew Bartley",
+"Country": "ENG",
+"World Ranking": 806
+},
+{
+"Id": "12542",
+"Name": "Brian Mncube",
+"Country": "RSA",
+"World Ranking": 806
+},
+{
+"Id": "13127",
+"Name": "Ross  Stuart Smorfitt",
+"Country": "RSA",
+"World Ranking": 806
+},
+{
+"Id": "14410",
+"Name": "Gustavo Cruz",
+"Country": "POR",
+"World Ranking": 809
+},
+{
+"Id": "10936",
+"Name": "Hashvind Kugan",
+"Country": "MAS",
+"World Ranking": 810
+},
+{
+"Id": "13496",
+"Name": "Khailash Ravi Kumar",
+"Country": "MAS",
+"World Ranking": 810
+},
+{
+"Id": "12859",
+"Name": "Daniel Ignacio Yanez Marichal",
+"Country": "AUS",
+"World Ranking": 812
+},
+{
+"Id": "13264",
+"Name": "Joseph Feast",
+"Country": "RSA",
+"World Ranking": 813
+},
+{
+"Id": "1289",
+"Name": "Marcus Wang",
+"Country": "AUS",
+"World Ranking": 814
+},
+{
+"Id": "13179",
+"Name": "Manuth Dassanayake",
+"Country": "SRI",
+"World Ranking": 815
+},
+{
+"Id": "905",
+"Name": "Hassan Paracha",
+"Country": "PAK",
+"World Ranking": 816
+},
+{
+"Id": "622",
+"Name": "Shahab Khan",
+"Country": "PAK",
+"World Ranking": 816
+},
+{
+"Id": "644",
+"Name": "Henry Kross",
+"Country": "AUS",
+"World Ranking": 816
+},
+{
+"Id": "13196",
+"Name": "Yahya Khan",
+"Country": "PAK",
+"World Ranking": 816
+},
+{
+"Id": "14289",
+"Name": "Hamza Elkholy",
+"Country": "EGY",
+"World Ranking": 820
+},
+{
+"Id": "12446",
+"Name": "Gabriel Burlamaque",
+"Country": "BRA",
+"World Ranking": 821
+},
+{
+"Id": "13466",
+"Name": "Felipe Gonzalez Serda",
+"Country": "ARG",
+"World Ranking": 821
+},
+{
+"Id": "908",
+"Name": "Jeong Sik Park",
+"Country": "KOR",
+"World Ranking": 821
+},
+{
+"Id": "14660",
+"Name": "Morris Frey",
+"Country": "SUI",
+"World Ranking": 821
+},
+{
+"Id": "393",
+"Name": "Denis Gilevskiy",
+"Country": "IRL",
+"World Ranking": 821
+},
+{
+"Id": "11300",
+"Name": "Yassin Behary",
+"Country": "USA",
+"World Ranking": 821
+},
+{
+"Id": "8930",
+"Name": "Madison Eggert",
+"Country": "CAN",
+"World Ranking": 821
+},
+{
+"Id": "12999",
+"Name": "Sherif ElTayebi",
+"Country": "EGY",
+"World Ranking": 821
+},
+{
+"Id": "634",
+"Name": "Hashir Kifayat",
+"Country": "PAK",
+"World Ranking": 829
+},
+{
+"Id": "12909",
+"Name": "Henry Beach",
+"Country": "ENG",
+"World Ranking": 830
+},
+{
+"Id": "12027",
+"Name": "Siddanth Ramani",
+"Country": "AUS",
+"World Ranking": 830
+},
+{
+"Id": "1224",
+"Name": "Deepak Tiwari",
+"Country": "IND",
+"World Ranking": 832
+},
+{
+"Id": "950",
+"Name": "Divit Poojary",
+"Country": "IND",
+"World Ranking": 832
+},
+{
+"Id": "1061",
+"Name": "Ahmed Saqib",
+"Country": "PAK",
+"World Ranking": 832
+},
+{
+"Id": "1029",
+"Name": "Rohan Max Roy",
+"Country": "UAE",
+"World Ranking": 835
+},
+{
+"Id": "876",
+"Name": "Silvan Oertli",
+"Country": "SUI",
+"World Ranking": 835
+},
+{
+"Id": "946",
+"Name": "Liam Poessl",
+"Country": "SUI",
+"World Ranking": 835
+},
+{
+"Id": "6",
+"Name": "Ahmed Abd ElRahim",
+"Country": "EGY",
+"World Ranking": 835
+},
+{
+"Id": "281",
+"Name": "Rhys Dowling",
+"Country": "AUS",
+"World Ranking": 835
+},
+{
+"Id": "64",
+"Name": "Saleh Altawari",
+"Country": "KUW",
+"World Ranking": 835
+},
+{
+"Id": "883",
+"Name": "Janre Olivier",
+"Country": "RSA",
+"World Ranking": 835
+},
+{
+"Id": "12257",
+"Name": "Zack Eng",
+"Country": "SIN",
+"World Ranking": 842
+},
+{
+"Id": "13944",
+"Name": "Juan Gomez",
+"Country": "COL",
+"World Ranking": 843
+},
+{
+"Id": "13492",
+"Name": "Mathias Capdeville",
+"Country": "FRA",
+"World Ranking": 843
+},
+{
+"Id": "14248",
+"Name": "Omar Hatem Sadek",
+"Country": "EGY",
+"World Ranking": 843
+},
+{
+"Id": "79",
+"Name": "Zain Anwar",
+"Country": "PAK",
+"World Ranking": 846
+},
+{
+"Id": "354",
+"Name": "Hasnaat Farooqi",
+"Country": "ENG",
+"World Ranking": 847
+},
+{
+"Id": "12679",
+"Name": "Timothe Brandon",
+"Country": "FRA",
+"World Ranking": 848
+},
+{
+"Id": "13236",
+"Name": "Noah Riley",
+"Country": "ENG",
+"World Ranking": 849
+},
+{
+"Id": "10006",
+"Name": "Labeeb Ali",
+"Country": "USA",
+"World Ranking": 850
+},
+{
+"Id": "1146",
+"Name": "Sunil Kumar Sivanesan",
+"Country": "MAS",
+"World Ranking": 850
+},
+{
+"Id": "14495",
+"Name": "Malthe Laursen",
+"Country": "DEN",
+"World Ranking": 850
+},
+{
+"Id": "1318",
+"Name": "Shearer Xi",
+"Country": "CHN",
+"World Ranking": 850
+},
+{
+"Id": "14548",
+"Name": "Ollie William Soeby Jepsen",
+"Country": "DEN",
+"World Ranking": 850
+},
+{
+"Id": "357",
+"Name": "Muhammad Fawad",
+"Country": "PAK",
+"World Ranking": 850
+},
+{
+"Id": "605",
+"Name": "Asad Ullah",
+"Country": "PAK",
+"World Ranking": 850
+},
+{
+"Id": "238",
+"Name": "Guillermo Cortes",
+"Country": "MEX",
+"World Ranking": 857
+},
+{
+"Id": "478",
+"Name": "Nils Herzberg",
+"Country": "GER",
+"World Ranking": 857
+},
+{
+"Id": "14244",
+"Name": "Azizul Haq",
+"Country": "BAN",
+"World Ranking": 857
+},
+{
+"Id": "14515",
+"Name": "Paul Beger",
+"Country": "SUI",
+"World Ranking": 857
+},
+{
+"Id": "408",
+"Name": "Pedro Gomes",
+"Country": "BRA",
+"World Ranking": 857
+},
+{
+"Id": "14710",
+"Name": "Santiago Reyes",
+"Country": "MEX",
+"World Ranking": 857
+},
+{
+"Id": "9485",
+"Name": "Arón Astray",
+"Country": "ESP",
+"World Ranking": 857
+},
+{
+"Id": "1140",
+"Name": "Ranjit Singh",
+"Country": "IND",
+"World Ranking": 864
+},
+{
+"Id": "14311",
+"Name": "Matthew Leung",
+"Country": "ENG",
+"World Ranking": 865
+},
+{
+"Id": "14507",
+"Name": "Christian Dromgoole",
+"Country": "IRL",
+"World Ranking": 865
+},
+{
+"Id": "1439",
+"Name": "Yusha Nafees",
+"Country": "IND",
+"World Ranking": 867
+},
+{
+"Id": "13471",
+"Name": "Timur Alekseevich",
+"Country": "AIN",
+"World Ranking": 867
+},
+{
+"Id": "626",
+"Name": "Zohaib Khan",
+"Country": "PAK",
+"World Ranking": 869
+},
+{
+"Id": "13494",
+"Name": "Matvei Pogrebinskii",
+"Country": "AIN",
+"World Ranking": 870
+},
+{
+"Id": "13866",
+"Name": "Titouan Cocheril",
+"Country": "FRA",
+"World Ranking": 870
+},
+{
+"Id": "14635",
+"Name": "Syed Azlan Amjad",
+"Country": "QAT",
+"World Ranking": 870
+},
+{
+"Id": "483",
+"Name": "Ka Hei Ho",
+"Country": "HKG",
+"World Ranking": 870
+},
+{
+"Id": "12653",
+"Name": "Xuanyi Zhu",
+"Country": "CHN",
+"World Ranking": 870
+},
+{
+"Id": "550",
+"Name": "Praviin Jeeva",
+"Country": "MAS",
+"World Ranking": 870
+},
+{
+"Id": "14494",
+"Name": "Nasr Ulla",
+"Country": "PAK",
+"World Ranking": 876
+},
+{
+"Id": "12261",
+"Name": "Matin Ghalami",
+"Country": "EOR",
+"World Ranking": 876
+},
+{
+"Id": "14320",
+"Name": "Hassan Abdelgalil",
+"Country": "EGY",
+"World Ranking": 878
+},
+{
+"Id": "14036",
+"Name": "Shunsaku Kariyazono",
+"Country": "JPN",
+"World Ranking": 878
+},
+{
+"Id": "13983",
+"Name": "Gleb Senatov",
+"Country": "POL",
+"World Ranking": 880
+},
+{
+"Id": "12990",
+"Name": "Lester Leong",
+"Country": "MAS",
+"World Ranking": 880
+},
+{
+"Id": "14725",
+"Name": "Hendrik Syed",
+"Country": "SUI",
+"World Ranking": 880
+},
+{
+"Id": "13868",
+"Name": "Durjoy Barua",
+"Country": "BAN",
+"World Ranking": 880
+},
+{
+"Id": "13597",
+"Name": "William Pantle",
+"Country": "USA",
+"World Ranking": 884
+},
+{
+"Id": "695",
+"Name": "Yu-Wei Lin",
+"Country": "TPE",
+"World Ranking": 884
+},
+{
+"Id": "13195",
+"Name": "Ojas Mishra",
+"Country": "ENG",
+"World Ranking": 884
+},
+{
+"Id": "9998",
+"Name": "Michael Shelton Agar",
+"Country": "NZL",
+"World Ranking": 884
+},
+{
+"Id": "177",
+"Name": "Christopher Buraga",
+"Country": "PHI",
+"World Ranking": 884
+},
+{
+"Id": "14290",
+"Name": "Abid Hasan",
+"Country": "BAN",
+"World Ranking": 884
+},
+{
+"Id": "13912",
+"Name": "Armann Merzha Ashraff",
+"Country": "MAS",
+"World Ranking": 890
+},
+{
+"Id": "14432",
+"Name": "Yassin Bayoumi",
+"Country": "EGY",
+"World Ranking": 891
+},
+{
+"Id": "13555",
+"Name": "Oliver Dickens",
+"Country": "AUS",
+"World Ranking": 892
+},
+{
+"Id": "13971",
+"Name": "German Govorukhin",
+"Country": "AIN",
+"World Ranking": 893
+},
+{
+"Id": "13849",
+"Name": "Lokkhesh Wigneswaran",
+"Country": "MAS",
+"World Ranking": 894
+},
+{
+"Id": "1303",
+"Name": "Antonio Willian Rodrigues Lima",
+"Country": "BRA",
+"World Ranking": 895
+},
+{
+"Id": "11860",
+"Name": "Pak Lam Wai",
+"Country": "HKG",
+"World Ranking": 895
+},
+{
+"Id": "881",
+"Name": "Lucas Oliveira",
+"Country": "BRA",
+"World Ranking": 895
+},
+{
+"Id": "11996",
+"Name": "Daniel Henderson",
+"Country": "IVB",
+"World Ranking": 895
+},
+{
+"Id": "14081",
+"Name": "Gustavo Santos",
+"Country": "BRA",
+"World Ranking": 895
+},
+{
+"Id": "742",
+"Name": "Quint Théodore Mandil",
+"Country": "FRA",
+"World Ranking": 895
+},
+{
+"Id": "13843",
+"Name": "Aaron Knox",
+"Country": "IRL",
+"World Ranking": 895
+},
+{
+"Id": "645",
+"Name": "Karol Krysiak",
+"Country": "POL",
+"World Ranking": 895
+},
+{
+"Id": "13303",
+"Name": "Karim Samir",
+"Country": "EGY",
+"World Ranking": 895
+},
+{
+"Id": "14579",
+"Name": "Lucas Jessa",
+"Country": "CAN",
+"World Ranking": 895
+},
+{
+"Id": "1030",
+"Name": "Pedro Rozes",
+"Country": "BRA",
+"World Ranking": 895
+},
+{
+"Id": "14172",
+"Name": "Whit Robertson",
+"Country": "USA",
+"World Ranking": 895
+},
+{
+"Id": "1238",
+"Name": "Jonathan Trengereid",
+"Country": "NOR",
+"World Ranking": 895
+},
+{
+"Id": "13150",
+"Name": "Yusuf Matti-Alvarez",
+"Country": "CAN",
+"World Ranking": 895
+},
+{
+"Id": "8340",
+"Name": "Tushar Shahani",
+"Country": "IND",
+"World Ranking": 895
+},
+{
+"Id": "116",
+"Name": "Allan Bailey",
+"Country": "NZL",
+"World Ranking": 895
+},
+{
+"Id": "12454",
+"Name": "Abhinav Gupta",
+"Country": "IND",
+"World Ranking": 911
+},
+{
+"Id": "784",
+"Name": "Karl McLoughney",
+"Country": "DEN",
+"World Ranking": 911
+},
+{
+"Id": "232",
+"Name": "Alexandre Cogno",
+"Country": "FRA",
+"World Ranking": 913
+},
+{
+"Id": "10606",
+"Name": "Tertius de Bruin",
+"Country": "RSA",
+"World Ranking": 913
+},
+{
+"Id": "14426",
+"Name": "Pablo Sanchis Tatay",
+"Country": "ESP",
+"World Ranking": 915
+},
+{
+"Id": "13913",
+"Name": "Max Sutton-Parker",
+"Country": "GBR",
+"World Ranking": 915
+},
+{
+"Id": "11844",
+"Name": "Syed Shah",
+"Country": "PAK",
+"World Ranking": 915
+},
+{
+"Id": "13194",
+"Name": "Yago Origel Koers",
+"Country": "NED",
+"World Ranking": 915
+},
+{
+"Id": "12815",
+"Name": "Lukumba Muchimba",
+"Country": "ZAM",
+"World Ranking": 915
+},
+{
+"Id": "14191",
+"Name": "Muhammad Raziq Putra Mohd Fakhrur Razi",
+"Country": "MAS",
+"World Ranking": 920
+},
+{
+"Id": "13891",
+"Name": "Egor Kalashnikov",
+"Country": "AIN",
+"World Ranking": 920
+},
+{
+"Id": "14260",
+"Name": "Jarrod Atkins",
+"Country": "AUS",
+"World Ranking": 920
+},
+{
+"Id": "860",
+"Name": "Gabriel Neto",
+"Country": "POR",
+"World Ranking": 920
+},
+{
+"Id": "14457",
+"Name": "Karol Krzywina",
+"Country": "POL",
+"World Ranking": 920
+},
+{
+"Id": "12572",
+"Name": "Shangxuan Xin",
+"Country": "CHN",
+"World Ranking": 920
+},
+{
+"Id": "616",
+"Name": "Muhammad Shehzad Khan",
+"Country": "PAK",
+"World Ranking": 920
+},
+{
+"Id": "12465",
+"Name": "Tanveer Khan",
+"Country": "PAK",
+"World Ranking": 927
+},
+{
+"Id": "821",
+"Name": "Hjalmer Mols",
+"Country": "NED",
+"World Ranking": 928
+},
+{
+"Id": "533",
+"Name": "Kanta Ito",
+"Country": "JPN",
+"World Ranking": 929
+},
+{
+"Id": "164",
+"Name": "Alex Broadbridge",
+"Country": "ENG",
+"World Ranking": 929
+},
+{
+"Id": "56",
+"Name": "Shayan Ali",
+"Country": "PAK",
+"World Ranking": 929
+},
+{
+"Id": "12749",
+"Name": "Mael Caboux",
+"Country": "FRA",
+"World Ranking": 929
+},
+{
+"Id": "13958",
+"Name": "Aapo Teitti",
+"Country": "FIN",
+"World Ranking": 929
+},
+{
+"Id": "13237",
+"Name": "Edward Bidder",
+"Country": "ENG",
+"World Ranking": 929
+},
+{
+"Id": "240",
+"Name": "Oliver Coulcher - Porter",
+"Country": "ENG",
+"World Ranking": 929
+},
+{
+"Id": "12760",
+"Name": "Thierry Moesner",
+"Country": "SUI",
+"World Ranking": 929
+},
+{
+"Id": "12468",
+"Name": "Abdallah Nassar",
+"Country": "EGY",
+"World Ranking": 929
+},
+{
+"Id": "12025",
+"Name": "Muhammad Ali Khan",
+"Country": "PAK",
+"World Ranking": 929
+},
+{
+"Id": "14075",
+"Name": "Adam Smith",
+"Country": "ENG",
+"World Ranking": 929
+},
+{
+"Id": "14371",
+"Name": "Nour Walid",
+"Country": "EGY",
+"World Ranking": 929
+},
+{
+"Id": "759",
+"Name": "Alexis Martin Rosas",
+"Country": "MEX",
+"World Ranking": 929
+},
+{
+"Id": "13476",
+"Name": "Vihan  Vishad  Chathury",
+"Country": "NZL",
+"World Ranking": 929
+},
+{
+"Id": "12453",
+"Name": "Mikyle John",
+"Country": "MAS",
+"World Ranking": 929
+},
+{
+"Id": "13872",
+"Name": "Mdshahadat Hossain",
+"Country": "BAN",
+"World Ranking": 929
+},
+{
+"Id": "90",
+"Name": "Muhammad Hamza Aslam",
+"Country": "PAK",
+"World Ranking": 929
+},
+{
+"Id": "13551",
+"Name": "Rohan Korn",
+"Country": "USA",
+"World Ranking": 929
+},
+{
+"Id": "615",
+"Name": "Muhammad Hikmatyar Khan",
+"Country": "PAK",
+"World Ranking": 947
+},
+{
+"Id": "13304",
+"Name": "Ryan Linton",
+"Country": "NZL",
+"World Ranking": 947
+},
+{
+"Id": "989",
+"Name": "Mujtaba Raza",
+"Country": "PAK",
+"World Ranking": 949
+},
+{
+"Id": "12266",
+"Name": "Shravin A Jain",
+"Country": "IND",
+"World Ranking": 949
+},
+{
+"Id": "13569",
+"Name": "Bevan Garlick",
+"Country": "RSA",
+"World Ranking": 949
+},
+{
+"Id": "502",
+"Name": "Oliver Hunter",
+"Country": "SCO",
+"World Ranking": 949
+},
+{
+"Id": "78",
+"Name": "Chaudhary Nasir Anwar",
+"Country": "PAK",
+"World Ranking": 949
+},
+{
+"Id": "1509",
+"Name": "Ezequiel Witis",
+"Country": "USA",
+"World Ranking": 949
+},
+{
+"Id": "1046",
+"Name": "Sheharyar Saleem",
+"Country": "PAK",
+"World Ranking": 949
+},
+{
+"Id": "13845",
+"Name": "Aqeel Merchant",
+"Country": "USA",
+"World Ranking": 949
+},
+{
+"Id": "13738",
+"Name": "Eishin Arita",
+"Country": "JPN",
+"World Ranking": 949
+},
+{
+"Id": "13888",
+"Name": "Joel  Raj",
+"Country": "AUS",
+"World Ranking": 958
+},
+{
+"Id": "8491",
+"Name": "Tremayne McDonald",
+"Country": "RSA",
+"World Ranking": 959
+},
+{
+"Id": "13889",
+"Name": "Ilya Dziameshka",
+"Country": "AIN",
+"World Ranking": 959
+},
+{
+"Id": "12631",
+"Name": "xingchen yao",
+"Country": "CHN",
+"World Ranking": 961
+},
+{
+"Id": "13132",
+"Name": "CJ Tang",
+"Country": "CHN",
+"World Ranking": 961
+},
+{
+"Id": "10439",
+"Name": "Owen Heyes",
+"Country": "WAL",
+"World Ranking": 961
+},
+{
+"Id": "14188",
+"Name": "haisong Chen",
+"Country": "CHN",
+"World Ranking": 964
+},
+{
+"Id": "471",
+"Name": "William Henden",
+"Country": "ENG",
+"World Ranking": 965
+},
+{
+"Id": "14313",
+"Name": "Vivaan Mehta",
+"Country": "USA",
+"World Ranking": 965
+},
+{
+"Id": "14585",
+"Name": "Levin Rüssli",
+"Country": "SUI",
+"World Ranking": 965
+},
+{
+"Id": "480",
+"Name": "Ben Hetherington",
+"Country": "ENG",
+"World Ranking": 965
+},
+{
+"Id": "1548",
+"Name": "Francisco Correia",
+"Country": "POR",
+"World Ranking": 965
+},
+{
+"Id": "1410",
+"Name": "Rayhaan Mohammad",
+"Country": "USA",
+"World Ranking": 965
+},
+{
+"Id": "14693",
+"Name": "Juan Pablo Ramirez Valencia",
+"Country": "MEX",
+"World Ranking": 965
+},
+{
+"Id": "12532",
+"Name": "Frédérik Bemeur-Thorson",
+"Country": "CAN",
+"World Ranking": 965
+},
+{
+"Id": "14280",
+"Name": "Jackson Pastel",
+"Country": "USA",
+"World Ranking": 965
+},
+{
+"Id": "310",
+"Name": "Omar Elhadidi",
+"Country": "EGY",
+"World Ranking": 965
+},
+{
+"Id": "355",
+"Name": "Cavish Farrukh",
+"Country": "PAK",
+"World Ranking": 975
+},
+{
+"Id": "1189",
+"Name": "Muhammad Usman Tahir",
+"Country": "PAK",
+"World Ranking": 975
+},
+{
+"Id": "11757",
+"Name": "Hongzhi Weng",
+"Country": "CHN",
+"World Ranking": 975
+},
+{
+"Id": "12007",
+"Name": "Mohammad Saleh Akhani",
+"Country": "IRI",
+"World Ranking": 978
+},
+{
+"Id": "942",
+"Name": "Tharul Pinwatta",
+"Country": "SRI",
+"World Ranking": 978
+},
+{
+"Id": "11943",
+"Name": "Zephan Huang",
+"Country": "USA",
+"World Ranking": 980
+},
+{
+"Id": "12459",
+"Name": "Omar ELBoray",
+"Country": "EGY",
+"World Ranking": 980
+},
+{
+"Id": "13890",
+"Name": "Valentine Ramanovich",
+"Country": "AIN",
+"World Ranking": 980
+},
+{
+"Id": "12973",
+"Name": "Mani Kelidbary",
+"Country": "IRI",
+"World Ranking": 980
+},
+{
+"Id": "12861",
+"Name": "MD Sakil Howlader Sakil",
+"Country": "BAN",
+"World Ranking": 980
+},
+{
+"Id": "12779",
+"Name": "Varun Kumar",
+"Country": "USA",
+"World Ranking": 980
+},
+{
+"Id": "10637",
+"Name": "Mojtaba Kafili Vijouyeh",
+"Country": "IRI",
+"World Ranking": 980
+},
+{
+"Id": "925",
+"Name": "Radu Pena",
+"Country": "ROU",
+"World Ranking": 980
+},
+{
+"Id": "12684",
+"Name": "Sami Garside",
+"Country": "USA",
+"World Ranking": 980
+},
+{
+"Id": "13621",
+"Name": "Muhammad Nael Ali",
+"Country": "PAK",
+"World Ranking": 989
+},
+{
+"Id": "13730",
+"Name": "Simarver Singh Bamotra",
+"Country": "MAS",
+"World Ranking": 989
+},
+{
+"Id": "1105",
+"Name": "Shahzad Shahzad",
+"Country": "PAK",
+"World Ranking": 989
+},
+{
+"Id": "12955",
+"Name": "Adnan Zaman Khan",
+"Country": "PAK",
+"World Ranking": 989
+},
+{
+"Id": "14278",
+"Name": "Abdul ahad sikder sayem",
+"Country": "BAN",
+"World Ranking": 989
+},
+{
+"Id": "1042",
+"Name": "Jamal Sakib",
+"Country": "IND",
+"World Ranking": 989
+},
+{
+"Id": "13212",
+"Name": "Tsz Long Yuen",
+"Country": "HKG",
+"World Ranking": 995
+},
+{
+"Id": "1173",
+"Name": "Razka Sulaeman",
+"Country": "INA",
+"World Ranking": 996
+},
+{
+"Id": "10877",
+"Name": "Talha Zubair",
+"Country": "PAK",
+"World Ranking": 997
+},
+{
+"Id": "14282",
+"Name": "Jayden Louis",
+"Country": "MAS",
+"World Ranking": 997
+},
+{
+"Id": "985",
+"Name": "Kuhen Ravendran",
+"Country": "MAS",
+"World Ranking": 997
+},
+{
+"Id": "12735",
+"Name": "Raheel Khan",
+"Country": "PAK",
+"World Ranking": 997
+},
+{
+"Id": "1006",
+"Name": "Antoine Riehl",
+"Country": "FRA",
+"World Ranking": 997
+},
+{
+"Id": "14111",
+"Name": "Ubaid Ullah",
+"Country": "PAK",
+"World Ranking": 997
+},
+{
+"Id": "13331",
+"Name": "Declan Cottrell",
+"Country": "WAL",
+"World Ranking": 1003
+},
+{
+"Id": "13840",
+"Name": "Engku Darwisy",
+"Country": "MAS",
+"World Ranking": 1004
+},
+{
+"Id": "11091",
+"Name": "Chen Wun Lin",
+"Country": "TPE",
+"World Ranking": 1004
+},
+{
+"Id": "14361",
+"Name": "Raghav Vashistha",
+"Country": "IND",
+"World Ranking": 1004
+},
+{
+"Id": "13967",
+"Name": "Vir Malhotra",
+"Country": "SIN",
+"World Ranking": 1004
+},
+{
+"Id": "1436",
+"Name": "Ting To Brogan Cheng",
+"Country": "HKG",
+"World Ranking": 1004
+},
+{
+"Id": "13495",
+"Name": "yali Shas",
+"Country": "ISR",
+"World Ranking": 1004
+},
+{
+"Id": "629",
+"Name": "Yaseen Khattak",
+"Country": "PAK",
+"World Ranking": 1004
+},
+{
+"Id": "1082",
+"Name": "Guhan Senthilkumar",
+"Country": "IND",
+"World Ranking": 1004
+},
+{
+"Id": "592",
+"Name": "Elvinn Keo",
+"Country": "MAS",
+"World Ranking": 1004
+},
+{
+"Id": "779",
+"Name": "Riley McCracken",
+"Country": "NZL",
+"World Ranking": 1004
+},
+{
+"Id": "14612",
+"Name": "Abdul Ahmad",
+"Country": "PAK",
+"World Ranking": 1004
+},
+{
+"Id": "427",
+"Name": "Qadeer Gul",
+"Country": "KUW",
+"World Ranking": 1004
+},
+{
+"Id": "14519",
+"Name": "Robert Balogh",
+"Country": "ROU",
+"World Ranking": 1004
+},
+{
+"Id": "14243",
+"Name": "Almahmud Apon",
+"Country": "BAN",
+"World Ranking": 1004
+},
+{
+"Id": "12368",
+"Name": "Ihtisham Ithisham",
+"Country": "PAK",
+"World Ranking": 1004
+},
+{
+"Id": "955",
+"Name": "Pradeep Dev Prakash",
+"Country": "MAS",
+"World Ranking": 1004
+},
+{
+"Id": "12483",
+"Name": "Leo Ware",
+"Country": "GGY",
+"World Ranking": 1004
+},
+{
+"Id": "458",
+"Name": "Zohaib Ali Hassan",
+"Country": "PAK",
+"World Ranking": 1004
+},
+{
+"Id": "14259",
+"Name": "MD Kamrul Hossain",
+"Country": "BAN",
+"World Ranking": 1004
+},
+{
+"Id": "14588",
+"Name": "Gabriel Luna",
+"Country": "MEX",
+"World Ranking": 1004
+},
+{
+"Id": "633",
+"Name": "Logan Kidson",
+"Country": "RSA",
+"World Ranking": 1004
+},
+{
+"Id": "1346",
+"Name": "Zeeshan Zeb",
+"Country": "PAK",
+"World Ranking": 1025
+},
+{
+"Id": "1038",
+"Name": "Abdelrahman Sadek",
+"Country": "EGY",
+"World Ranking": 1025
+},
+{
+"Id": "81",
+"Name": "Kishore Aravind",
+"Country": "IND",
+"World Ranking": 1025
+},
+{
+"Id": "13914",
+"Name": "Valiantsin Haiduchenia",
+"Country": "AIN",
+"World Ranking": 1025
+},
+{
+"Id": "12469",
+"Name": "Muhammad Habib",
+"Country": "PAK",
+"World Ranking": 1025
+},
+{
+"Id": "13887",
+"Name": "Abdullah Yaqoob",
+"Country": "PAK",
+"World Ranking": 1025
+},
+{
+"Id": "207",
+"Name": "Vaibhav Chauhan",
+"Country": "IND",
+"World Ranking": 1025
+},
+{
+"Id": "14517",
+"Name": "Andrew Thomas",
+"Country": "EGY",
+"World Ranking": 1025
+},
+{
+"Id": "618",
+"Name": "Nawaz Khan",
+"Country": "PAK",
+"World Ranking": 1025
+},
+{
+"Id": "13288",
+"Name": "Muhammad Butt",
+"Country": "PAK",
+"World Ranking": 1025
+},
+{
+"Id": "13816",
+"Name": "Hassan Farid",
+"Country": "PAK",
+"World Ranking": 1025
+},
+{
+"Id": "13463",
+"Name": "Rheshvan Anbumani",
+"Country": "MAS",
+"World Ranking": 1025
+},
+{
+"Id": "182",
+"Name": "James Butler",
+"Country": "ENG",
+"World Ranking": 1025
+},
+{
+"Id": "14189",
+"Name": "Tony Jin",
+"Country": "HKG",
+"World Ranking": 1038
+}
+]
